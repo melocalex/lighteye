@@ -65,6 +65,9 @@ https://video09.logicahost.com.br/tvparaense/tvparaense/playlist.m3u
 #EXTINF:-1 tvg-id="TVSimCachoeiro.br@SD" tvg-name="TV Sim Cachoeiro" tvg-logo="https://i.imgur.com/t5oUK3C.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Notícias",TV Sim Cachoeiro
 #EXTGRP:🇧🇷 Brasil • Notícias
 https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8
+#EXTINF:-1 tvg-id="TVSimSaoMateus.br@SD" tvg-name="TV Sim Sao Mateus" tvg-logo="https://i.imgur.com/t5oUK3C.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Notícias",TV Sim Sao Mateus
+#EXTGRP:🇧🇷 Brasil • Notícias
+https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8
 #EXTINF:-1 tvg-id="TVZoom.br@SD" tvg-name="TV Zoom" tvg-logo="https://i.imgur.com/jCGrjf5.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Notícias",TV Zoom
 #EXTGRP:🇧🇷 Brasil • Notícias
 https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
@@ -287,7 +290,7 @@ https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8
 http://170.83.49.66:8083/BOXKIDSHD/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@Brazil" tvg-name="Cartoon Network Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Infantil",Cartoon Network Latin America
 #EXTGRP:🇧🇷 Brasil • Infantil
-http://45.173.12.70:8000/play/a0fj
+https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Brazil" tvg-name="Discovery Kids Latin America" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Infantil",Discovery Kids Latin America
 #EXTGRP:🇧🇷 Brasil • Infantil
 http://38.224.231.176:8000/play/a01j/index.m3u8
@@ -832,9 +835,6 @@ https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8
 #EXTINF:-1 tvg-id="TVJustica.br@SD" tvg-name="TV Justica" tvg-logo="https://i.imgur.com/rOQKiMO.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Geral",TV Justica
 #EXTGRP:🇧🇷 Brasil • Geral
 http://170.83.16.50/TV_JUSTICA/index.m3u8
-#EXTINF:-1 tvg-id="TVLitoralRN.br@SD" tvg-name="TV Litoral RN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3e/TV_LITORAL_RN.jpg" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Geral",TV Litoral RN
-#EXTGRP:🇧🇷 Brasil • Geral
-https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8
 #EXTINF:-1 tvg-id="TVMaisMarica.br@SD" tvg-name="TV Mais Marica" tvg-logo="https://i.imgur.com/lgCRX7q.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Geral",TV Mais Marica
 #EXTGRP:🇧🇷 Brasil • Geral
 https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8
@@ -1346,12 +1346,9 @@ https://h.jcp.live.opencaster.com/play_src/index.m3u8
 #EXTINF:-1 tvg-id="OvacionTV.pe@SD" tvg-name="Ovacion TV" tvg-logo="https://i.imgur.com/7Xndgxk.png" tvg-language="spa" tvg-country="PE" group-title="🌎 América Latina • Esportes",Ovacion TV
 #EXTGRP:🌎 América Latina • Esportes
 http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8
-#EXTINF:-1 tvg-id="SkySports2.mx@SD" tvg-name="Sky Sports 2" tvg-logo="https://i.imgur.com/VM0a8Ny.png" tvg-language="spa" tvg-country="MX" group-title="🌎 América Latina • Esportes",Sky Sports 2
+#EXTINF:-1 tvg-id="SkySports1.mx@SD" tvg-name="Sky Sports 1" tvg-logo="https://i.imgur.com/9onSfMi.png" tvg-language="spa" tvg-country="MX" group-title="🌎 América Latina • Esportes",Sky Sports 1
 #EXTGRP:🌎 América Latina • Esportes
-http://200.115.120.1:8000/play/ca82266/index.m3u8
-#EXTINF:-1 tvg-id="SportsMaxNews.ve@SD" tvg-name="SportsMax News" tvg-logo="https://i.imgur.com/IjN1Nhm.png" tvg-language="spa" tvg-country="VE" group-title="🌎 América Latina • Esportes",SportsMax News
-#EXTGRP:🌎 América Latina • Esportes
-http://181.79.86.130:8000/play/a081/index.m3u8
+http://45.228.234.9:8000/play/a06b/index.m3u8
 #EXTINF:-1 tvg-id="SqalaTV.pe@SD" tvg-name="Sqala TV" tvg-logo="https://i.imgur.com/DJ05m8s.png" tvg-language="spa" tvg-country="PE" group-title="🌎 América Latina • Esportes",Sqala TV
 #EXTGRP:🌎 América Latina • Esportes
 https://live-evg8.tv360.bitel.com.pe/bitel/studiotvhuanta/playlist.m3u8
@@ -1377,7 +1374,7 @@ https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id=
 http://138.121.15.230:9002/WIN-SPORT/index.m3u8
 #EXTINF:-1 tvg-id="WinPlusFutbol.co@SD" tvg-name="Win+ Futbol" tvg-logo="https://i.imgur.com/0UN87vB.png" tvg-language="spa" tvg-country="CO" group-title="🌎 América Latina • Esportes",Win+ Futbol
 #EXTGRP:🌎 América Latina • Esportes
-http://181.78.12.119:16123/play/ch19/index.m3u8
+http://190.61.42.218:9000/play/a01s/index.m3u8
 #EXTINF:-1 tvg-id="AlternaTV.ar@SD" tvg-name="AlternaTV" tvg-logo="https://tv.alterna.ar/alternatv.png" tvg-language="spa" tvg-country="AR" group-title="🌎 América Latina • Filmes",AlternaTV
 #EXTGRP:🌎 América Latina • Filmes
 https://tv.alterna.ar/stream/hls/live.m3u8
@@ -1441,9 +1438,6 @@ https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
 #EXTINF:-1 tvg-id="StarChannel.cl@SD" tvg-name="Star Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" tvg-language="spa" tvg-country="CL" group-title="🌎 América Latina • Filmes",Star Channel
 #EXTGRP:🌎 América Latina • Filmes
 http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
-#EXTINF:-1 tvg-id="StarChannel.co@SD" tvg-name="Star Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" tvg-language="spa" tvg-country="CO" group-title="🌎 América Latina • Filmes",Star Channel
-#EXTGRP:🌎 América Latina • Filmes
-http://190.61.47.54:8000/play/a035/index.m3u8
 #EXTINF:-1 tvg-id="WarnerChannel.us@Colombia" tvg-name="Warner Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" tvg-language="spa" tvg-country="CO" group-title="🌎 América Latina • Filmes",Warner Channel
 #EXTGRP:🌎 América Latina • Filmes
 http://38.134.250.110:8000/play/a029/index.m3u8
@@ -1841,9 +1835,6 @@ http://45.171.64.30:6060/play/a010
 #EXTINF:-1 tvg-id="ConectaTV.mx@SD" tvg-name="Conecta TV" tvg-logo="https://i.imgur.com/qEk0QGa.png" tvg-language="spa" tvg-country="MX" group-title="🌎 América Latina • Música",Conecta TV
 #EXTGRP:🌎 América Latina • Música
 https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8
-#EXTINF:-1 tvg-id="CorazonTV.pa@SD" tvg-name="Corazon TV" tvg-logo="https://i.imgur.com/HVdbXku.png" tvg-language="spa" tvg-country="PA" group-title="🌎 América Latina • Música",Corazon TV
-#EXTGRP:🌎 América Latina • Música
-http://181.79.86.130:8000/play/a05d/index.m3u8
 #EXTINF:-1 tvg-id="CumbiaMix.ar@HD" tvg-name="Cumbia Mix" tvg-logo="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6901dfd41a05195b77301d7b/b306e57e4_Logo-TV-C.png" tvg-language="spa" tvg-country="AR" group-title="🌎 América Latina • Música",Cumbia Mix
 #EXTGRP:🌎 América Latina • Música
 https://cloud.tvomix.com/CUMBIAMIX/index.m3u8
@@ -2450,9 +2441,6 @@ https://rtmp.info/sanjosetv/envivo/playlist.m3u8
 #EXTINF:-1 tvg-id="SantelTV.co@SD" tvg-name="Santel TV" tvg-logo="https://i.imgur.com/jmJx0jo.png" tvg-language="spa" tvg-country="CO" group-title="🌎 América Latina • Cultura",Santel TV
 #EXTGRP:🌎 América Latina • Cultura
 https://tv3.bitstreaming.net:3540/live/santeltvlive.m3u8
-#EXTINF:-1 tvg-id="SenalU.ar@SD" tvg-name="Senal U" tvg-logo="https://i.ibb.co/yBYcKTj/Senal-U-Uncuyo-en-vivo-Online.png" tvg-language="spa" tvg-country="AR" group-title="🌎 América Latina • Cultura",Senal U
-#EXTGRP:🌎 América Latina • Cultura
-https://live20.bozztv.com/giatv/giatv-canal30tda/canal30tda/chunks.m3u8
 #EXTINF:-1 tvg-id="SuyaiTV.cl@HD" tvg-name="Suyai TV" tvg-logo="https://suyaitv.cl/wp-content/uploads/2024/10/ico_Suyai_TV_512.png" tvg-language="spa" tvg-country="CL" group-title="🌎 América Latina • Cultura",Suyai TV
 #EXTGRP:🌎 América Latina • Cultura
 https://trun.suyaitv.cl/memfs/1255a743-cd41-40a8-86c4-d264ee16ebf3.m3u8
@@ -3003,6 +2991,9 @@ http://15.204.246.24:8080/Canal13HD/index.m3u8
 #EXTINF:-1 tvg-id="Canal13.gt@SD" tvg-name="Canal 13" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/Canal_13_Guatemala_Logo.svg" tvg-language="spa" tvg-country="GT" group-title="🌎 América Latina • Geral",Canal 13
 #EXTGRP:🌎 América Latina • Geral
 http://190.61.101.11:7050/play/a07f/index.m3u8
+#EXTINF:-1 tvg-id="Canal13Chiquimula.gt@HD" tvg-name="Canal 13 Chiquimula" tvg-logo="https://www.tl.com.gt/assets/tlcom.jpg" tvg-language="spa" tvg-country="GT" group-title="🌎 América Latina • Geral",Canal 13 Chiquimula
+#EXTGRP:🌎 América Latina • Geral
+https://vs20.live.opencaster.com/canal13tlcom_bef56183/index.m3u8
 #EXTINF:-1 tvg-id="Canal13Esquipulas.gt@SD" tvg-name="Canal 13 Esquipulas" tvg-logo="https://i.imgur.com/INKZvlN.png" tvg-language="spa" tvg-country="GT" group-title="🌎 América Latina • Geral",Canal 13 Esquipulas
 #EXTGRP:🌎 América Latina • Geral
 https://tv91.hostingnuclear.com:19360/intercable/intercable.m3u8
@@ -3341,9 +3332,6 @@ https://tv.arkeo.cl:1936/clubtv/clubtv/playlist.m3u8
 #EXTINF:-1 tvg-id="CNCBugavision.co@SD" tvg-name="CNC Bugavision" tvg-logo="https://i.imgur.com/zJAwnvd.png" tvg-language="spa" tvg-country="CO" group-title="🌎 América Latina • Geral",CNC Bugavision
 #EXTGRP:🌎 América Latina • Geral
 https://movil.ejeserver.com/live/cncbuga.m3u8
-#EXTINF:-1 tvg-id="CNCMedellin.co@HD" tvg-name="CNC Medellin" tvg-logo="https://i.imgur.com/J1f4fNq.png" tvg-language="spa" tvg-country="CO" group-title="🌎 América Latina • Geral",CNC Medellin
-#EXTGRP:🌎 América Latina • Geral
-http://181.79.86.130:8000/play/a02o/index.m3u8
 #EXTINF:-1 tvg-id="CNCPereira.co@SD" tvg-name="CNC Pereira" tvg-logo="https://i.imgur.com/5vJ0aXH.png" tvg-language="spa" tvg-country="CO" group-title="🌎 América Latina • Geral",CNC Pereira
 #EXTGRP:🌎 América Latina • Geral
 https://cloudvideo.servers10.com:8081/latinchaneltv/index.m3u8
@@ -4206,12 +4194,15 @@ https://livestream.perucast.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="SenillosaTV.ar@SD" tvg-name="Senillosa TV" tvg-logo="https://yt3.ggpht.com/ytc/AKedOLTrvk7gv0uCQ8QdGREqv6Rtzm4F6UMetdxKub6D=s400-c-k-c0x00ffffff-no-rj" tvg-language="spa" tvg-country="AR" group-title="🌎 América Latina • Geral",Senillosa TV
 #EXTGRP:🌎 América Latina • Geral
 https://player.videohost.click/senillosatv/senillosatv/playlist.m3u8
+#EXTINF:-1 tvg-id="Sextavision.cl@SD" tvg-name="Sextavision" tvg-logo="https://i.imgur.com/mwUZBU9.png" tvg-language="spa" tvg-country="CL" group-title="🌎 América Latina • Geral",Sextavision
+#EXTGRP:🌎 América Latina • Geral
+https://5ff3d9babae13.streamlock.net/fzkqsdfray/fzkqsdfray/playlist.m3u8
+#EXTINF:-1 tvg-id="SicardiTV.ar@SD" tvg-name="Sicardi TV" tvg-logo="https://i.imgur.com/W2EUIL2.png" tvg-language="spa" tvg-country="AR" group-title="🌎 América Latina • Geral",Sicardi TV
+#EXTGRP:🌎 América Latina • Geral
+https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8
 #EXTINF:-1 tvg-id="SICOMTelevision.mx@XHPBZCTDT" tvg-name="SICOM Television" tvg-logo="https://i.imgur.com/dbJKErB.png" tvg-language="spa" tvg-country="MX" group-title="🌎 América Latina • Geral",SICOM Television
 #EXTGRP:🌎 América Latina • Geral
 https://5d0d1d7a6be9e.streamlock.net/sicom/canal1/playlist.m3u8
-#EXTINF:-1 tvg-id="SiembraTV.ve@SD" tvg-name="Siembra TV" tvg-logo="https://i.imgur.com/zRX91Xr.png" tvg-language="spa" tvg-country="VE" group-title="🌎 América Latina • Geral",Siembra TV
-#EXTGRP:🌎 América Latina • Geral
-https://cloud2.streaminglivehd.com:1936/siembratv/siembratv/playlist.m3u8
 #EXTINF:-1 tvg-id="SigloXXITV.bo@SD" tvg-name="Siglo XXI TV" tvg-logo="https://i.imgur.com/d1N2WzD.png" tvg-language="spa" tvg-country="BO" group-title="🌎 América Latina • Geral",Siglo XXI TV
 #EXTGRP:🌎 América Latina • Geral
 https://edge.enhdtv.com/sigloxxi/index.m3u8
@@ -4220,6 +4211,9 @@ https://edge.enhdtv.com/sigloxxi/index.m3u8
 #EXTVLCOPT:http-referrer=https://www.facebook.com/Siltv32
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome
 https://183.giatvcdn.com/giatv/giatv-SilTvOnline/SilTvOnline/playlist.m3u8
+#EXTINF:-1 tvg-id="SIPSETV81.mx@SD" tvg-name="SIPSE TV 8.1" tvg-logo="https://i.imgur.com/123P7dV.png" tvg-language="spa" tvg-country="MX" group-title="🌎 América Latina • Geral",SIPSE TV 8.1
+#EXTGRP:🌎 América Latina • Geral
+https://webprod.sipse.com.mx:8080/show/merida.m3u8
 #EXTINF:-1 tvg-id="SIPSETVCUN81.mx@SD" tvg-name="SIPSE TVCUN 8.1" tvg-logo="https://i.imgur.com/uiTgClU.png" tvg-language="spa" tvg-country="MX" group-title="🌎 América Latina • Geral",SIPSE TVCUN 8.1
 #EXTGRP:🌎 América Latina • Geral
 https://webprod.sipse.com.mx:8080/show/tvcun.m3u8
@@ -4250,9 +4244,6 @@ https://sproxy.solotv.cl/hls/live/fhd.m3u8
 #EXTINF:-1 tvg-id="SolTV.pe@SD" tvg-name="SolTV" tvg-logo="https://i.imgur.com/GtNkuAc.png" tvg-language="spa" tvg-country="PE" group-title="🌎 América Latina • Geral",SolTV
 #EXTGRP:🌎 América Latina • Geral
 https://5790d294af2dc.streamlock.net/streamtv/streamtv/playlist.m3u8
-#EXTINF:-1 tvg-id="SolTV.sv@SD" tvg-name="SolTV" tvg-logo="https://i.imgur.com/jaBxxpt.png" tvg-language="spa" tvg-country="SV" group-title="🌎 América Latina • Geral",SolTV
-#EXTGRP:🌎 América Latina • Geral
-https://videostream.shockmedia.com.ar/hls/canalsoltv/canalsoltv.m3u8
 #EXTINF:-1 tvg-id="SomosTV.ve@SD" tvg-name="Somos TV" tvg-logo="https://i.imgur.com/jOroeJZ.png" tvg-language="spa" tvg-country="VE" group-title="🌎 América Latina • Geral",Somos TV
 #EXTGRP:🌎 América Latina • Geral
 https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8
@@ -4289,7 +4280,7 @@ https://mundial.cpustream.com:8081/sullanatv/video.m3u8
 https://cnn.hostlagarto.com/supercanalhd/playlist.m3u8
 #EXTINF:-1 tvg-id="SuperCanal.pe@SD" tvg-name="Super Canal" tvg-logo="https://i.imgur.com/eotfCMd.png" tvg-language="spa" tvg-country="PE" group-title="🌎 América Latina • Geral",Super Canal
 #EXTGRP:🌎 América Latina • Geral
-https://live-evg7.tv360.bitel.com.pe/bitel/supercanalSRT/playlist.m3u8
+https://live.obslivestream.com/supercanal/index.m3u8
 #EXTINF:-1 tvg-id="SuperDigitalTV.do@SD" tvg-name="Super Digital TV" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3431-294x165-FFFFFF.jpg" tvg-language="spa" tvg-country="DO" group-title="🌎 América Latina • Geral",Super Digital TV
 #EXTGRP:🌎 América Latina • Geral
 https://cdn.streamrd.cloud/live/ch_kb5qe1zr.m3u8
@@ -4347,9 +4338,6 @@ https://cdn.streamingcpanel.com:3327/live/teleazullive.m3u8
 #EXTINF:-1 tvg-id="TeleDajabonTV.do@HD" tvg-name="Tele Dajabon TV" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3822-294x165-FFFFFF.jpg" tvg-language="spa" tvg-country="DO" group-title="🌎 América Latina • Geral",Tele Dajabon TV
 #EXTGRP:🌎 América Latina • Geral
 https://5790d294af2dc.streamlock.net/dajabon/dajabon/playlist.m3u8
-#EXTINF:-1 tvg-id="TeleFeBolivia.bo@SD" tvg-name="Tele Fe Bolivia" tvg-language="spa" tvg-country="BO" group-title="🌎 América Latina • Geral",Tele Fe Bolivia
-#EXTGRP:🌎 América Latina • Geral
-https://59d39900ebfb8.streamlock.net/telefehd/telefehd/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleMocoaCanal10.co@SD" tvg-name="Tele Mocoa Canal 10" tvg-logo="https://i.imgur.com/XHtpEfu.png" tvg-language="spa" tvg-country="CO" group-title="🌎 América Latina • Geral",Tele Mocoa Canal 10
 #EXTGRP:🌎 América Latina • Geral
 https://live.amelbatv.co:81/telemocoalive/index.m3u8
@@ -4869,6 +4857,9 @@ http://181.78.8.199:8000/play/a0if/index.m3u8
 #EXTINF:-1 tvg-id="VenevisionInternacional.ve@SD" tvg-name="Venevision Internacional" tvg-logo="https://i.imgur.com/vtGED07.jpg" tvg-language="spa" tvg-country="VE" group-title="🌎 América Latina • Geral",Venevision Internacional
 #EXTGRP:🌎 América Latina • Geral
 https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8
+#EXTINF:-1 tvg-id="VenezolanadeTelevision.ve@SD" tvg-name="Venezolana de Television" tvg-logo="https://i.imgur.com/FeRTDqz.png" tvg-language="spa" tvg-country="VE" group-title="🌎 América Latina • Geral",Venezolana de Television
+#EXTGRP:🌎 América Latina • Geral
+http://200.59.191.177:8000/play/a0l5/index.m3u8
 #EXTINF:-1 tvg-id="ViaAltomayo.pe@SD" tvg-name="Via Altomayo" tvg-logo="https://i.imgur.com/aJ4XExn.png" tvg-language="spa" tvg-country="PE" group-title="🌎 América Latina • Geral",Via Altomayo
 #EXTGRP:🌎 América Latina • Geral
 https://live.obslivestream.com/viaaltomayomux/index.m3u8
@@ -5007,12 +4998,18 @@ https://rtvelivestream.rtve.es/rtvesec/cat/24h_cat_main_dvr.m3u8
 #EXTINF:-1 tvg-id="Actualidad360.es@SD" tvg-name="Actualidad 360" tvg-logo="https://i.imgur.com/3YeTu0n.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Notícias",Actualidad 360
 #EXTGRP:🇪🇸 España • Notícias
 https://jmp2.uk/plu-67517fae5534bb0008187997.m3u8
+#EXTINF:-1 tvg-id="AtlanticoTelevision.es@HD" tvg-name="Atlantico Television" tvg-logo="https://i.imgur.com/JB5QkAw.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Notícias",Atlantico Television
+#EXTGRP:🇪🇸 España • Notícias
+https://live.atlanticotelevision.com/hls/hi/index.m3u8
 #EXTINF:-1 tvg-id="CanalSurNoticias.es@SD" tvg-name="Canal Sur Noticias" tvg-logo="https://i.imgur.com/A3JscwS.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Notícias",Canal Sur Noticias
 #EXTGRP:🇪🇸 España • Notícias
 https://cdnlive.codev8.net/rtvalive/smil:channel42.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="M95TelevisionMarbella.es@SD" tvg-name="M95 Television Marbella" tvg-logo="https://i.imgur.com/RzAkP1V.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Notícias",M95 Television Marbella
 #EXTGRP:🇪🇸 España • Notícias
 https://limited2.todostreaming.es/live/m95-livestream.m3u8
+#EXTINF:-1 tvg-id="MirameTV.es@SD" tvg-name="Mirame TV" tvg-logo="https://i.imgur.com/LK4pLgT.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Notícias",Mirame TV
+#EXTGRP:🇪🇸 España • Notícias
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=13696&live=1
 #EXTINF:-1 tvg-id="Onda15TV.es@SD" tvg-name="Onda 15 TV" tvg-logo="https://i.imgur.com/mUrZz9O.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Notícias",Onda 15 TV
 #EXTGRP:🇪🇸 España • Notícias
 https://cloudvideo.servers10.com:8081/8034/index.m3u8
@@ -5029,6 +5026,9 @@ https://directes-tv-int.3catdirectes.cat/live-content/beauties-hls/master.m3u8
 #EXTGRP:🇪🇸 España • Notícias
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://liveingesta318.cdnmedia.tv/badalonatvlive/smil:live.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="DAZNF1.uk@Spain" tvg-name="DAZN F1" tvg-logo="https://i.imgur.com/yFCr5XX.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Esportes",DAZN F1
+#EXTGRP:🇪🇸 España • Esportes
+http://45.134.141.161:2200/ARG/Formula_1_HD/index.m3u8
 #EXTINF:-1 tvg-id="RealMadridTV.es@SD" tvg-name="Real Madrid TV" tvg-logo="https://i.imgur.com/5pMo7dL.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Esportes",Real Madrid TV
 #EXTGRP:🇪🇸 España • Esportes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -5274,9 +5274,12 @@ https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8
 #EXTINF:-1 tvg-id="CetelmonTV.es@SD" tvg-name="Cetelmon TV" tvg-logo="https://i.imgur.com/GGn7itj.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Cultura",Cetelmon TV
 #EXTGRP:🇪🇸 España • Cultura
 http://player.cetelmon.tv/protecteddfd43c2f3a8b41f3f28582bf8993aca6/992_high.m3u8
+#EXTINF:-1 tvg-id="Condavision.es@SD" tvg-name="Condavision" tvg-logo="https://i.imgur.com/dlrazec.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Cultura",Condavision
+#EXTGRP:🇪🇸 España • Cultura
+https://5f71743aa95e4.streamlock.net:1936/Condavision/endirecto/playlist.m3u8
 #EXTINF:-1 tvg-id="EWTNEspana.es@SD" tvg-name="EWTN Espana" tvg-logo="https://i.imgur.com/KvpMbkd.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Cultura",EWTN Espana
 #EXTGRP:🇪🇸 España • Cultura
-https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/q6xkg9py/480/chunklist.m3u8
+https://1211313014.rsc.cdn77.org/1211313014/index.m3u8
 #EXTINF:-1 tvg-id="HamaikaTelebista.es@SD" tvg-name="Hamaika Telebista" tvg-logo="https://i.imgur.com/HR3G3Ie.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Cultura",Hamaika Telebista
 #EXTGRP:🇪🇸 España • Cultura
 https://cdn3.wowza.com/1/RERMR282dnU5eE5Z/OHY0dVFs/hls/live/playlist.m3u8
@@ -5395,6 +5398,9 @@ https://cdnlive.codev8.net/rtvalive/smil:channel22.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalSurAndalucia.es@SD" tvg-name="Canal Sur Andalucia" tvg-logo="https://i.imgur.com/lznnA4v.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Geral",Canal Sur Andalucia
 #EXTGRP:🇪🇸 España • Geral
 https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8
+#EXTINF:-1 tvg-id="CanalCosta.es@SD" tvg-name="CanalCosta" tvg-logo="https://i.imgur.com/ap4FmYb.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Geral",CanalCosta
+#EXTGRP:🇪🇸 España • Geral
+https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8
 #EXTINF:-1 tvg-id="CMMTV.es@HD" tvg-name="CMM TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/CMMedia.svg/960px-CMMedia.svg.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Geral",CMM TV
 #EXTGRP:🇪🇸 España • Geral
 https://cdnapisec.kaltura.com/p/2288691/sp/228869100/playManifest/entryId/1_gnz6ity9/protocol/https/format/applehttp/flavorIds/1_a9gxgxzy,1_v71ryg4b,1_vbfvtjw6,1_obo1bqsx,1_3shk3s5d/a.m3u8
@@ -5432,6 +5438,9 @@ https://streaming004.gestec-video.com/hls/FTV.m3u8
 #EXTINF:-1 tvg-id="FuerteventuraTV.es@SD" tvg-name="Fuerteventura TV" tvg-logo="https://i.ibb.co/MpvjCzC/Fuerteventura-tv-service-webtv-488969d1-1.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Geral",Fuerteventura TV
 #EXTGRP:🇪🇸 España • Geral
 https://5c0956165db0b.streamlock.net/ftv/directo/.m3u8
+#EXTINF:-1 tvg-id="GaliciaTVAmerica.es@SD" tvg-name="Galicia TV America" tvg-logo="https://i.imgur.com/s59AaqG.png" tvg-language="glg;spa" tvg-country="ES" group-title="🇪🇸 España • Geral",Galicia TV America
+#EXTGRP:🇪🇸 España • Geral
+http://200.59.191.177:8000/play/a0p7/index.m3u8
 #EXTINF:-1 tvg-id="GoienaEus.es@SD" tvg-name="Goiena Eus" tvg-logo="https://i.imgur.com/eaLIJzK.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Geral",Goiena Eus
 #EXTGRP:🇪🇸 España • Geral
 https://zuzenean.goienamedia.eus/goiena-telebista.m3u8
@@ -5509,6 +5518,9 @@ https://nlb2-live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/master.m3u8
 #EXTINF:-1 tvg-id="Telemadrid.es@HD" tvg-name="Telemadrid" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/TeleMadrid.svg/960px-TeleMadrid.svg.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Geral",Telemadrid
 #EXTGRP:🇪🇸 España • Geral
 https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNTgxMTEyIn0.kqriAMUkHT6m0V6wkCHJum_EUyL4PAi1zJMKlfmYHEU/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="Teleonuba.es@SD" tvg-name="Teleonuba" tvg-logo="https://i.imgur.com/cHMfmO7.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Geral",Teleonuba
+#EXTGRP:🇪🇸 España • Geral
+https://5f71743aa95e4.streamlock.net:1936/Teleonuba/endirecto/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleVigo.es@SD" tvg-name="TeleVigo" tvg-logo="https://i.imgur.com/4iVmlFa.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Geral",TeleVigo
 #EXTGRP:🇪🇸 España • Geral
 #EXTVLCOPT:http-referrer=http://www.televigo.com
@@ -5519,6 +5531,9 @@ https://cloud.streamingconnect.tv/hls/telearanda/telearanda.m3u8
 #EXTINF:-1 tvg-id="TelevisionCanaria.es@SD" tvg-name="Television Canaria" tvg-logo="https://rtvc.es/archivos/2020/03/logo-mobilretina.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Geral",Television Canaria
 #EXTGRP:🇪🇸 España • Geral
 https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TenerifePlusTV.es@Main" tvg-name="Tenerife Plus TV" tvg-logo="https://www.tenerifeplus.tv/assets/logo/tfplus.svg" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Geral",Tenerife Plus TV
+#EXTGRP:🇪🇸 España • Geral
+https://k20.usastreams.com:8081/tenerifeplus/index.m3u8
 #EXTINF:-1 tvg-id="TitoTV.es@HD" tvg-name="Tito TV" tvg-logo="https://tvomix.com/Logos/Titotv.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Geral",Tito TV
 #EXTGRP:🇪🇸 España • Geral
 https://cloud.tvomix.com/TITOTV/index.m3u8
@@ -5927,9 +5942,6 @@ https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 #EXTINF:-1 tvg-id="GolazoNetwork.us@SD" tvg-name="Golazo Network" tvg-logo="https://images.pluto.tv/channels/63a0e33a45264d000850ed7e/colorLogoPNG_1731835813404.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",Golazo Network
 #EXTGRP:🇺🇸 United States • Esportes
 https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
-#EXTINF:-1 tvg-id="GolfChannel.us@SD" tvg-name="Golf Channel" tvg-logo="https://i.imgur.com/Lgux6Ik.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",Golf Channel
-#EXTGRP:🇺🇸 United States • Esportes
-https://tvsen6.aynaott.com/golfchannel/index.m3u8
 #EXTINF:-1 tvg-id="HBCUGOSports.us@SD" tvg-name="HBCU-GO Sports" tvg-logo="https://i.imgur.com/TY6sx5W.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",HBCU-GO Sports
 #EXTGRP:🇺🇸 United States • Esportes
 https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
@@ -5954,9 +5966,6 @@ https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_cha
 #EXTINF:-1 tvg-id="NFLChannel.us@SD" tvg-name="NFL Channel" tvg-logo="https://i.imgur.com/mPGtwAP.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",NFL Channel
 #EXTGRP:🇺🇸 United States • Esportes
 https://pb-we3ltka9xobj6.akamaized.net/master.m3u8
-#EXTINF:-1 tvg-id="NFLNetwork.us@SD" tvg-name="NFL Network" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",NFL Network
-#EXTGRP:🇺🇸 United States • Esportes
-https://tvsen6.aynaott.com/nfl/index.m3u8
 #EXTINF:-1 tvg-id="NHLNetwork.us@SD" tvg-name="NHL Network" tvg-logo="https://i.imgur.com/UNZ8bef.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",NHL Network
 #EXTGRP:🇺🇸 United States • Esportes
 https://nhl-firetv.amagi.tv/playlist.m3u8
@@ -6701,7 +6710,7 @@ https://fd18f1cadd404894a31a3362c5f319bd.mediatailor.us-east-1.amazonaws.com/v1/
 https://jmp2.uk/plu-5f24662bebe0f0000767de32.m3u8
 #EXTINF:-1 tvg-id="Survivor.us@SD" tvg-name="Survivor" tvg-logo="https://i.imgur.com/Zz9SgY8.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Séries",Survivor
 #EXTGRP:🇺🇸 United States • Séries
-https://jmp2.uk/plu-6874ac742704ca31d815b8ed.m3u8
+https://jmp2.uk/plu-5f21e7b24744c60007c1f6fc.m3u8
 #EXTINF:-1 tvg-id="Telecyan.us@HD" tvg-name="Telecyan" tvg-logo="https://i.imgur.com/9BnHCj5.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Séries",Telecyan
 #EXTGRP:🇺🇸 United States • Séries
 https://183.giatvcdn.com/giatvplayout7/giatv-211227/playlist.m3u8
@@ -6717,7 +6726,7 @@ https://jmp2.uk/plu-5f21e8a6e2f12b000755afdb.m3u8
 #EXTINF:-1 tvg-id="TheAsylum.us@US" tvg-name="The Asylum" tvg-logo="https://i.imgur.com/dx9tt1B.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Séries",The Asylum
 #EXTGRP:🇺🇸 United States • Séries
 https://d1i3g4v4xlfhad.cloudfront.net/The_Asylum.m3u8
-#EXTINF:-1 tvg-id="TheBobRossChannel.us@SD" tvg-name="The Bob Ross Channel" tvg-logo="https://i.imgur.com/gFHKCbZ.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Séries",The Bob Ross Channel
+#EXTINF:-1 tvg-id="TheBobRossChannel.us@SD" tvg-name="The Bob Ross Channel" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Séries",The Bob Ross Channel
 #EXTGRP:🇺🇸 United States • Séries
 https://jmp2.uk/plu-5f36d726234ce10007784f2a.m3u8
 #EXTINF:-1 tvg-id="TheChallenge.us@CA" tvg-name="The Challenge" tvg-logo="https://images.pluto.tv/channels/64f8a22a3efb510008245df0/colorLogoPNG.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Séries",The Challenge
@@ -6851,7 +6860,7 @@ https://pb-2rv53xe17yzvq.akamaized.net/Court_TV_US.m3u8
 https://jmp2.uk/plu-657880c46e4f6a00087404d0.m3u8
 #EXTINF:-1 tvg-id="CuriosityNOW.de@EN" tvg-name="Curiosity NOW" tvg-logo="https://i.imgur.com/gJ9eMaG.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Documentários",Curiosity NOW
 #EXTGRP:🇺🇸 United States • Documentários
-https://amg00170-amg00170c4-samsung-gb-4232.playouts.now.amagi.tv/playlist.m3u8
+https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="DangerTV.us@SD" tvg-name="Danger TV" tvg-logo="https://i.imgur.com/4aTk45R.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Documentários",Danger TV
 #EXTGRP:🇺🇸 United States • Documentários
 https://dk0n7jh428tzj.cloudfront.net/v1/dangertv/samsungheadend_us/latest/main/hls/playlist.m3u8
@@ -6899,6 +6908,9 @@ https://jmp2.uk/plu-62e92a58f3e4290007290c96.m3u8
 #EXTINF:-1 tvg-id="PlutoTVScience.us@US" tvg-name="Pluto TV Science" tvg-logo="https://i.imgur.com/uhunRoU.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Documentários",Pluto TV Science
 #EXTGRP:🇺🇸 United States • Documentários
 https://jmp2.uk/plu-563a970aa1a1f7fe7c9daad7.m3u8
+#EXTINF:-1 tvg-id="Reelz.us@SD" tvg-name="Reelz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Reelz.svg/960px-Reelz.svg.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Documentários",Reelz
+#EXTGRP:🇺🇸 United States • Documentários
+https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="ReelzFamousInfamous.us@HD" tvg-name="Reelz Famous & Infamous" tvg-logo="https://i.imgur.com/czrTtNK.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Documentários",Reelz Famous & Infamous
 #EXTGRP:🇺🇸 United States • Documentários
 https://linear-190.frequency.stream/mt/vizio/190/hls/master/playlist.m3u8
@@ -6974,9 +6986,6 @@ https://jmp2.uk/plu-6824cda00101510f9eeaa011.m3u8
 #EXTINF:-1 tvg-id="Rugrats.us@LatAm" tvg-name="Rugrats" tvg-logo="https://images.pluto.tv/channels/5ea7215005d66d0007e8128a/colorLogoPNG.png" tvg-language="spa" tvg-country="US" group-title="🇺🇸 United States • Infantil",Rugrats
 #EXTGRP:🇺🇸 United States • Infantil
 https://jmp2.uk/plu-5ea7215005d66d0007e8128a.m3u8
-#EXTINF:-1 tvg-id="Shinchan.us@SD" tvg-name="Shin-chan" tvg-logo="https://image.tmdb.org/t/p/original/fIYWvHIeqc1A9D4PyayFkgjRxCh.png" tvg-language="eng;spa;hin" tvg-country="US" group-title="🇺🇸 United States • Infantil",Shin-chan
-#EXTGRP:🇺🇸 United States • Infantil
-https://live20.bozztv.com/giatvplayout7/giatv-210780/index.m3u8
 #EXTINF:-1 tvg-id="StarzKidsFamily.us@East" tvg-name="Starz Kids & Family" tvg-logo="https://i.imgur.com/eE9FzEP.png" tvg-language="eng;spa" tvg-country="US" group-title="🇺🇸 United States • Infantil",Starz Kids & Family
 #EXTGRP:🇺🇸 United States • Infantil
 http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
@@ -7049,6 +7058,9 @@ https://d18fcxaqfnwjhj.cloudfront.net/CDN_Ingest/MCN6_MUSIC.smil/Playlist.m3u8
 #EXTINF:-1 tvg-id="MeTVToons.us@SD" tvg-name="MeTV Toons" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/MeTV_Toons.png/250px-MeTV_Toons.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Infantil",MeTV Toons
 #EXTGRP:🇺🇸 United States • Infantil
 https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
+#EXTINF:-1 tvg-id="NickJr.us@East" tvg-name="Nick Jr." tvg-logo="https://i.imgur.com/KT4tdQs.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Infantil",Nick Jr.
+#EXTGRP:🇺🇸 United States • Infantil
+https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMjkiLCJjaGFpbiI6InIyIiwidHMiOjE3OTU1Mzc2NjY0OTZ9
 #EXTINF:-1 tvg-id="NickJrPlutoTV.us@CA" tvg-name="Nick Jr. Pluto TV" tvg-logo="https://images.pluto.tv/channels/62bdb75c3afd1200079146a6/colorLogoPNG.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Infantil",Nick Jr. Pluto TV
 #EXTGRP:🇺🇸 United States • Infantil
 https://jmp2.uk/plu-62bdb75c3afd1200079146a6.m3u8
@@ -7154,7 +7166,7 @@ https://jmp2.uk/plu-6093f7b5bb49b90007cecaad.m3u8
 #EXTINF:-1 tvg-id="SuperSpongeBob.us@Italy" tvg-name="Super! SpongeBob" tvg-logo="https://i.imgur.com/65wxNn4.png" tvg-language="ita" tvg-country="US" group-title="🇺🇸 United States • Infantil",Super! SpongeBob
 #EXTGRP:🇺🇸 United States • Infantil
 https://jmp2.uk/plu-6093f9281db477000759fce0.m3u8
-#EXTINF:-1 tvg-id="DreamWorksChannelLatinAmerica.us@Panregional" tvg-name="DreamWorks Channel Latin America" tvg-language="spa" tvg-country="US" group-title="🇺🇸 United States • Animação",DreamWorks Channel Latin America
+#EXTINF:-1 tvg-id="DreamWorksChannelLatinAmerica.us@Panregional" tvg-name="DreamWorks Channel Latin America" tvg-logo="https://i.imgur.com/mZnH8ep.png" tvg-language="spa" tvg-country="US" group-title="🇺🇸 United States • Animação",DreamWorks Channel Latin America
 #EXTGRP:🇺🇸 United States • Animação
 http://138.121.15.230:9002/DREAMWORKS/index.m3u8
 #EXTINF:-1 tvg-id="LasTortugasNinja.us@LatAm" tvg-name="Las Tortugas Ninja" tvg-logo="https://i.imgur.com/urJdNc9.png" tvg-language="spa" tvg-country="US" group-title="🇺🇸 United States • Animação",Las Tortugas Ninja
@@ -7577,9 +7589,6 @@ https://d4whmvwm0rdvi.cloudfront.net/10007/99993017/hls/master.m3u8?ads.xumo_cha
 #EXTINF:-1 tvg-id="StoriesbyAMC.us@PlutoTV" tvg-name="Stories by AMC" tvg-logo="https://i.imgur.com/QJtwJoS.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Entretenimento",Stories by AMC
 #EXTGRP:🇺🇸 United States • Entretenimento
 https://amc-amcpresents-1-us.xumo.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TalkinLiveClassicsTV.us@SD" tvg-name="Talkin Live Classics TV" tvg-logo="https://play-lh.googleusercontent.com/qt4POaxei89y6DP7sRJlRNv-yo4jlG3HuVO2Jb54Rf6T7aJ-j7RLG2z4aY9YrU5d0Q=w240-h480-rw" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Entretenimento",Talkin Live Classics TV
-#EXTGRP:🇺🇸 United States • Entretenimento
-https://2-fss-1.streamhoster.com/pl_122/206338-3120682-1/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleBoston.us@SD" tvg-name="Tele Boston" tvg-logo="https://i.imgur.com/xeTtup8.png" tvg-language="fra;eng;acf" tvg-country="US" group-title="🇺🇸 United States • Entretenimento",Tele Boston
 #EXTGRP:🇺🇸 United States • Entretenimento
 https://tv2.fastcast4u.com:3238/live/radiotelebostonlive.m3u8
@@ -7707,6 +7716,9 @@ https://tgn.bozztv.com/watc57/watc57-harmony/watc57-harmony/index.m3u8
 #EXTINF:-1 tvg-id="LIVExLIVE.us@SD" tvg-name="LIVExLIVE" tvg-logo="https://i.imgur.com/KFzEoed.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Música",LIVExLIVE
 #EXTGRP:🇺🇸 United States • Música
 https://livestream.liveone.com/lc1/p1.m3u8
+#EXTINF:-1 tvg-id="MTVLive.us@SD" tvg-name="MTV Live" tvg-logo="https://i.imgur.com/3UByLqb.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Música",MTV Live
+#EXTGRP:🇺🇸 United States • Música
+http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 #EXTINF:-1 tvg-id="MTVSpankinNew.us@CA" tvg-name="MTV Spankin' New" tvg-logo="https://images.pluto.tv/channels/6541010f770cf1000866be98/colorLogoPNG.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Música",MTV Spankin' New
 #EXTGRP:🇺🇸 United States • Música
 https://jmp2.uk/plu-6541010f770cf1000866be98.m3u8
@@ -8019,6 +8031,9 @@ https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/olelo/G0125_011/playlist.m3u8
 #EXTINF:-1 tvg-id="RadiantTV.us@SD" tvg-name="RadiantTV" tvg-logo="https://static.wixstatic.com/media/ba7a6c_6cc667c69cf24b94934b9d7f2e9853a5~mv2.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Cultura",RadiantTV
 #EXTGRP:🇺🇸 United States • Cultura
 https://rpn.bozztv.com/radiant/radiant/radiant/index.m3u8
+#EXTINF:-1 tvg-id="RealLifeNetwork.us@HD" tvg-name="Real Life Network" tvg-logo="https://i.imgur.com/spffjYg.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Cultura",Real Life Network
+#EXTGRP:🇺🇸 United States • Cultura
+https://300abc84139140e9b7942f8bfa6edc1a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1170-REALLIFENETWORK-FREECAST/mt/freecast/1170/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="RTNChicago.us@SD" tvg-name="RTN Chicago" tvg-logo="https://i.ibb.co/wwchqYk/889dc1-937ba3d8d4ed4331a668a1c544766318-mv2.png" tvg-language="ron;eng" tvg-country="US" group-title="🇺🇸 United States • Cultura",RTN Chicago
 #EXTGRP:🇺🇸 United States • Cultura
 https://651c69fa2ff4e.streamlock.net/3707/live1/chunklist.m3u8
@@ -8358,6 +8373,9 @@ https://a-cdn.klowdtv.com/live3/entrepreneurtv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="FashionFinds.us@SD" tvg-name="Fashion Finds" tvg-logo="https://i.imgur.com/GvDRZgq.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Variedades",Fashion Finds
 #EXTGRP:🇺🇸 United States • Variedades
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc5us/master.m3u8
+#EXTINF:-1 tvg-id="FINTECHTV.us@HD" tvg-name="FINTECH.TV" tvg-logo="https://i.imgur.com/r4gzSAM.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Variedades",FINTECH.TV
+#EXTGRP:🇺🇸 United States • Variedades
+https://ftv247iovescdn1.fintech.tv/hls/main.m3u8
 #EXTINF:-1 tvg-id="FoxBusinessNetwork.us@SD" tvg-name="Fox Business Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Fox_Business.svg/960px-Fox_Business.svg.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Variedades",Fox Business Network
 #EXTGRP:🇺🇸 United States • Variedades
 https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
@@ -9428,21 +9446,6 @@ https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 #EXTINF:-1 tvg-id="MUTV.uk@SD" tvg-name="MUTV" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1834.png" tvg-language="eng" tvg-country="UK" group-title="🇬🇧 United Kingdom • Esportes",MUTV
 #EXTGRP:🇬🇧 United Kingdom • Esportes
 https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
-#EXTINF:-1 tvg-id="SkySportsF1.uk@SD" tvg-name="Sky Sports F1" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1306.png" tvg-language="eng" tvg-country="UK" group-title="🇬🇧 United Kingdom • Esportes",Sky Sports F1
-#EXTGRP:🇬🇧 United Kingdom • Esportes
-#EXTVLCOPT:http-referrer=https://stmify.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
-https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8
-#EXTINF:-1 tvg-id="SkySportsNews.uk@SD" tvg-name="Sky Sports News" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png" tvg-language="eng" tvg-country="UK" group-title="🇬🇧 United Kingdom • Esportes",Sky Sports News
-#EXTGRP:🇬🇧 United Kingdom • Esportes
-#EXTVLCOPT:http-referrer=https://stmify.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8
-#EXTINF:-1 tvg-id="SkySportsNFL.uk@SD" tvg-name="Sky Sports NFL" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1333.png" tvg-language="eng" tvg-country="UK" group-title="🇬🇧 United Kingdom • Esportes",Sky Sports NFL
-#EXTGRP:🇬🇧 United Kingdom • Esportes
-#EXTVLCOPT:http-referrer=https://stmify.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
-https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8
 #EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk@SD" tvg-name="Strongman Champions League" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/30ccc088-dca7-4458-ad5a-328fef06e1ca-width200-quality90.png" tvg-language="eng" tvg-country="UK" group-title="🇬🇧 United Kingdom • Esportes",Strongman Champions League
 #EXTGRP:🇬🇧 United Kingdom • Esportes
 https://rightsboosterltd-scl-1-be.samsung.wurl.tv/playlist.m3u8
@@ -9903,16 +9906,15 @@ http://45.186.254.75:8000/play/a0en/index.m3u8
 #EXTINF:-1 tvg-id="DSports2.us@Panregional" tvg-name="DSports 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/DIRECTV_Sports_2_Latin_America_%282018%29.svg/960px-DIRECTV_Sports_2_Latin_America_%282018%29.svg.png" tvg-language="spa" group-title="🌐 International • Esportes",DSports 2
 #EXTGRP:🌐 International • Esportes
 http://45.134.141.161:2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="ESPN5LatinAmerica.us@South" tvg-name="ESPN 5 Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png" tvg-language="spa" group-title="🌐 International • Esportes",ESPN 5 Latin America
+#EXTGRP:🌐 International • Esportes
+http://181.78.12.119:16123/play/ch19/index.m3u8
 #EXTINF:-1 tvg-id="TNTSports.ar@HD" tvg-name="TNT Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" tvg-language="spa" group-title="🌐 International • Esportes",TNT Sports
 #EXTGRP:🌐 International • Esportes
 http://181.78.79.131:8000/play/a0mo
 #EXTINF:-1 tvg-id="RacerSelect.us@SD" tvg-name="Racer Select" tvg-logo="https://i.imgur.com/CurtYvn.png" tvg-language="eng" group-title="🌐 International • Esportes",Racer Select
 #EXTGRP:🌐 International • Esportes
 https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Sport1Baltic.ua@SD" tvg-name="Sport 1 Baltic" tvg-logo="https://i.imgur.com/aBY7QK4.png" tvg-language="rus;eng;ukr" group-title="🌐 International • Esportes",Sport 1 Baltic
-#EXTGRP:🌐 International • Esportes
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/461/index.m3u8
 #EXTINF:-1 tvg-id="DAZNDartsxPlutoTV.de@DACH" tvg-name="DAZN Darts x Pluto TV" tvg-logo="https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png" tvg-language="deu" group-title="🌐 International • Esportes",DAZN Darts x Pluto TV
 #EXTGRP:🌐 International • Esportes
 https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8
@@ -10147,10 +10149,6 @@ https://nginx.smashradiott.com/hls/program/master.m3u8
 #EXTINF:-1 tvg-id="TheGrahamNortonShow.uk@SD" tvg-name="The Graham Norton Show" tvg-logo="https://image.tmdb.org/t/p/w500/xZkWYamzlT6nFu9MI2Rr6NkjedX.png" tvg-language="eng" group-title="🌐 International • Entretenimento",The Graham Norton Show
 #EXTGRP:🌐 International • Entretenimento
 https://jmp2.uk/plu-66166ce7aec96800080f6bd3.m3u8
-#EXTINF:-1 tvg-id="13emeRue.fr@SD" tvg-name="13eme Rue" tvg-logo="https://i.imgur.com/k0DCMTL.png" tvg-language="fra" group-title="🌐 International • Entretenimento",13eme Rue
-#EXTGRP:🌐 International • Entretenimento
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://192.99.186.30/stream/251/index.m3u8
 #EXTINF:-1 tvg-id="AllehassenChris.de@DACH" tvg-name="Alle hassen Chris" tvg-logo="https://images.pluto.tv/channels/622f6e1e2792150007e0b2ff/colorLogoPNG.png" tvg-language="deu" group-title="🌐 International • Entretenimento",Alle hassen Chris
 #EXTGRP:🌐 International • Entretenimento
 https://jmp2.uk/plu-622f6e1e2792150007e0b2ff.m3u8
@@ -10279,9 +10277,6 @@ https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8
 #EXTGRP:🌐 International • Geral
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
-#EXTINF:-1 tvg-id="Svoboda.ru@SD" tvg-name="Svoboda" tvg-logo="https://web02.antik.sk/assets/img/channels/db23090472360f39401398f924a47461.svg" tvg-language="rus" group-title="🌐 International • Geral",Svoboda
-#EXTGRP:🌐 International • Geral
-http://88.212.15.50/live/svoboda/index.m3u8
 #EXTINF:-1 tvg-id="TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD" tvg-name="TV5Monde France Belgium Switzerland Monaco" tvg-logo="https://i.imgur.com/WmRbudc.png" tvg-language="fra" group-title="🌐 International • Geral",TV5Monde France Belgium Switzerland Monaco
 #EXTGRP:🌐 International • Geral
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/playlist.m3u8
@@ -10411,6 +10406,9 @@ https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8
 #EXTINF:-1 tvg-id="KTV2.kw@SD" tvg-name="KTV 2" tvg-logo="https://i.imgur.com/hB57mNh.png" tvg-language="eng" tvg-country="KW" group-title="🏳️ Other Countries • Notícias",KTV 2
 #EXTGRP:🏳️ Other Countries • Notícias
 https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="LN247.ng@SD" tvg-name="LN247" tvg-logo="https://i.imgur.com/s6PUehQ.jpg" tvg-language="eng" tvg-country="NG" group-title="🏳️ Other Countries • Notícias",LN247
+#EXTGRP:🏳️ Other Countries • Notícias
+https://vcpout-lw-wdc-01-sp.ceflixcdn.com/ln247/stream6/playlist.m3u8
 #EXTINF:-1 tvg-id="LN24SA.za@SD" tvg-name="LN24SA" tvg-logo="https://i.imgur.com/Hg5YTwu.png" tvg-language="eng" tvg-country="ZA" group-title="🏳️ Other Countries • Notícias",LN24SA
 #EXTGRP:🏳️ Other Countries • Notícias
 https://cdnstack.internetmultimediaonline.org/ln24/ln24.stream/playlist.m3u8
@@ -10483,6 +10481,9 @@ https://mumbai-edge.smartplaytv.in/RTIndia/index.m3u8
 #EXTINF:-1 tvg-id="SABCNews.za@SD" tvg-name="SABC News" tvg-logo="https://i.imgur.com/liLta8j.png" tvg-language="eng" tvg-country="ZA" group-title="🏳️ Other Countries • Notícias",SABC News
 #EXTGRP:🏳️ Other Countries • Notícias
 https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/master.m3u8
+#EXTINF:-1 tvg-id="SilverbirdNews24.ng@SD" tvg-name="Silverbird News 24" tvg-logo="https://i.imgur.com/9jcV9oG.png" tvg-language="eng" tvg-country="NG" group-title="🏳️ Other Countries • Notícias",Silverbird News 24
+#EXTGRP:🏳️ Other Countries • Notícias
+https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_029/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="SkyNews.ie@SD" tvg-name="Sky News" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1404.png" tvg-language="eng" tvg-country="IE" group-title="🏳️ Other Countries • Notícias",Sky News
 #EXTGRP:🏳️ Other Countries • Notícias
 https://dash4.antik.sk/live/test_skynews/playlist.m3u8
@@ -11892,9 +11893,6 @@ https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/ind
 #EXTINF:-1 tvg-id="SkyNewsArabiaVertical.ae@HD" tvg-name="Sky News Arabia Vertical" tvg-logo="https://i.imgur.com/FjtzQQs.png" tvg-language="ara" tvg-country="AE" group-title="🏳️ Other Countries • Notícias",Sky News Arabia Vertical
 #EXTGRP:🏳️ Other Countries • Notícias
 https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m3u8
-#EXTINF:-1 tvg-id="SkyNewsUrdu.pk@SD" tvg-name="Sky News Urdu" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/sky-news-urdu-pk.png" tvg-language="urd" tvg-country="PK" group-title="🏳️ Other Countries • Notícias",Sky News Urdu
-#EXTGRP:🏳️ Other Countries • Notícias
-https://lbgo.bozztv.com/ssh101/ssh101/skynews/playlist.m3u8
 #EXTINF:-1 tvg-id="Sochi24.ru@SD" tvg-name="Sochi24" tvg-logo="https://i.imgur.com/iwWxkl6.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Notícias",Sochi24
 #EXTGRP:🏳️ Other Countries • Notícias
 http://serv30.vintera.tv:8081/sochi/sochi24_tv/playlist.m3u8
@@ -11934,18 +11932,18 @@ https://fta.ektv.in/live/588/master.m3u8
 #EXTINF:-1 tvg-id="SwarajExpressSMBC.in@SD" tvg-name="Swaraj Express SMBC" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SMBC_TV.png" tvg-language="hin" tvg-country="IN" group-title="🏳️ Other Countries • Notícias",Swaraj Express SMBC
 #EXTGRP:🏳️ Other Countries • Notícias
 https://cdn.pishow.tv/ott/live/477/master.m3u8
-#EXTINF:-1 tvg-id="SwatantraTV.in@SD" tvg-name="Swatantra TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swatantra_News.png" tvg-language="tel" tvg-country="IN" group-title="🏳️ Other Countries • Notícias",Swatantra TV
-#EXTGRP:🏳️ Other Countries • Notícias
-https://mumbai-edge.smartplaytv.in/SwatantraTV/index.m3u8
 #EXTINF:-1 tvg-id="Syri.al@SD" tvg-name="Syri" tvg-logo="https://i.imgur.com/EEHyKdL.jpeg" tvg-language="sqi" tvg-country="AL" group-title="🏳️ Other Countries • Notícias",Syri
 #EXTGRP:🏳️ Other Countries • Notícias
 https://stream.syritv.al/live/syritv/playlist.m3u8
 #EXTINF:-1 tvg-id="SyriaTV.sy@SD" tvg-name="Syria TV" tvg-logo="https://i.imgur.com/FjuVuXF.jpeg" tvg-language="ara" tvg-country="SY" group-title="🏳️ Other Countries • Notícias",Syria TV
 #EXTGRP:🏳️ Other Countries • Notícias
-https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6017
 #EXTINF:-1 tvg-id="TNews.in@SD" tvg-name="T News" tvg-logo="https://dtil.tmsimg.com/assets/s143919_ld_h15_aa.png?lock=720x540" tvg-language="tel" tvg-country="IN" group-title="🏳️ Other Countries • Notícias",T News
 #EXTGRP:🏳️ Other Countries • Notícias
 https://mumbai-edge.smartplaytv.in/TNews/index.m3u8
+#EXTINF:-1 tvg-id="TamilJanam.in@SD" tvg-name="Tamil Janam" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Janam_Tamil.png" tvg-language="tam" tvg-country="IN" group-title="🏳️ Other Countries • Notícias",Tamil Janam
+#EXTGRP:🏳️ Other Countries • Notícias
+https://mumt01.tangotv.in/O5aw8Zn3JANAMTVTAMIL/index.m3u8
 #EXTINF:-1 tvg-id="TaraTV.in@SD" tvg-name="Tara TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tara_TV.png" tvg-language="ben" tvg-country="IN" group-title="🏳️ Other Countries • Notícias",Tara TV
 #EXTGRP:🏳️ Other Countries • Notícias
 https://stream.ottlive.co.in/taratv/index.m3u8
@@ -12246,14 +12244,6 @@ https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.at@AU" tvg-name="Red Bull TV" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" tvg-language="eng" tvg-country="AT" group-title="🏳️ Other Countries • Esportes",Red Bull TV
 #EXTGRP:🏳️ Other Countries • Esportes
 https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="SetantaSports1Eurasia.ie@SD" tvg-name="Setanta Sports 1 Eurasia" tvg-logo="https://i.imgur.com/zlJK7ca.png" tvg-language="rus;eng" tvg-country="IE" group-title="🏳️ Other Countries • Esportes",Setanta Sports 1 Eurasia
-#EXTGRP:🏳️ Other Countries • Esportes
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/234/index.m3u8
-#EXTINF:-1 tvg-id="SetantaSports2Eurasia.ie@SD" tvg-name="Setanta Sports 2 Eurasia" tvg-logo="https://i.imgur.com/ouHunnK.png" tvg-language="rus;eng" tvg-country="IE" group-title="🏳️ Other Countries • Esportes",Setanta Sports 2 Eurasia
-#EXTGRP:🏳️ Other Countries • Esportes
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/235/index.m3u8
 #EXTINF:-1 tvg-id="SetantaSportsPlusGeorgia.ge@SD" tvg-name="Setanta Sports+ Georgia" tvg-logo="https://i.imgur.com/ZtoZQUV.png" tvg-language="eng;kat" tvg-country="GE" group-title="🏳️ Other Countries • Esportes",Setanta Sports+ Georgia
 #EXTGRP:🏳️ Other Countries • Esportes
 http://85.117.61.84/setanta2/index.m3u8
@@ -12263,10 +12253,6 @@ https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
 #EXTINF:-1 tvg-id="SonySportsTen2.in@SD" tvg-name="Sony Sports Ten 2" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_2/images/LOGO_HD/image.png" tvg-language="eng" tvg-country="IN" group-title="🏳️ Other Countries • Esportes",Sony Sports Ten 2
 #EXTGRP:🏳️ Other Countries • Esportes
 http://103.16.24.4:8083/6.m3u8
-#EXTINF:-1 tvg-id="Sport5.ua@SD" tvg-name="Sport 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c5/Sport5UA.jpg" tvg-language="eng" tvg-country="UA" group-title="🏳️ Other Countries • Esportes",Sport 5
-#EXTGRP:🏳️ Other Countries • Esportes
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://stream.mcquack.net/212/index.m3u8
 #EXTINF:-1 tvg-id="StarSportsKhel.in@SD" tvg-name="Star Sports Khel" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL/images/LOGO_HD/LOGO_HD_image.png" tvg-language="hin;eng" tvg-country="IN" group-title="🏳️ Other Countries • Esportes",Star Sports Khel
 #EXTGRP:🏳️ Other Countries • Esportes
 http://103.175.73.12:8080/live/151/151_0.m3u8
@@ -12432,6 +12418,9 @@ http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="ExtremeSportsChannel.ru@SD" tvg-name="Extreme Sports Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f0/Extreme_Sports_Channel.svg/960px-Extreme_Sports_Channel.svg.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Esportes",Extreme Sports Channel
 #EXTGRP:🏳️ Other Countries • Esportes
 https://fs.uplink.kz/extreme_sports/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-id="FastSports1.am@SD" tvg-name="Fast Sports 1" tvg-logo="https://i.imgur.com/VmaYUcq.png" tvg-language="hye" tvg-country="AM" group-title="🏳️ Other Countries • Esportes",Fast Sports 1
+#EXTGRP:🏳️ Other Countries • Esportes
+http://s7.merlive.am/Fastsports/index.m3u8
 #EXTINF:-1 tvg-id="FONTV.ru@HD" tvg-name="FON TV" tvg-logo="https://play-lh.googleusercontent.com/J0YeRB884koVfecR2mp43Y2mbNtRVTSSOiq2U1gkITJ9IxzIM4VA71Rqbh3UlREI4mCnlxGHm4wxoujt5ZH1AQ" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Esportes",FON TV
 #EXTGRP:🏳️ Other Countries • Esportes
 https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8
@@ -12558,6 +12547,12 @@ https://jmp2.uk/plu-6618f54baec96800081525ec.m3u8
 #EXTINF:-1 tvg-id="PlutoTVSport.de@IT" tvg-name="Pluto TV Sport" tvg-logo="https://images.pluto.tv/channels/608030eff4b6f70007e1684c/colorLogoPNG_1746816937164.png" tvg-language="ita" tvg-country="DE" group-title="🏳️ Other Countries • Esportes",Pluto TV Sport
 #EXTGRP:🏳️ Other Countries • Esportes
 https://jmp2.uk/plu-608030eff4b6f70007e1684c.m3u8
+#EXTINF:-1 tvg-id="PolsatSportPremium1.pl@SD" tvg-name="Polsat Sport Premium 1" tvg-logo="https://i.imgur.com/hy1SKE0.png" tvg-language="pol" tvg-country="PL" group-title="🏳️ Other Countries • Esportes",Polsat Sport Premium 1
+#EXTGRP:🏳️ Other Countries • Esportes
+http://46.149.222.219:18002/polsatsportpremium1
+#EXTINF:-1 tvg-id="PolsatSportPremium2.pl@SD" tvg-name="Polsat Sport Premium 2" tvg-logo="https://i.imgur.com/myyWeXY.png" tvg-language="pol" tvg-country="PL" group-title="🏳️ Other Countries • Esportes",Polsat Sport Premium 2
+#EXTGRP:🏳️ Other Countries • Esportes
+http://46.149.222.219:18002/polsatsportpremium2
 #EXTINF:-1 tvg-id="PrimaSport1.ro@HD" tvg-name="Prima Sport 1" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/5/52/Prima_Sport_1_%282022-.n.v.%29.png/revision/latest/scale-to-width-down/1000?cb=20240205121905" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Esportes",Prima Sport 1
 #EXTGRP:🏳️ Other Countries • Esportes
 http://91.235.165.117:8001/play/a07x/index.m3u8
@@ -12609,10 +12604,6 @@ http://88.212.7.14/live/sport1_hun/index.m3u8
 #EXTINF:-1 tvg-id="Sport1.sk@HD" tvg-name="Sport 1" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7c/Sport1_CEE_%282020-present%29.svg" tvg-language="slk" tvg-country="SK" group-title="🏳️ Other Countries • Esportes",Sport 1
 #EXTGRP:🏳️ Other Countries • Esportes
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport1-sk/live_fullhd
-#EXTINF:-1 tvg-id="Sport1.ua@SD" tvg-name="Sport 1" tvg-logo="https://i.imgur.com/Zjb8awW.png" tvg-language="ukr" tvg-country="UA" group-title="🏳️ Other Countries • Esportes",Sport 1
-#EXTGRP:🏳️ Other Countries • Esportes
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/391/index.m3u8
 #EXTINF:-1 tvg-id="Sport2.hu@SD" tvg-name="Sport 2" tvg-logo="https://i.imgur.com/UxflVoU.png" tvg-language="hun" tvg-country="HU" group-title="🏳️ Other Countries • Esportes",Sport 2
 #EXTGRP:🏳️ Other Countries • Esportes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -12620,18 +12611,6 @@ http://88.212.7.14/live/sport2_hun/index.m3u8
 #EXTINF:-1 tvg-id="Sport2.sk@HD" tvg-name="Sport 2" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/f/ff/Sport_2_%282020-.n.v.%29.png" tvg-language="slk" tvg-country="SK" group-title="🏳️ Other Countries • Esportes",Sport 2
 #EXTGRP:🏳️ Other Countries • Esportes
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport2-sk/live_fullhd
-#EXTINF:-1 tvg-id="Sport2.ua@SD" tvg-name="Sport 2" tvg-logo="https://i.imgur.com/vk0j1mY.png" tvg-language="ukr" tvg-country="UA" group-title="🏳️ Other Countries • Esportes",Sport 2
-#EXTGRP:🏳️ Other Countries • Esportes
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/392/index.m3u8
-#EXTINF:-1 tvg-id="Sport3.ua@SD" tvg-name="Sport 3" tvg-logo="https://i.imgur.com/qkvavfH.png" tvg-language="ukr" tvg-country="UA" group-title="🏳️ Other Countries • Esportes",Sport 3
-#EXTGRP:🏳️ Other Countries • Esportes
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/393/index.m3u8
-#EXTINF:-1 tvg-id="Sport4.ua@SD" tvg-name="Sport 4" tvg-logo="https://i.imgur.com/xW6oGIx.png" tvg-language="ukr" tvg-country="UA" group-title="🏳️ Other Countries • Esportes",Sport 4
-#EXTGRP:🏳️ Other Countries • Esportes
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/394/index.m3u8
 #EXTINF:-1 tvg-id="SportExtra.ro@SD" tvg-name="Sport Extra" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/fa/Sport_Extra_horizontal.svg/revision/latest/scale-to-width-down/1000?cb=20220425110755" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Esportes",Sport Extra
 #EXTGRP:🏳️ Other Countries • Esportes
 http://91.235.165.117:8001/play/a087/index.m3u8
@@ -12652,20 +12631,13 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8
 http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Sportitalia.it@SD" tvg-name="Sportitalia" tvg-logo="https://i.imgur.com/0CJGGgd.png" tvg-language="ita" tvg-country="IT" group-title="🏳️ Other Countries • Esportes",Sportitalia
 #EXTGRP:🏳️ Other Countries • Esportes
-https://edge-001.streamup.eu/sportitalia/sihd_abr/playlist.m3u8
+https://sportsitalia-samsungitaly.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" tvg-name="Sportitalia Solocalcio" tvg-logo="https://i.imgur.com/hu56Ya5.png" tvg-language="ita" tvg-country="IT" group-title="🏳️ Other Countries • Esportes",Sportitalia Solocalcio
 #EXTGRP:🏳️ Other Countries • Esportes
-https://edge-001.streamup.eu/sportitalia/sisolocalcio_abr/playlist.m3u8
+https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Sportivnyy.ru@SD" tvg-name="Sportivnyy" tvg-logo="https://i.imgur.com/ujS6mMo.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Esportes",Sportivnyy
 #EXTGRP:🏳️ Other Countries • Esportes
 https://live-3.otcnet.ru/sportivny/index.m3u8
-#EXTINF:-1 tvg-id="SportyTV.cz@SD" tvg-name="Sporty TV" tvg-logo="https://i.imgur.com/Wz5bQKx.jpeg" tvg-language="ces" tvg-country="CZ" group-title="🏳️ Other Countries • Esportes",Sporty TV
-#EXTGRP:🏳️ Other Countries • Esportes
-https://dash2.antik.sk/live/sporty_tv/index.m3u8
-#EXTINF:-1 tvg-id="SuspilneSport.ua@SD" tvg-name="Suspilne. Sport" tvg-logo="https://i.imgur.com/16IhU0M.png" tvg-language="ukr" tvg-country="UA" group-title="🏳️ Other Countries • Esportes",Suspilne. Sport
-#EXTGRP:🏳️ Other Countries • Esportes
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/444/index.m3u8
 #EXTINF:-1 tvg-id="TSports7.th@SD" tvg-name="T Sports 7" tvg-logo="https://i.imgur.com/KyI0s5n.png" tvg-language="tha" tvg-country="TH" group-title="🏳️ Other Countries • Esportes",T Sports 7
 #EXTGRP:🏳️ Other Countries • Esportes
 https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8
@@ -12678,6 +12650,9 @@ https://livetr.teleromagna.it/mia/live/playlist.m3u8
 #EXTINF:-1 tvg-id="TurkmenistanSport.tm@SD" tvg-name="Turkmenistan Sport" tvg-logo="https://i.imgur.com/n6vITLu.png" tvg-language="tuk" tvg-country="TM" group-title="🏳️ Other Countries • Esportes",Turkmenistan Sport
 #EXTGRP:🏳️ Other Countries • Esportes
 https://alpha.tv.online.tm/hls/ch004.m3u8
+#EXTINF:-1 tvg-id="TVPSport.pl@SD" tvg-name="TVP Sport" tvg-logo="https://i.imgur.com/JUZDOCO.png" tvg-language="pol" tvg-country="PL" group-title="🏳️ Other Countries • Esportes",TVP Sport
+#EXTGRP:🏳️ Other Countries • Esportes
+http://91.226.96.110:5555/tvpsport/index.m3u8
 #EXTINF:-1 tvg-id="TVRSport.ro@SD" tvg-name="TVR Sport" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Esportes",TVR Sport
 #EXTGRP:🏳️ Other Countries • Esportes
 https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8
@@ -13202,7 +13177,7 @@ https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 tvg-id="Kinouzhas.ru@SD" tvg-name="Kinouzhas" tvg-logo="https://i.imgur.com/mAcAAQF.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Filmes",Kinouzhas
 #EXTGRP:🏳️ Other Countries • Filmes
-https://fs.uplink.kz/kinouzhas/mono.m3u8?token=onlinetv
+http://s7.merlive.am/Kinoujas/index.m3u8
 #EXTINF:-1 tvg-id="LaxmiTVGujarati.in@SD" tvg-name="Laxmi TV Gujarati" tvg-logo="https://i.imgur.com/8wLfkl9.jpg" tvg-language="guj" tvg-country="IN" group-title="🏳️ Other Countries • Filmes",Laxmi TV Gujarati
 #EXTGRP:🏳️ Other Countries • Filmes
 http://27.124.71.27/Sun_Bangla/index.m3u8
@@ -13409,16 +13384,13 @@ https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Russkiyroman.ru@SD" tvg-name="Russkiy roman" tvg-logo="https://i.imgur.com/cQN0P2B.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Filmes",Russkiy roman
 #EXTGRP:🏳️ Other Countries • Filmes
-https://vod.tuva.ru/rusroman/index.m3u8
+http://s7.merlive.am/ruskiroman/index.m3u8
 #EXTINF:-1 tvg-id="ServusTV.at@SD" tvg-name="ServusTV" tvg-logo="https://i.imgur.com/6W637Gn.png" tvg-language="deu" tvg-country="AT" group-title="🏳️ Other Countries • Filmes",ServusTV
 #EXTGRP:🏳️ Other Countries • Filmes
 https://s6.hopslan.com/servuz1/index.m3u8
 #EXTINF:-1 tvg-id="ShemarooJosh.in@SD" tvg-name="Shemaroo Josh" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00297P3E.png?lock=720x540" tvg-language="hin" tvg-country="IN" group-title="🏳️ Other Countries • Filmes",Shemaroo Josh
 #EXTGRP:🏳️ Other Countries • Filmes
 https://mumt04.tangotv.in/m18aqlK4SHEMAROOJOSH/index.m3u8
-#EXTINF:-1 tvg-id="Shokiruyushchee.ru@HD" tvg-name="Shokiruyushchee" tvg-logo="https://i.imgur.com/UG63hZ0.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Filmes",Shokiruyushchee
-#EXTGRP:🏳️ Other Countries • Filmes
-http://stream.mcquack.net/75/index.m3u8
 #EXTINF:-1 tvg-id="ShotTV.ru@SD" tvg-name="Shot TV" tvg-logo="https://i.imgur.com/MLSG7tA.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Filmes",Shot TV
 #EXTGRP:🏳️ Other Countries • Filmes
 http://s7.merlive.am/SHOTTV/index.m3u8
@@ -13461,15 +13433,21 @@ https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Klassika.ru@SD" tvg-name="Smotrim 100% Klassika" tvg-logo="https://i.imgur.com/aASNpKq.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Filmes",Smotrim 100% Klassika
 #EXTGRP:🏳️ Other Countries • Filmes
 https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
-#EXTINF:-1 tvg-id="SonyMax.in@HD" tvg-name="Sony Max" tvg-logo="https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540" tvg-language="hin" tvg-country="IN" group-title="🏳️ Other Countries • Filmes",Sony Max
+#EXTINF:-1 tvg-id="SonarBangla.in@SD" tvg-name="Sonar Bangla" tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" tvg-language="ben" tvg-country="IN" group-title="🏳️ Other Countries • Filmes",Sonar Bangla
+#EXTGRP:🏳️ Other Countries • Filmes
+https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="SoneriCinema.in@SD" tvg-name="Soneri Cinema" tvg-logo="https://papaji.freetvindia.com/media/1056_FreeTV_Soneri_Cinema.png" tvg-language="mar" tvg-country="IN" group-title="🏳️ Other Countries • Filmes",Soneri Cinema
+#EXTGRP:🏳️ Other Countries • Filmes
+https://samitaorigin.tangotv.in/SONERICINEMA/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="SonyMax.in@SD" tvg-name="Sony Max" tvg-logo="https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540" tvg-language="hin" tvg-country="IN" group-title="🏳️ Other Countries • Filmes",Sony Max
 #EXTGRP:🏳️ Other Countries • Filmes
 https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 #EXTINF:-1 tvg-id="SonyOneFavoris.fr@HD" tvg-name="Sony One Favoris" tvg-logo="https://i.imgur.com/RO4AM4b.png" tvg-language="fra" tvg-country="FR" group-title="🏳️ Other Countries • Filmes",Sony One Favoris
 #EXTGRP:🏳️ Other Countries • Filmes
-https://49d735318d6b4c30a24a7997ea594e1b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-820-FR-SONYONEFAVORIS-LG_FR/playlist.m3u8
+https://d21fkiqbljd83t.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="SonyOneHitsAction.fr@HD" tvg-name="Sony One Hits Action" tvg-logo="https://i.imgur.com/pXsZEsR.png" tvg-language="fra" tvg-country="FR" group-title="🏳️ Other Countries • Filmes",Sony One Hits Action
 #EXTGRP:🏳️ Other Countries • Filmes
-https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8
+https://d1tvu4639eiqii.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="SonyOneHitsComedie.fr@HD" tvg-name="Sony One Hits Comedie" tvg-logo="https://i.imgur.com/8sHuxxS.png" tvg-language="fra" tvg-country="FR" group-title="🏳️ Other Countries • Filmes",Sony One Hits Comedie
 #EXTGRP:🏳️ Other Countries • Filmes
 https://d3nvxupr08boay.cloudfront.net/playlist.m3u8
@@ -13633,7 +13611,7 @@ https://jmp2.uk/plu-64eca23c9c1e390008524ae6.m3u8
 https://webtvstream.bhtelecom.ba/sci-fi.m3u8
 #EXTINF:-1 tvg-id="Scorpion.se@DK" tvg-name="Scorpion" tvg-logo="https://images.pluto.tv/channels/63a1caefc8d285000799e8af/colorLogoPNG.png" tvg-language="eng;dan" tvg-country="SE" group-title="🏳️ Other Countries • Séries",Scorpion
 #EXTGRP:🏳️ Other Countries • Séries
-https://jmp2.uk/plu-63a1caefc8d285000799e8af.m3u8
+https://jmp2.uk/plu-63a1c959d9dd51000825d659.m3u8
 #EXTINF:-1 tvg-id="SkjonnhetsfellenDanmark.se@NO" tvg-name="Skjonnhetsfellen Danmark" tvg-logo="https://images.pluto.tv/channels/643810f2e8a4aa0008ccf575/colorLogoPNG.png" tvg-language="eng;nor" tvg-country="SE" group-title="🏳️ Other Countries • Séries",Skjonnhetsfellen Danmark
 #EXTGRP:🏳️ Other Countries • Séries
 https://jmp2.uk/plu-643810f2e8a4aa0008ccf575.m3u8
@@ -13709,7 +13687,7 @@ https://stream1.antenaplay.ro/live/MireasaExtra/playlist.m3u8
 https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8
 #EXTINF:-1 tvg-id="NTVSeries.ru@SD" tvg-name="NTV Series" tvg-logo="https://i.imgur.com/QdVa8tl.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Séries",NTV Series
 #EXTGRP:🏳️ Other Countries • Séries
-https://cdn.ntv.ru/th_serial/playlist.m3u8
+http://s7.merlive.am/NTVSerial/index.m3u8
 #EXTINF:-1 tvg-id="NTVHit.ru@SD" tvg-name="NTV-Hit" tvg-logo="https://i.imgur.com/FfKBvz5.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Séries",NTV-Hit
 #EXTGRP:🏳️ Other Countries • Séries
 http://s7.merlive.am/ntvxit/index.m3u8
@@ -13749,9 +13727,6 @@ https://jmp2.uk/plu-625ec7a1c853fd00073b38fd.m3u8
 #EXTINF:-1 tvg-id="PolsatSeriale.pl@HD" tvg-name="Polsat Seriale" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Polsat_Seriale_2021_gradient.svg/500px-Polsat_Seriale_2021_gradient.svg.png" tvg-language="pol" tvg-country="PL" group-title="🏳️ Other Countries • Séries",Polsat Seriale
 #EXTGRP:🏳️ Other Countries • Séries
 http://92.114.85.87:8014/play/a00a/index.m3u8
-#EXTINF:-1 tvg-id="Saphire.ru@SD" tvg-name="Saphire" tvg-logo="https://i.imgur.com/NMOBvle.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Séries",Saphire
-#EXTGRP:🏳️ Other Countries • Séries
-http://46.53.200.153:7777/play/Sapfir_HD/index.m3u8
 #EXTINF:-1 tvg-id="SerieMax.ci@SD" tvg-name="Serie Max" tvg-logo="https://i.imgur.com/GaRQXHT.png" tvg-language="fra" tvg-country="CI" group-title="🏳️ Other Countries • Séries",Serie Max
 #EXTGRP:🏳️ Other Countries • Séries
 https://video1.getstreamhosting.com:1936/8330/8330/playlist.m3u8
@@ -13911,10 +13886,6 @@ http://213.91.179.28:8000/play/a0c0
 #EXTINF:-1 tvg-id="IntoCrime.fr@SD" tvg-name="Into Crime" tvg-logo="https://i.imgur.com/43at4M2.png" tvg-language="fra" tvg-country="FR" group-title="🏳️ Other Countries • Documentários",Into Crime
 #EXTGRP:🏳️ Other Countries • Documentários
 https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="InvestigationDiscovery.fr@SD" tvg-name="Investigation Discovery" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" tvg-language="fra" tvg-country="FR" group-title="🏳️ Other Countries • Documentários",Investigation Discovery
-#EXTGRP:🏳️ Other Countries • Documentários
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://192.99.186.30/stream/81/index.m3u8
 #EXTINF:-1 tvg-id="Istoriya.ru@SD" tvg-name="Istoriya" tvg-logo="https://i.imgur.com/eEjPail.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Documentários",Istoriya
 #EXTGRP:🏳️ Other Countries • Documentários
 http://s7.merlive.am/History2/index.m3u8
@@ -14035,6 +14006,9 @@ http://88.212.7.14/live/spektrum_hun/index.m3u8
 #EXTINF:-1 tvg-id="TaynyGalaktiki.ru@SD" tvg-name="Tayny Galaktiki" tvg-logo="https://i.imgur.com/fR3abSD.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Documentários",Tayny Galaktiki
 #EXTGRP:🏳️ Other Countries • Documentários
 http://s7.merlive.am/tainigalaktiki/index.m3u8
+#EXTINF:-1 tvg-id="TERRA.ru@SD" tvg-name="TERRA" tvg-logo="https://i.imgur.com/ZxUjCpF.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Documentários",TERRA
+#EXTGRP:🏳️ Other Countries • Documentários
+http://s7.merlive.am/TerraHD/index.m3u8
 #EXTINF:-1 tvg-id="TheExplorers.ru@SD" tvg-name="The Explorers" tvg-logo="https://www.oreol.tv/img/news/Logo_The_Explorers_Bleu.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Documentários",The Explorers
 #EXTGRP:🏳️ Other Countries • Documentários
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
@@ -14199,6 +14173,9 @@ http://92.114.85.87:8014/play/a00d/index.m3u8
 #EXTINF:-1 tvg-id="SowetoTV.za@SD" tvg-name="Soweto TV" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/188/654228e5b5.jpg" tvg-language="eng" tvg-country="ZA" group-title="🏳️ Other Countries • Infantil",Soweto TV
 #EXTGRP:🏳️ Other Countries • Infantil
 https://cdn.freevisiontv.co.za/sttv/smil:soweto.stream.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SuperscreenTV.ng@SD" tvg-name="Superscreen TV" tvg-logo="https://i.imgur.com/uTNmSWE.png" tvg-language="eng" tvg-country="NG" group-title="🏳️ Other Countries • Infantil",Superscreen TV
+#EXTGRP:🏳️ Other Countries • Infantil
+https://video1.getstreamhosting.com:1936/8398/8398/playlist.m3u8
 #EXTINF:-1 tvg-id="SvampBobFyrkant.se@SE" tvg-name="SvampBob Fyrkant" tvg-logo="https://images.pluto.tv/channels/61c0ba0816e2fd00086cb6b1/colorLogoPNG.png" tvg-language="eng;swe" tvg-country="SE" group-title="🏳️ Other Countries • Infantil",SvampBob Fyrkant
 #EXTGRP:🏳️ Other Countries • Infantil
 https://jmp2.uk/plu-61c0ba0816e2fd00086cb6b1.m3u8
@@ -14451,10 +14428,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.
 #EXTGRP:🏳️ Other Countries • Infantil
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.it@SD" tvg-name="Nickelodeon" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-language="ita" tvg-country="IT" group-title="🏳️ Other Countries • Infantil",Nickelodeon
-#EXTGRP:🏳️ Other Countries • Infantil
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://185.227.34.104/stream/117/index.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.pl@SD" tvg-name="Nickelodeon" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-language="pol;ukr" tvg-country="PL" group-title="🏳️ Other Countries • Infantil",Nickelodeon
 #EXTGRP:🏳️ Other Countries • Infantil
 https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/5189779876700e71d303b
@@ -14538,7 +14511,7 @@ https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8
 https://stream8.cinerama.uz/1017/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 tvg-id="SmileTV.ru@SD" tvg-name="Smile TV" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Infantil",Smile TV
 #EXTGRP:🏳️ Other Countries • Infantil
-https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
+https://stream8.cinerama.uz/1425/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Detskoe.ru@SD" tvg-name="Smotrim 100% Detskoe" tvg-logo="https://i.imgur.com/1hsNeTa.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Infantil",Smotrim 100% Detskoe
 #EXTGRP:🏳️ Other Countries • Infantil
 https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
@@ -14563,7 +14536,7 @@ https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
 #EXTINF:-1 tvg-id="STSkids.ru@SD" tvg-name="STS kids" tvg-logo="https://i.imgur.com/o9kLpAL.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Infantil",STS kids
 #EXTGRP:🏳️ Other Countries • Infantil
-http://stream.mcquack.net/197/index.m3u8
+http://s7.merlive.am/STSkids/index.m3u8
 #EXTINF:-1 tvg-id="STSLove.ru@SD" tvg-name="STS Love" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/3/35/%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg/1920px-%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Infantil",STS Love
 #EXTGRP:🏳️ Other Countries • Infantil
 #EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
@@ -14580,9 +14553,6 @@ http://109.94.1.3:8080/132/index.m3u8
 #EXTINF:-1 tvg-id="TahaTV.lb@SD" tvg-name="Taha TV" tvg-logo="https://i.imgur.com/hdsrxvX.png" tvg-language="ara" tvg-country="LB" group-title="🏳️ Other Countries • Infantil",Taha TV
 #EXTGRP:🏳️ Other Countries • Infantil
 https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8
-#EXTINF:-1 tvg-id="Tamyr.ru@SD" tvg-name="Tamyr" tvg-logo="https://i.imgur.com/Ia3acCB.png" tvg-language="bak" tvg-country="RU" group-title="🏳️ Other Countries • Infantil",Tamyr
-#EXTGRP:🏳️ Other Countries • Infantil
-https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8
 #EXTINF:-1 tvg-id="TeenageMutantNinjaTurtles.de@IT" tvg-name="Teenage Mutant Ninja Turtles" tvg-logo="https://images.pluto.tv/channels/62619405c733e8000732d1fe/colorLogoPNG.png" tvg-language="ita" tvg-country="DE" group-title="🏳️ Other Countries • Infantil",Teenage Mutant Ninja Turtles
 #EXTGRP:🏳️ Other Countries • Infantil
 https://jmp2.uk/plu-62619405c733e8000732d1fe.m3u8
@@ -14642,7 +14612,7 @@ http://stream.mcquack.net/377/index.m3u8
 http://125.227.210.55:3056/VideoInput/play.ts
 #EXTINF:-1 tvg-id="SouthParkArmageddon.se@DK" tvg-name="South Park Armageddon" tvg-logo="https://images.pluto.tv/channels/660bff28516d260008479e23/colorLogoPNG.png" tvg-language="eng;dan" tvg-country="SE" group-title="🏳️ Other Countries • Animação",South Park Armageddon
 #EXTGRP:🏳️ Other Countries • Animação
-https://jmp2.uk/plu-660bff7dc8311c0008b4bdb4.m3u8
+https://jmp2.uk/plu-660bff5724e1d000085b7c07.m3u8
 #EXTINF:-1 tvg-id="SouthParkRockinOut.se@DK" tvg-name="South Park Rockin' Out" tvg-logo="https://images.pluto.tv/channels/664f132c8ea5560008ce4d86/colorLogoPNG.png" tvg-language="eng;dan" tvg-country="SE" group-title="🏳️ Other Countries • Animação",South Park Rockin' Out
 #EXTGRP:🏳️ Other Countries • Animação
 https://jmp2.uk/plu-664f132c8ea5560008ce4d86.m3u8
@@ -14667,6 +14637,9 @@ http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
 #EXTINF:-1 tvg-id="NHKWorldPremium.jp@SD" tvg-name="NHK World Premium" tvg-logo="https://i.imgur.com/4ESi2La.png" tvg-language="eng;jpn;spa" tvg-country="JP" group-title="🏳️ Other Countries • Entretenimento",NHK World Premium
 #EXTGRP:🏳️ Other Countries • Entretenimento
 https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
+#EXTINF:-1 tvg-id="SolTV.gq@SD" tvg-name="SolTV" tvg-logo="https://i.imgur.com/TJHk6Va.png" tvg-language="spa" tvg-country="GQ" group-title="🏳️ Other Countries • Entretenimento",SolTV
+#EXTGRP:🏳️ Other Countries • Entretenimento
+https://stream.solmediaeg.com/soltv/soltv.m3u8
 #EXTINF:-1 tvg-id="TVCARiBLatino.sx@SD" tvg-name="TVCARiB Latino" tvg-logo="https://i.imgur.com/fvGlwKo.png" tvg-language="spa" tvg-country="SX" group-title="🏳️ Other Countries • Entretenimento",TVCARiB Latino
 #EXTGRP:🏳️ Other Countries • Entretenimento
 https://cdn.mycloudstream.io/hls/live/broadcast/xn44vdc5/index.m3u8
@@ -15134,10 +15107,6 @@ https://livestream.unlimitedcdn.com/agm-dc/desi-channel/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.bg@SD" tvg-name="Discovery Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" tvg-language="bul" tvg-country="BG" group-title="🏳️ Other Countries • Entretenimento",Discovery Channel
 #EXTGRP:🏳️ Other Countries • Entretenimento
 http://213.91.179.28:8000/play/a044
-#EXTINF:-1 tvg-id="DiscoveryChannel.fr@SD" tvg-name="Discovery Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" tvg-language="fra" tvg-country="FR" group-title="🏳️ Other Countries • Entretenimento",Discovery Channel
-#EXTGRP:🏳️ Other Countries • Entretenimento
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://192.99.186.30/stream/68/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.hu@SD" tvg-name="Discovery Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" tvg-language="hun" tvg-country="HU" group-title="🏳️ Other Countries • Entretenimento",Discovery Channel
 #EXTGRP:🏳️ Other Countries • Entretenimento
 http://88.212.7.14/live/discovery_hungary/index.m3u8
@@ -15175,7 +15144,7 @@ https://stream.eldo.lu/data/live/tele/eldotv/1080p.m3u8
 https://mumt07.tangotv.in/zHjX9OFlENTERR10BANGLA/index.m3u8
 #EXTINF:-1 tvg-id="EpicBharat.in@Digital" tvg-name="Epic Bharat" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0032BW6T.png?lock=720x540" tvg-language="hin" tvg-country="IN" group-title="🏳️ Other Countries • Entretenimento",Epic Bharat
 #EXTGRP:🏳️ Other Countries • Entretenimento
-https://dt4psgz92awc5.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/naazara_tv/master.m3u8
+https://mumt06.tangotv.in/qYyB8fXVEPICTV/index.m3u8
 #EXTINF:-1 tvg-id="EpicTV.in@Digital" tvg-name="Epic TV" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_EPIC/images/LOGO_HD/image.png" tvg-language="hin" tvg-country="IN" group-title="🏳️ Other Countries • Entretenimento",Epic TV
 #EXTGRP:🏳️ Other Countries • Entretenimento
 https://d1fodel5fjpe8b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-68r9vf9490xt2/master.m3u8?ads.ads_cdn=cf&ads.cdn=cf
@@ -15276,9 +15245,6 @@ https://fs.uplink.kz/india/mono.m3u8?token=onlinetv
 #EXTGRP:🏳️ Other Countries • Entretenimento
 #EXTVLCOPT:http-referrer=https://indonesiana.tv/
 https://tvstreamcast.com/indonesiana.m3u8
-#EXTINF:-1 tvg-id="Insulanonstop.ro@SD" tvg-name="Insula non stop" tvg-logo="https://assets.antenaplay.ro/2026/08/20/DlZIyQ0kSAH3YYj30Ovi.png" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Entretenimento",Insula non stop
-#EXTGRP:🏳️ Other Countries • Entretenimento
-https://live77cdn2.antenaplay.ro/live2_sdi05/live2_sdi05.m3u8
 #EXTINF:-1 tvg-id="iRoast.ro@SD" tvg-name="iRoast" tvg-logo="https://assets.antenaplay.ro/2026/05/07/1CKR5EoJo1qeSZCe9lkT.png" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Entretenimento",iRoast
 #EXTGRP:🏳️ Other Countries • Entretenimento
 https://live77cdn2.antenaplay.ro/live2_fast/ch3/stream.m3u8
@@ -15444,7 +15410,7 @@ http://88.212.7.14/live/moziklub_atk/index.m3u8
 #EXTINF:-1 tvg-id="MRTVEntertainment.mm@SD" tvg-name="MRTV Entertainment" tvg-logo="https://i.imgur.com/c9q6oT0.png" tvg-language="mya" tvg-country="MM" group-title="🏳️ Other Countries • Entretenimento",MRTV Entertainment
 #EXTGRP:🏳️ Other Countries • Entretenimento
 https://mrtvott.com/cache/MRTV-Ent-HD/master.m3u8
-#EXTINF:-1 tvg-id="MTV.in@HD" tvg-name="MTV" tvg-logo="https://dtil.tmsimg.com/assets/s143558_ld_h15_aa.png?lock=720x540" tvg-language="hin" tvg-country="IN" group-title="🏳️ Other Countries • Entretenimento",MTV
+#EXTINF:-1 tvg-id="MTV.in@HD" tvg-name="MTV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d0/MTV_India_HD_2022_II.svg/revision/latest?cb=20220404071038" tvg-language="hin" tvg-country="IN" group-title="🏳️ Other Countries • Entretenimento",MTV
 #EXTGRP:🏳️ Other Countries • Entretenimento
 #EXTVLCOPT:http-referrer=https://bhoomtv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
@@ -15629,10 +15595,6 @@ https://d11lnfpmek70tc.cloudfront.net/nlpo/clr-nlpo/2103d417/index.m3u8
 #EXTINF:-1 tvg-id="SanaTV.in@SD" tvg-name="Sana TV" tvg-logo="https://i.imgur.com/CR7DGBv.png" tvg-language="tam" tvg-country="IN" group-title="🏳️ Other Countries • Entretenimento",Sana TV
 #EXTGRP:🏳️ Other Countries • Entretenimento
 https://vglivessai.akamaized.net/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b6d9e864-ec16-410a-804d-ccf8f720bfaa/index.m3u8
-#EXTINF:-1 tvg-id="SciFi.fr@HD" tvg-name="SciFi" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d1/SciFi_2026.svg" tvg-language="fra" tvg-country="FR" group-title="🏳️ Other Countries • Entretenimento",SciFi
-#EXTGRP:🏳️ Other Countries • Entretenimento
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://192.99.186.30/stream/250/index.m3u8
 #EXTINF:-1 tvg-id="ShemarooTV.in@SD" tvg-name="Shemaroo TV" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHEMAROO_TV/images/LOGO_HD/image.png" tvg-language="hin" tvg-country="IN" group-title="🏳️ Other Countries • Entretenimento",Shemaroo TV
 #EXTGRP:🏳️ Other Countries • Entretenimento
 https://airtelapp.shemaroo.com/shemarootv/smil:shemarootvadp.smil/playlist.m3u8
@@ -15675,9 +15637,6 @@ http://38.96.178.205/SONYHD/index.m3u8
 #EXTINF:-1 tvg-id="SonyPal.in@SD" tvg-name="Sony Pal" tvg-logo="https://dtil.tmsimg.com/assets/s157973_ld_h15_aa.png?lock=720x540" tvg-language="hin" tvg-country="IN" group-title="🏳️ Other Countries • Entretenimento",Sony Pal
 #EXTGRP:🏳️ Other Countries • Entretenimento
 http://163.61.226.31:9981/stream/channelid/1571254341?profile=pass
-#EXTINF:-1 tvg-id="SooriyanTV.ca@SD" tvg-name="Sooriyan TV" tvg-logo="https://i.ibb.co/LSyydKj/Sooriyan-TV-Tamil.jpg" tvg-language="tam" tvg-country="CA" group-title="🏳️ Other Countries • Entretenimento",Sooriyan TV
-#EXTGRP:🏳️ Other Countries • Entretenimento
-https://live20.bozztv.com/giatv/giatv-Infinittyott/Infinittyott/playlist.m3u8
 #EXTINF:-1 tvg-id="Sorozatklub.hu@SD" tvg-name="Sorozatklub" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Sorozatklub.svg/1920px-Sorozatklub.svg.png" tvg-language="hun" tvg-country="HU" group-title="🏳️ Other Countries • Entretenimento",Sorozatklub
 #EXTGRP:🏳️ Other Countries • Entretenimento
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -15685,6 +15644,9 @@ http://88.212.7.14/live/sorozatklub_atk/index.m3u8
 #EXTINF:-1 tvg-id="SouthVision.in@SD" tvg-name="South Vision" tvg-logo="https://play-lh.googleusercontent.com/R8Z8juih4xjZthHZeKnFqJTLFmf-GZfRLvcVHdeX7VNw568mvI6mES5LVbvTlPOSO8qoAjDE01fGy93XKkliyg=w512-h512" tvg-language="mal" tvg-country="IN" group-title="🏳️ Other Countries • Entretenimento",South Vision
 #EXTGRP:🏳️ Other Countries • Entretenimento
 https://live.skystream.in/live/southvsnklm/index.m3u8
+#EXTINF:-1 tvg-id="SparkTV.ug@SD" tvg-name="Spark TV" tvg-logo="https://i.imgur.com/c4pthr9.png" tvg-language="lug" tvg-country="UG" group-title="🏳️ Other Countries • Entretenimento",Spark TV
+#EXTGRP:🏳️ Other Countries • Entretenimento
+https://ams-2629.antmedia.cloud/LiveApp/streams/spark2026_adaptive.m3u8
 #EXTINF:-1 tvg-id="SpektrumHome.cz@SD" tvg-name="Spektrum Home" tvg-logo="https://i.imgur.com/VaVi65F.png" tvg-language="ces;slk" tvg-country="CZ" group-title="🏳️ Other Countries • Entretenimento",Spektrum Home
 #EXTGRP:🏳️ Other Countries • Entretenimento
 http://88.212.15.50/live/test_home_hevc/playlist.m3u8
@@ -16448,7 +16410,7 @@ https://video.uitzending.tv:19360/gigantfm/gigantfm.m3u8
 #EXTINF:-1 tvg-id="GugakTV.kr@SD" tvg-name="Gugak TV" tvg-logo="https://i.imgur.com/Ey7Htm8.png" tvg-language="kor" tvg-country="KR" group-title="🏳️ Other Countries • Música",Gugak TV
 #EXTGRP:🏳️ Other Countries • Música
 https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="HtMusicChannel.ro@SD" tvg-name="H!t Music Channel" tvg-logo="https://i.imgur.com/sqC2hqV.png" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Música",H!t Music Channel
+#EXTINF:-1 tvg-id="HtMusicChannel.ro@SD" tvg-name="H!t Music Channel" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/88/H%21T_Music_Channel_%282013%29.svg/revision/latest?cb=20210206133912" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Música",H!t Music Channel
 #EXTGRP:🏳️ Other Countries • Música
 http://91.235.165.117:8001/play/a01e/index.m3u8
 #EXTINF:-1 tvg-id="HareKrsnaMusic.in@SD" tvg-name="Hare Krsna Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Hare_Krsna_music.png" tvg-language="hin" tvg-country="IN" group-title="🏳️ Other Countries • Música",Hare Krsna Music
@@ -16477,7 +16439,7 @@ https://live.tvimpact.ro:8088/hevc/index.m3u8
 #EXTINF:-1 tvg-id="ImpactTV2.ro@HD" tvg-name="Impact TV 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwL2-8r1l1NDdmA6jkZYvHxPFrsIA7a8m-XdSpwC6Z&s=10" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Música",Impact TV 2
 #EXTGRP:🏳️ Other Countries • Música
 https://online.tvimpact.live/hls/impact_tv2.m3u8
-#EXTINF:-1 tvg-id="ImpactTVDance.ro@SD" tvg-name="Impact TV Dance" tvg-logo="https://i.imgur.com/G5mNdpE.png" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Música",Impact TV Dance
+#EXTINF:-1 tvg-id="ImpactTVDance.ro@SD" tvg-name="Impact TV Dance" tvg-logo="https://ritsatv.ru/files/poster/medium/900491.webp" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Música",Impact TV Dance
 #EXTGRP:🏳️ Other Countries • Música
 https://online.tvimpact.live/hls/dancetv.m3u8
 #EXTINF:-1 tvg-id="ImpactTVManele.ro@SD" tvg-name="Impact TV Manele" tvg-logo="https://i.imgur.com/4JdnUAd.png" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Música",Impact TV Manele
@@ -16938,7 +16900,7 @@ https://fta.ektv.in/live/349/master.m3u8
 https://mumt07.tangotv.in/zHjX9OFlSANGEETMARATHI/index.m3u8
 #EXTINF:-1 tvg-id="ShansonTV.ru@SD" tvg-name="Shanson TV" tvg-logo="https://i.imgur.com/Fk4sd8t.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Música",Shanson TV
 #EXTGRP:🏳️ Other Countries • Música
-http://46.53.200.153:7777/play/Shanson_TV/index.m3u8
+http://catchup.videoline.ru/shanson/index.m3u8
 #EXTINF:-1 tvg-id="SkyFolkTV.mk@SD" tvg-name="Sky Folk TV" tvg-logo="https://i.imgur.com/ya5xpUL.png" tvg-language="mkd" tvg-country="MK" group-title="🏳️ Other Countries • Música",Sky Folk TV
 #EXTGRP:🏳️ Other Countries • Música
 https://eu.live.skyfolk.mk/live.m3u8
@@ -17989,12 +17951,15 @@ https://cdn.bestream.io:19360/elfaro4/elfaro4.m3u8
 #EXTINF:-1 tvg-id="Noursat.lb@SD" tvg-name="Noursat" tvg-logo="https://i.imgur.com/6Zs5rx4.png" tvg-language="ara" tvg-country="LB" group-title="🏳️ Other Countries • Cultura",Noursat
 #EXTGRP:🏳️ Other Countries • Cultura
 https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="NTVMir.ru@SD" tvg-name="NTV Mir" tvg-logo="https://i.imgur.com/pUcV46F.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Cultura",NTV Mir
+#EXTINF:-1 tvg-id="NTVMir.ru@SD" tvg-name="NTV Mir" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Cultura",NTV Mir
 #EXTGRP:🏳️ Other Countries • Cultura
-https://streaming.thestream.cyou/live/213.m3u8
+http://s7.merlive.am/NTVMir/index.m3u8
 #EXTINF:-1 tvg-id="OdishaTV.in@SD" tvg-name="Odisha TV" tvg-logo="https://dtil.tmsimg.com/assets/s143639_ld_h15_aa.png?lock=720x540" tvg-language="ori" tvg-country="IN" group-title="🏳️ Other Countries • Cultura",Odisha TV
 #EXTGRP:🏳️ Other Countries • Cultura
 https://streams.tangotv.in/OTVLIVE24X7/ORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="OmShanti.in@SD" tvg-name="Om Shanti" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Om_Shanti.png" tvg-language="hin" tvg-country="IN" group-title="🏳️ Other Countries • Cultura",Om Shanti
+#EXTGRP:🏳️ Other Countries • Cultura
+https://webcastcdnbkwsu.b-cdn.net/live/godlywood_1/index.m3u8
 #EXTINF:-1 tvg-id="OMTV.in@SD" tvg-name="OM TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/OM_TV.png" tvg-language="tam" tvg-country="IN" group-title="🏳️ Other Countries • Cultura",OM TV
 #EXTGRP:🏳️ Other Countries • Cultura
 https://samitaorigin.tangotv.in/OMTV/SAMITAORIGIN/index.m3u8
@@ -18125,9 +18090,6 @@ https://sat7phls.wns.live/hls/stream.m3u8
 #EXTGRP:🏳️ Other Countries • Cultura
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/341/master.m3u8
-#EXTINF:-1 tvg-id="SatsangWebTV.in@SD" tvg-name="Satsang Web TV" tvg-logo="https://i.imgur.com/40kNu1w.png" tvg-language="hin" tvg-country="IN" group-title="🏳️ Other Countries • Cultura",Satsang Web TV
-#EXTGRP:🏳️ Other Countries • Cultura
-https://d1ji7e9jbzm5g8.cloudfront.net/out/v1/769f22f64d80442889306b9c4abea63c/index.m3u8
 #EXTINF:-1 tvg-id="SercemTV.tr@HD" tvg-name="Sercem TV" tvg-logo="https://sercemtv.com.tr/sercemlogo.jpg" tvg-language="tur;kur;zza" tvg-country="TR" group-title="🏳️ Other Countries • Cultura",Sercem TV
 #EXTGRP:🏳️ Other Countries • Cultura
 https://canli.sercemtv.com.tr/hls/0/stream.m3u8
@@ -18149,9 +18111,9 @@ https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ShelanuTV.il@SD" tvg-name="Shelanu.TV" tvg-logo="https://i.imgur.com/UVz2Ojq.png" tvg-language="heb" tvg-country="IL" group-title="🏳️ Other Countries • Cultura",Shelanu.TV
 #EXTGRP:🏳️ Other Countries • Cultura
 https://1247634592.rsc.cdn77.org/1247634592/playlist.m3u8
-#EXTINF:-1 tvg-id="ShikshaTV.in@SD" tvg-name="Shiksha TV" tvg-logo="https://play-lh.googleusercontent.com/1ibQhkMCsnXaI9LOiZH-Iyw8rM8CMVJEZAlbFphWuZApSPIp-eZsjltDlN6rqJzIonQ" tvg-language="ben" tvg-country="IN" group-title="🏳️ Other Countries • Cultura",Shiksha TV
+#EXTINF:-1 tvg-id="ShreeHazurSahibji.in@SD" tvg-name="Shree Hazur Sahibji" tvg-logo="https://papaji.freetvindia.com/media/Shree_Hazursahibji.png" tvg-language="pan" tvg-country="IN" group-title="🏳️ Other Countries • Cultura",Shree Hazur Sahibji
 #EXTGRP:🏳️ Other Countries • Cultura
-http://103.89.46.106:8080/hls/shikshatvhd/index.m3u8
+https://samitaorigin.tangotv.in/SHREEHAZURSAHIBJI/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="ShreeSanatanTV.in@SD" tvg-name="Shree Sanatan TV" tvg-logo="https://papaji.freetvindia.com/media/channels/shri_Sanatan_TV.png" tvg-language="guj" tvg-country="IN" group-title="🏳️ Other Countries • Cultura",Shree Sanatan TV
 #EXTGRP:🏳️ Other Countries • Cultura
 http://sanatan.valamtv.in/hls/shree/bhattji.m3u8
@@ -18160,20 +18122,16 @@ http://sanatan.valamtv.in/hls/shree/bhattji.m3u8
 https://cloudcdn.in/live/shreeshyamtv/index.m3u8
 #EXTINF:-1 tvg-id="ShubhsandeshTV.in@SD" tvg-name="Shubhsandesh TV" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHUBHSANDESH_TV/images/LOGO_HD/image.png" tvg-language="hin" tvg-country="IN" group-title="🏳️ Other Countries • Cultura",Shubhsandesh TV
 #EXTGRP:🏳️ Other Countries • Cultura
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://fta.ektv.in/live/627/master.m3u8
+https://cdn.pishow.tv/ott/live/457/master.m3u8
+#EXTINF:-1 tvg-id="SindhTV.in@SD" tvg-name="Sindh TV" tvg-logo="https://papaji.freetvindia.com/media/Sindth_TV.png" tvg-language="hin" tvg-country="IN" group-title="🏳️ Other Countries • Cultura",Sindh TV
+#EXTGRP:🏳️ Other Countries • Cultura
+https://samitaorigin.tangotv.in/SINDHTV/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="SivanTempleTV.in@SD" tvg-name="Sivan Temple TV" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/ohxtzi.png" tvg-language="tam" tvg-country="IN" group-title="🏳️ Other Countries • Cultura",Sivan Temple TV
 #EXTGRP:🏳️ Other Countries • Cultura
 https://yuppnimresmum.akamaized.net/120723/smil:sivantempletv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="SivanTV.ch@SD" tvg-name="Sivan TV" tvg-logo="https://i.ibb.co/b3HG9wm/Logo-site.png" tvg-language="tam" tvg-country="CH" group-title="🏳️ Other Countries • Cultura",Sivan TV
 #EXTGRP:🏳️ Other Countries • Cultura
 http://sivantv.livebox.co.in/sivantvhls/sivan.m3u8
-#EXTINF:-1 tvg-id="SophiaTV.de@SD" tvg-name="Sophia TV" tvg-logo="https://i.imgur.com/1hNgHbB.png" tvg-language="deu" tvg-country="DE" group-title="🏳️ Other Countries • Cultura",Sophia TV
-#EXTGRP:🏳️ Other Countries • Cultura
-https://bild-und-ton.stream/sophiatv-en/smil:sophia-tv-en.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="SophiaTVFrancais.de@SD" tvg-name="Sophia TV Francais" tvg-logo="https://i.imgur.com/T2JPCq2.png" tvg-language="fra" tvg-country="DE" group-title="🏳️ Other Countries • Cultura",Sophia TV Francais
-#EXTGRP:🏳️ Other Countries • Cultura
-https://bild-und-ton.stream/sophiatv-fr/smil:sophia-tv-fr.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Soyuz.ru@SD" tvg-name="Soyuz" tvg-logo="https://i.imgur.com/w3OewHc.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Cultura",Soyuz
 #EXTGRP:🏳️ Other Countries • Cultura
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
@@ -18187,9 +18145,6 @@ https://jstre.am/live/jsl:2gNjpghXRLE.m3u8
 #EXTINF:-1 tvg-id="SubhavaarthaTV.in@SD" tvg-name="Subhavaartha TV" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SUBHAVAARTHA/images/LOGO_HD/image.png" tvg-language="tel" tvg-country="IN" group-title="🏳️ Other Countries • Cultura",Subhavaartha TV
 #EXTGRP:🏳️ Other Countries • Cultura
 https://mumt05.tangotv.in/87NeALx2SUBHAVAARTHATV/index.m3u8
-#EXTINF:-1 tvg-id="SuspilneKultura.ua@SD" tvg-name="Suspilne. Kultura" tvg-logo="https://i.imgur.com/hHMJV8e.png" tvg-language="ukr" tvg-country="UA" group-title="🏳️ Other Countries • Cultura",Suspilne. Kultura
-#EXTGRP:🏳️ Other Countries • Cultura
-http://stream.mcquack.net/435/index.m3u8
 #EXTINF:-1 tvg-id="SVBC.in@SD" tvg-name="SVBC" tvg-logo="https://dtil.tmsimg.com/assets/s143889_ld_h9_ab.png?lock=720x540" tvg-language="tel" tvg-country="IN" group-title="🏳️ Other Countries • Cultura",SVBC
 #EXTGRP:🏳️ Other Countries • Cultura
 https://mumbai-edge.smartplaytv.in/SVBC/index.m3u8
@@ -18339,7 +18294,7 @@ https://amg00861-amg00861c4-firetv-us-4724.playouts.now.amagi.tv/playlist.m3u8
 https://playhls.media.nic.in/hls/live/vyas/vyas.m3u8
 #EXTINF:-1 tvg-id="scifi.ru@SD" tvg-name=".sci-fi" tvg-logo="https://i.imgur.com/nSSUHcg.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Educação",.sci-fi
 #EXTGRP:🏳️ Other Countries • Educação
-http://stream.mcquack.net/180/index.m3u8
+http://s7.merlive.am/Sci-Fi/index.m3u8
 #EXTINF:-1 tvg-id="Animaux.fr@SD" tvg-name="Animaux" tvg-logo="https://i.imgur.com/FM9FVAG.png" tvg-language="fra" tvg-country="FR" group-title="🏳️ Other Countries • Educação",Animaux
 #EXTGRP:🏳️ Other Countries • Educação
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
@@ -19051,9 +19006,6 @@ https://stream.tvm.co.mz/hls/tvm/playlist.m3u8
 #EXTINF:-1 tvg-id="RASDTV.eh@SD" tvg-name="RASD TV" tvg-logo="https://i.imgur.com/9Pb8806.png" tvg-language="ara;spa" tvg-country="EH" group-title="🏳️ Other Countries • Geral",RASD TV
 #EXTGRP:🏳️ Other Countries • Geral
 https://cloud.streamingconnect.tv/hls/rasdtv2/rasdtv.m3u8
-#EXTINF:-1 tvg-id="SophiaTVEspanol.de@SD" tvg-name="Sophia TV Espanol" tvg-logo="https://i.imgur.com/T2JPCq2.png" tvg-language="spa" tvg-country="DE" group-title="🏳️ Other Countries • Geral",Sophia TV Espanol
-#EXTGRP:🏳️ Other Countries • Geral
-https://bild-und-ton.stream/sophiatv-es/smil:sophia-tv-es.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Telearuba.aw@SD" tvg-name="Telearuba" tvg-logo="https://i.imgur.com/PY3P0aM.png" tvg-language="nld;pap;eng;spa" tvg-country="AW" group-title="🏳️ Other Countries • Geral",Telearuba
 #EXTGRP:🏳️ Other Countries • Geral
 https://cdn01.setar.aw/Telearuba/telearuba/playlist.m3u8
@@ -19975,6 +19927,9 @@ http://139.162.182.79/live/test/index.m3u8
 #EXTINF:-1 tvg-id="BrionnaisTV.fr@SD" tvg-name="Brionnais TV" tvg-logo="https://i.imgur.com/y94bhqX.jpg" tvg-language="fra" tvg-country="FR" group-title="🏳️ Other Countries • Geral",Brionnais TV
 #EXTGRP:🏳️ Other Countries • Geral
 https://stream2.mandarine.media/brionnaistv/brionnaistv/playlist.m3u8
+#EXTINF:-1 tvg-id="BRT1.cy@SD" tvg-name="BRT 1" tvg-logo="https://i.imgur.com/gOPAi2c.png" tvg-language="tur" tvg-country="CY" group-title="🏳️ Other Countries • Geral",BRT 1
+#EXTGRP:🏳️ Other Countries • Geral
+https://edge.kuzeykibrissmart.tv/brt1hd/bant1/chunks.m3u8
 #EXTINF:-1 tvg-id="BRTV.id@SD" tvg-name="BRTV" tvg-logo="https://upload.wikimedia.org/wikipedia/id/1/1f/Logo_BRTV.png" tvg-language="ind" tvg-country="ID" group-title="🏳️ Other Countries • Geral",BRTV
 #EXTGRP:🏳️ Other Countries • Geral
 https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8
@@ -21021,6 +20976,9 @@ https://d34pj260kw1xmk.cloudfront.net/live/l1/tv/index.m3u8
 #EXTINF:-1 tvg-id="LaCTV.it@SD" tvg-name="La C TV" tvg-logo="https://i.imgur.com/TF4LKp0.png" tvg-language="ita" tvg-country="IT" group-title="🏳️ Other Countries • Geral",La C TV
 #EXTGRP:🏳️ Other Countries • Geral
 https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S47282891/JWjL3xqPf4bX/playlist.m3u8
+#EXTINF:-1 tvg-id="LaNuovaTV.it@SD" tvg-name="La Nuova TV" tvg-logo="https://i.imgur.com/OHMv86A.png" tvg-language="ita" tvg-country="IT" group-title="🏳️ Other Countries • Geral",La Nuova TV
+#EXTGRP:🏳️ Other Countries • Geral
+https://play.video.serverroom.net/lanuovatvbas/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="LaTR3Marsala.it@SD" tvg-name="La TR3 Marsala" tvg-logo="https://i.imgur.com/R4sqZQu.png" tvg-language="ita" tvg-country="IT" group-title="🏳️ Other Countries • Geral",La TR3 Marsala
 #EXTGRP:🏳️ Other Countries • Geral
 https://tsw.streamingwebtv24.it:1936/eslife1/eslife1/playlist.m3u8
@@ -21485,7 +21443,7 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8
 https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
 #EXTINF:-1 tvg-id="NTVLaw.ru@SD" tvg-name="NTV Law" tvg-logo="https://i.imgur.com/3ChnWGg.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Geral",NTV Law
 #EXTGRP:🏳️ Other Countries • Geral
-https://cdn.ntv.ru/th_pravo/playlist.m3u8
+http://s7.merlive.am/ntvpravo/index.m3u8
 #EXTINF:-1 tvg-id="NTVSledstviyeveli.ru@SD" tvg-name="NTV Sledstviye veli" tvg-logo="https://image.tmdb.org/t/p/original/qGCnptpQ9slUAoZ7e5y1Dk4TtjJ.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Geral",NTV Sledstviye veli
 #EXTGRP:🏳️ Other Countries • Geral
 https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8
@@ -22436,16 +22394,13 @@ https://fta.ektv.in/live/630/master.m3u8
 https://svs.itworkscdn.net/sat7arabiclive/sat7arabic.smil/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="Sat7Turk.cy@SD" tvg-name="Sat 7 Turk" tvg-logo="https://i.imgur.com/cKQIK4i.png" tvg-language="tur" tvg-country="CY" group-title="🏳️ Other Countries • Geral",Sat 7 Turk
 #EXTGRP:🏳️ Other Countries • Geral
-https://svs.itworkscdn.net/sat7turklive/sat7turk.smil/playlist_dvr.m3u8
+https://svs.itworkscdn.net/sat7turklive/sat7turk.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SAT1Gold.de@SD" tvg-name="SAT.1 Gold" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sat.1_Gold_Logo_2019.svg/960px-Sat.1_Gold_Logo_2019.svg.png" tvg-language="deu" tvg-country="DE" group-title="🏳️ Other Countries • Geral",SAT.1 Gold
 #EXTGRP:🏳️ Other Countries • Geral
 https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="SaudiaRadio.sa@SD" tvg-name="Saudia Radio" tvg-logo="https://aloula.faulio.com/storage/mediagallery/32/f9/fullhd_4c7e170fe0169d36ed17d45a645d4e69fb961793.png" tvg-language="ara" tvg-country="SA" group-title="🏳️ Other Countries • Geral",Saudia Radio
 #EXTGRP:🏳️ Other Countries • Geral
 https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8
-#EXTINF:-1 tvg-id="SavaneTV.bf@SD" tvg-name="Savane TV" tvg-logo="https://i.imgur.com/mv3S1Zc.png" tvg-language="fra;mos" tvg-country="BF" group-title="🏳️ Other Countries • Geral",Savane TV
-#EXTGRP:🏳️ Other Countries • Geral
-https://savane24.tv:5443/LiveApp/streams/Y4fyif69Q0ll6MeH2190896734859843.m3u8
 #EXTINF:-1 tvg-id="Savoirmedia.ca@CFTUDT" tvg-name="Savoir media" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/97/Savoir_m%C3%A9dia_logo_3.png" tvg-language="fra" tvg-country="CA" group-title="🏳️ Other Countries • Geral",Savoir media
 #EXTGRP:🏳️ Other Countries • Geral
 https://hls.savoir.media/live/stream.m3u8
@@ -22468,28 +22423,18 @@ https://live.leveex.hr/hls/live.m3u8
 #EXTINF:-1 tvg-id="SchieTV.nl@SD" tvg-name="Schie TV" tvg-logo="https://i.imgur.com/kt4Aqvq.png" tvg-language="nld" tvg-country="NL" group-title="🏳️ Other Countries • Geral",Schie TV
 #EXTGRP:🏳️ Other Countries • Geral
 https://d2n2i1jp4j20kw.cloudfront.net/nlpo/clr-nlpo/schietv/index.m3u8
-#EXTINF:-1 tvg-id="SCTV11.vn@SD" tvg-name="SCTV11" tvg-logo="https://i.imgur.com/ZmFfy9o.png" tvg-language="vie" tvg-country="VN" group-title="🏳️ Other Countries • Geral",SCTV11
+#EXTINF:-1 tvg-id="SCTV14.vn@SD" tvg-name="SCTV14" tvg-logo="https://i.imgur.com/rIqmRNK.png" tvg-language="vie" tvg-country="VN" group-title="🏳️ Other Countries • Geral",SCTV14
 #EXTGRP:🏳️ Other Countries • Geral
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv11/master.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv14/master.m3u8
 #EXTINF:-1 tvg-id="SCTV18.vn@SD" tvg-name="SCTV18" tvg-logo="https://i.imgur.com/FfUSlgI.png" tvg-language="vie" tvg-country="VN" group-title="🏳️ Other Countries • Geral",SCTV18
 #EXTGRP:🏳️ Other Countries • Geral
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv18/master.m3u8
-#EXTINF:-1 tvg-id="SCTV4.vn@SD" tvg-name="SCTV4" tvg-logo="https://i.imgur.com/qkZhzQq.png" tvg-language="vie" tvg-country="VN" group-title="🏳️ Other Countries • Geral",SCTV4
-#EXTGRP:🏳️ Other Countries • Geral
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv4/master.m3u8
-#EXTINF:-1 tvg-id="SCTV7.vn@SD" tvg-name="SCTV7" tvg-logo="https://i.imgur.com/xbIUZYd.png" tvg-language="vie" tvg-country="VN" group-title="🏳️ Other Countries • Geral",SCTV7
-#EXTGRP:🏳️ Other Countries • Geral
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv7/master.m3u8
 #EXTINF:-1 tvg-id="SEATV.kh@SD" tvg-name="SEA TV" tvg-logo="https://i.imgur.com/oZPorvg.png" tvg-language="khm" tvg-country="KH" group-title="🏳️ Other Countries • Geral",SEA TV
 #EXTGRP:🏳️ Other Countries • Geral
 https://seatv.netlinkbroadcaster.com/hls/test.m3u8
 #EXTINF:-1 tvg-id="Seenluft24.de@SD" tvg-name="Seenluft24" tvg-logo="https://i.imgur.com/3TgBg9v.jpg" tvg-language="deu" tvg-country="DE" group-title="🏳️ Other Countries • Geral",Seenluft24
 #EXTGRP:🏳️ Other Countries • Geral
 https://h056.video-stream-hosting.de/easycast7-live/_definst_/mp4:livestreamhd20/playlist.m3u8?ref=
-#EXTINF:-1 tvg-id="SelaparangTV.id@SD" tvg-name="Selaparang TV" tvg-logo="https://upload.wikimedia.org/wikipedia/id/c/ce/Logo_Selaparang_TV.png" tvg-language="ind" tvg-country="ID" group-title="🏳️ Other Countries • Geral",Selaparang TV
-#EXTGRP:🏳️ Other Countries • Geral
-#EXTVLCOPT:http-referrer=selaparangtv.net
-https://selaparangtv.siar.us/live/selaparangtv.m3u8
 #EXTINF:-1 tvg-id="SemerkandTV.tr@SD" tvg-name="Semerkand TV" tvg-logo="https://i.imgur.com/UVGGrQd.png" tvg-language="tur" tvg-country="TR" group-title="🏳️ Other Countries • Geral",Semerkand TV
 #EXTGRP:🏳️ Other Countries • Geral
 https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
@@ -22499,15 +22444,9 @@ https://ncdn.telewebion.ir/semnan/live/playlist.m3u8
 #EXTINF:-1 tvg-id="SenatoTV.it@SD" tvg-name="Senato TV" tvg-logo="https://i.imgur.com/h4NyN5d.png" tvg-language="ita" tvg-country="IT" group-title="🏳️ Other Countries • Geral",Senato TV
 #EXTGRP:🏳️ Other Countries • Geral
 https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8
-#EXTINF:-1 tvg-id="SenderNeuJerusalem.de@SD" tvg-name="Sender Neu Jerusalem" tvg-language="deu" tvg-country="DE" group-title="🏳️ Other Countries • Geral",Sender Neu Jerusalem
-#EXTGRP:🏳️ Other Countries • Geral
-https://bild-und-ton.stream/snj-de/snj-de.smil/.m3u8
 #EXTINF:-1 tvg-id="SenewebTV.sn@SD" tvg-name="Seneweb TV" tvg-logo="https://i.imgur.com/i9P2qjs.png" tvg-language="fra" tvg-country="SN" group-title="🏳️ Other Countries • Geral",Seneweb TV
 #EXTGRP:🏳️ Other Countries • Geral
 https://vdo2.pro-fhi.net:3297/stream/play.m3u8
-#EXTINF:-1 tvg-id="SenJeunesTV.sn@SD" tvg-name="SenJeunes TV" tvg-logo="https://i.imgur.com/MeCSPsI.jpg" tvg-language="fra" tvg-country="SN" group-title="🏳️ Other Countries • Geral",SenJeunes TV
-#EXTGRP:🏳️ Other Countries • Geral
-https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="SensTV.ro@SD" tvg-name="Sens TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a9/Sens_TV.png/revision/latest?cb=20231211141523" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Geral",Sens TV
 #EXTGRP:🏳️ Other Countries • Geral
 https://live.senstv.ro/live/senstv_1080p/chunklist.m3u8
@@ -22523,9 +22462,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m
 #EXTINF:-1 tvg-id="SesTV.az@SD" tvg-name="Ses TV" tvg-language="aze" tvg-country="AZ" group-title="🏳️ Other Countries • Geral",Ses TV
 #EXTGRP:🏳️ Other Countries • Geral
 http://145.239.37.125:20458/maksimtv/maksimtv/chunklist_w1215296059.m3u8
-#EXTINF:-1 tvg-id="Sever.ru@SD" tvg-name="Sever" tvg-logo="https://i.imgur.com/sTOQLYl.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Geral",Sever
-#EXTGRP:🏳️ Other Countries • Geral
-https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SferaTV.pl@SD" tvg-name="Sfera TV" tvg-logo="https://i.imgur.com/aK7xfKi.png" tvg-language="pol" tvg-country="PL" group-title="🏳️ Other Countries • Geral",Sfera TV
 #EXTGRP:🏳️ Other Countries • Geral
 https://stream.sferatv.pl/sferatvlive/live.m3u8
@@ -22538,9 +22474,6 @@ https://streaming.zaytonatube.com:8081/ShababFM/shabab/index.m3u8
 #EXTINF:-1 tvg-id="ShakthiTV.lk@SD" tvg-name="Shakthi TV" tvg-logo="https://i.imgur.com/RX6IwK8.png" tvg-language="tam" tvg-country="LK" group-title="🏳️ Other Countries • Geral",Shakthi TV
 #EXTGRP:🏳️ Other Countries • Geral
 https://mumbai-edge.smartplaytv.in/ShakthiTV/index.m3u8
-#EXTINF:-1 tvg-id="ShantTV.am@SD" tvg-name="Shant TV" tvg-logo="https://i.imgur.com/AyitGj7.png" tvg-language="hye" tvg-country="AM" group-title="🏳️ Other Countries • Geral",Shant TV
-#EXTGRP:🏳️ Other Countries • Geral
-http://stream.mcquack.net/37/index.m3u8
 #EXTINF:-1 tvg-id="SharjahRadio.ae@SD" tvg-name="Sharjah Radio" tvg-logo="https://i.imgur.com/q7GGALe.png" tvg-language="ara" tvg-country="AE" group-title="🏳️ Other Countries • Geral",Sharjah Radio
 #EXTGRP:🏳️ Other Countries • Geral
 https://svs.itworkscdn.net/smcradiolive/smcradiolive/playlist.m3u8
@@ -22602,19 +22535,10 @@ https://iptv.sohailtv.com/sohail/playlist/index.m3u8
 #EXTINF:-1 tvg-id="SonnenklarTV.de@SD" tvg-name="Sonnenklar TV" tvg-logo="https://i.imgur.com/g4QeXwF.png" tvg-language="deu" tvg-country="DE" group-title="🏳️ Other Countries • Geral",Sonnenklar TV
 #EXTGRP:🏳️ Other Countries • Geral
 http://euvia.cdn.ses-ps.com/HLS-Live/index.m3u8
-#EXTINF:-1 tvg-id="SophiaTV.it@SD" tvg-name="Sophia TV" tvg-logo="https://i.imgur.com/RPXusvS.png" tvg-language="ita" tvg-country="IT" group-title="🏳️ Other Countries • Geral",Sophia TV
-#EXTGRP:🏳️ Other Countries • Geral
-https://bild-und-ton.stream/sophiatv-it/smil:sophia-tv-it.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="SorTV.md@SD" tvg-name="Sor TV" tvg-logo="https://i.imgur.com/BcfZgD8.png" tvg-language="ron" tvg-country="MD" group-title="🏳️ Other Countries • Geral",Sor TV
-#EXTGRP:🏳️ Other Countries • Geral
-http://188.237.212.16:8888/live/cameraFeed.m3u8
 #EXTINF:-1 tvg-id="SoyonGegeeruulegchTV.mn@SD" tvg-name="Soyon Gegeeruulegch TV" tvg-logo="https://i.imgur.com/iBZVvtW.png" tvg-language="mon" tvg-country="MN" group-title="🏳️ Other Countries • Geral",Soyon Gegeeruulegch TV
 #EXTGRP:🏳️ Other Countries • Geral
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/SoyonGegeeruulegch/DASH-FTA/SoyonGegeeruulegch.mpd
-#EXTINF:-1 tvg-id="Soyuzny.ru@SD" tvg-name="Soyuzny" tvg-logo="https://www.mtis.by/upload/medialibrary/717/v07nk6rmf6m1mno8ujhbkcg8nstkfjgv/Slide%2016_9%20-%2050.png" tvg-language="rus;bel" tvg-country="RU" group-title="🏳️ Other Countries • Geral",Soyuzny
-#EXTGRP:🏳️ Other Countries • Geral
-http://178.124.179.122:8080/TRO/index.m3u8
 #EXTINF:-1 tvg-id="SozcuTV.tr@SD" tvg-name="Sozcu TV" tvg-logo="https://i.imgur.com/BxpdvsG.png" tvg-language="tur" tvg-country="TR" group-title="🏳️ Other Countries • Geral",Sozcu TV
 #EXTGRP:🏳️ Other Countries • Geral
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8
@@ -22629,10 +22553,6 @@ http://highvolume155.streampartner.nl/adminsrc/adminsrc/playlist.m3u8
 #EXTINF:-1 tvg-id="SristiTV.in@SD" tvg-name="Sristi TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sristi_TV.png" tvg-language="ben" tvg-country="IN" group-title="🏳️ Other Countries • Geral",Sristi TV
 #EXTGRP:🏳️ Other Countries • Geral
 https://stream.ottlive.co.in/sristitv/index.m3u8
-#EXTINF:-1 tvg-id="SriwijayaTV.id@SD" tvg-name="Sriwijaya TV" tvg-logo="https://upload.wikimedia.org/wikipedia/id/7/75/SriwijayaTV_2014.png" tvg-language="ind" tvg-country="ID" group-title="🏳️ Other Countries • Geral",Sriwijaya TV
-#EXTGRP:🏳️ Other Countries • Geral
-#EXTVLCOPT:http-referrer=sriwijayatv.tv
-https://sriwijayatv.siar.us/live/sriwijayatv.m3u8
 #EXTINF:-1 tvg-id="STARChannel.fi@SD" tvg-name="STAR Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" tvg-language="fin" tvg-country="FI" group-title="🏳️ Other Countries • Geral",STAR Channel
 #EXTGRP:🏳️ Other Countries • Geral
 https://live-fi.tvkaista.net/star-channel/live.m3u8
@@ -22647,16 +22567,9 @@ https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-2
 #EXTGRP:🏳️ Other Countries • Geral
 #EXTVLCOPT:http-referrer=https://bandung.staratv.id/
 https://bandung.staratv.id/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="Starnet.in@SD" tvg-name="Starnet" tvg-logo="https://i.imgur.com/J3jB7Kr.png" tvg-language="mal" tvg-country="IN" group-title="🏳️ Other Countries • Geral",Starnet
-#EXTGRP:🏳️ Other Countries • Geral
-https://5a1178b42cc03.streamlock.net/8220/8220/playlist.m3u8
 #EXTINF:-1 tvg-id="StarsTV.pl@SD" tvg-name="Stars TV" tvg-logo="https://i.imgur.com/NdITPCk.png" tvg-language="pol" tvg-country="PL" group-title="🏳️ Other Countries • Geral",Stars TV
 #EXTGRP:🏳️ Other Countries • Geral
 http://92.114.85.87:8001/play/a00o/index.m3u8
-#EXTINF:-1 tvg-id="STB.ua@SD" tvg-name="STB" tvg-logo="https://i.imgur.com/DCbfsyW.png" tvg-language="ukr" tvg-country="UA" group-title="🏳️ Other Countries • Geral",STB
-#EXTGRP:🏳️ Other Countries • Geral
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/156/index.m3u8
 #EXTINF:-1 tvg-id="SteiermarkTV.at@SD" tvg-name="Steiermark TV" tvg-logo="https://i.imgur.com/AJrUPze.png" tvg-language="deu" tvg-country="AT" group-title="🏳️ Other Countries • Geral",Steiermark TV
 #EXTGRP:🏳️ Other Countries • Geral
 https://h056.video-stream-hosting.de/easycast8-live/_definst_/mp4:livestreamhd4/playlist.m3u8?ref=
@@ -22727,23 +22640,9 @@ https://surau-tv-rtmp-surautv.ltjafv.easypanel.host/hls/surautv.m3u8
 #EXTINF:-1 tvg-id="Surgut24.ru@SD" tvg-name="Surgut 24" tvg-logo="https://i.imgur.com/OxvqXMt.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Geral",Surgut 24
 #EXTGRP:🏳️ Other Countries • Geral
 https://sitv.ru/vgtrk/stv.m3u8
-#EXTINF:-1 tvg-id="SuspilneKrym.ua@SD" tvg-name="Suspilne. Krym" tvg-logo="https://i.imgur.com/m7znCes.png" tvg-language="ukr" tvg-country="UA" group-title="🏳️ Other Countries • Geral",Suspilne. Krym
-#EXTGRP:🏳️ Other Countries • Geral
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/436/index.m3u8
 #EXTINF:-1 tvg-id="SuwannabhumiChannel.th@SD" tvg-name="Suwannabhumi Channel" tvg-logo="https://i.imgur.com/6AGKP0A.png" tvg-language="tha" tvg-country="TH" group-title="🏳️ Other Countries • Geral",Suwannabhumi Channel
 #EXTGRP:🏳️ Other Countries • Geral
 https://live.bangkokstream.com:19360/suwannabhumi/suwannabhumi.m3u8
-#EXTINF:-1 tvg-id="SvetloeTV.by@SD" tvg-name="Svetloe TV" tvg-logo="https://i.imgur.com/75cfvJt.png" tvg-language="bel" tvg-country="BY" group-title="🏳️ Other Countries • Geral",Svetloe TV
-#EXTGRP:🏳️ Other Countries • Geral
-http://46.53.200.153:7777/play/svetloetv/index.m3u8
-#EXTINF:-1 tvg-id="SvitPlus.ua@SD" tvg-name="Svit+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Svit%2B_%28HD_Logo%29.png/250px-Svit%2B_%28HD_Logo%29.png" tvg-language="ukr" tvg-country="UA" group-title="🏳️ Other Countries • Geral",Svit+
-#EXTGRP:🏳️ Other Countries • Geral
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/358/index.m3u8
-#EXTINF:-1 tvg-id="SvoyoTV.ru@SD" tvg-name="Svoyo TV" tvg-logo="https://i.imgur.com/3cP2fmX.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Geral",Svoyo TV
-#EXTGRP:🏳️ Other Countries • Geral
-https://svoetv.mediacdn.ru/cdn/svoetv/playlist.m3u8
 #EXTINF:-1 tvg-id="SWR3VisualRadio.de@SD" tvg-name="SWR 3 Visual Radio" tvg-logo="https://i.imgur.com/PxSgxRO.jpg" tvg-language="deu" tvg-country="DE" group-title="🏳️ Other Countries • Geral",SWR 3 Visual Radio
 #EXTGRP:🏳️ Other Countries • Geral
 https://swrswr3vr-hls.akamaized.net/hls/live/2018683/swr3vr/master.m3u8
@@ -22770,7 +22669,8 @@ https://gjirafa-video-live.gjirafa.net/gjvideo-livestream-specific/1z8-byc-4ee-l
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-ta3/live_fullhd?offsetSeconds=0
 #EXTINF:-1 tvg-id="TaazaTV.in@SD" tvg-name="Taaza TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Taaza_TV.png" tvg-language="hin" tvg-country="IN" group-title="🏳️ Other Countries • Geral",Taaza TV
 #EXTGRP:🏳️ Other Countries • Geral
-https://live.we2live.in/taazatv/live/playlist.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+https://fta.ektv.in/live/591/master.m3u8
 #EXTINF:-1 tvg-id="TabarestanTV.ir@SD" tvg-name="Tabarestan TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/IRIB_Mazandaran_Last_Orange_Logo.png/960px-IRIB_Mazandaran_Last_Orange_Logo.png" tvg-language="fas" tvg-country="IR" group-title="🏳️ Other Countries • Geral",Tabarestan TV
 #EXTGRP:🏳️ Other Countries • Geral
 https://ncdn.telewebion.ir/tabarestan/live/playlist.m3u8
@@ -23319,7 +23219,7 @@ http://88.212.7.11/live/test_tv_romana_web_player/playlist.m3u8
 http://lb.streaming.sk/tvruzinov/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSE.ro@SD" tvg-name="TV SE" tvg-logo="https://i.imgur.com/r4zKU1e.png" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Geral",TV SE
 #EXTGRP:🏳️ Other Countries • Geral
-http://89.38.8.130:39419
+http://91.235.165.117:8001/play/a00p/index.m3u8
 #EXTINF:-1 tvg-id="TVSLO1.si@HD" tvg-name="TV SLO 1" tvg-logo="https://i.imgur.com/E3YmlxF.png" tvg-language="slv" tvg-country="SI" group-title="🏳️ Other Countries • Geral",TV SLO 1
 #EXTGRP:🏳️ Other Countries • Geral
 https://dash2.antik.sk/live/test_slo1_tizen/playlist.m3u8
@@ -23462,7 +23362,7 @@ https://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8
 http://sdream.info:8080/hls/livestream/index.m3u8
 #EXTINF:-1 tvg-id="TVN.pl@SD" tvg-name="TVN" tvg-logo="https://i.imgur.com/PeUsth6.png" tvg-language="pol" tvg-country="PL" group-title="🏳️ Other Countries • Geral",TVN
 #EXTGRP:🏳️ Other Countries • Geral
-https://bingbang.kotmiuaczek.workers.dev/?id=3342
+http://91.226.96.110:5555/tvn/index.m3u8
 #EXTINF:-1 tvg-id="tvOne.id@HD" tvg-name="tvOne" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvOne_2023.svg/960px-TvOne_2023.svg.png" tvg-language="ind" tvg-country="ID" group-title="🏳️ Other Countries • Geral",tvOne
 #EXTGRP:🏳️ Other Countries • Geral
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
@@ -23480,6 +23380,9 @@ http://185.227.34.179:8080/tvp-rozrywka/index.m3u8
 #EXTINF:-1 tvg-id="TVP1.pl@SD" tvg-name="TVP1" tvg-logo="https://i.imgur.com/ewpSjBs.png" tvg-language="pol" tvg-country="PL" group-title="🏳️ Other Countries • Geral",TVP1
 #EXTGRP:🏳️ Other Countries • Geral
 http://92.114.85.87:8009/play/a009/index.m3u8
+#EXTINF:-1 tvg-id="TVP2.pl@SD" tvg-name="TVP2" tvg-logo="https://i.imgur.com/XxCc32B.png" tvg-language="pol" tvg-country="PL" group-title="🏳️ Other Countries • Geral",TVP2
+#EXTGRP:🏳️ Other Countries • Geral
+http://46.149.222.219:18002/tvp2hd
 #EXTINF:-1 tvg-id="TVPlusSuceava.ro@SD" tvg-name="TVPlus Suceava" tvg-logo="https://i.imgur.com/f4fzoLe.png" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Geral",TVPlus Suceava
 #EXTGRP:🏳️ Other Countries • Geral
 http://85.186.146.34:8080

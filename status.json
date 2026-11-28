@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-27T16:47:26.702Z",
+ "generatedAt": "2026-11-28T15:39:32.123Z",
  "repo": {
   "owner": "melocalex",
   "name": "lighteye",
@@ -19,15 +19,15 @@
   "metadata": "https://raw.githubusercontent.com/melocalex/lighteye/main/data/channels.json"
  },
  "discovery": {
-  "channelsDiscovered": 12928,
-  "streamsDiscovered": 19377,
-  "duplicateStreamUrlsCollapsed": 11556,
-  "unclassifiedChannels": 2421,
+  "channelsDiscovered": 12938,
+  "streamsDiscovered": 19398,
+  "duplicateStreamUrlsCollapsed": 11568,
+  "unclassifiedChannels": 2413,
   "sourcesFetched": [
    {
     "id": "iptv-org-index",
     "url": "https://iptv-org.github.io/iptv/index.m3u",
-    "entries": 11556
+    "entries": 11568
    }
   ],
   "sourcesSkippedRedundant": [
@@ -100,24 +100,24 @@
  "validation": {
   "lastRunByVantage": {},
   "channelsByStatus": {
-   "UNKNOWN": 3905,
-   "WORKING": 8477,
-   "UNSTABLE": 268,
-   "TIMEOUT": 207
+   "UNKNOWN": 3931,
+   "WORKING": 8442,
+   "UNSTABLE": 279,
+   "TIMEOUT": 215
   },
   "streamsByStatus": {
-   "WORKING": 12103,
-   "UNSTABLE": 444,
+   "WORKING": 12059,
+   "UNSTABLE": 470,
    "OFFLINE": 0,
-   "TIMEOUT": 379,
+   "TIMEOUT": 385,
    "GEO_BLOCKED": 0,
    "AUTH_REQUIRED": 0,
    "UNSUPPORTED": 0,
-   "UNKNOWN": 6351
+   "UNKNOWN": 6384
   },
   "streamsByVantageAndStatus": {
    "local-br": {
-    "OFFLINE": 1139,
+    "OFFLINE": 1130,
     "UNSUPPORTED": 140,
     "WORKING": 2304,
     "UNSTABLE": 86,
@@ -125,61 +125,61 @@
     "AUTH_REQUIRED": 20
    },
    "github-us": {
-    "WORKING": 11105,
-    "OFFLINE": 4298,
-    "UNSUPPORTED": 767,
-    "TIMEOUT": 330,
-    "UNSTABLE": 439,
+    "WORKING": 11061,
+    "OFFLINE": 4356,
+    "UNSUPPORTED": 750,
+    "TIMEOUT": 336,
+    "UNSTABLE": 465,
     "AUTH_REQUIRED": 32,
     "GEO_BLOCKED": 19
    }
   },
-  "channelsNeverChecked": 3905
+  "channelsNeverChecked": 3931
  },
  "catalog": {
-  "publishableChannels": 7757,
+  "publishableChannels": 7733,
   "eligibleButUnclassified": 988,
-  "validatedWorkingChannels": 7512,
+  "validatedWorkingChannels": 7477,
   "brazilianChannels": 294,
-  "internationalChannels": 7463,
+  "internationalChannels": 7439,
   "byCountryGroup": {
-   "US": 1251,
-   "OTHER": 4371,
-   "ES": 201,
-   "INT": 132,
-   "LATAM": 1308,
-   "UK": 159,
+   "US": 1252,
+   "OTHER": 4346,
+   "ES": 209,
+   "INT": 130,
+   "LATAM": 1305,
+   "UK": 156,
    "BR": 294,
    "PT": 41
   },
   "byCategory": {
    "Filmes": 488,
-   "Geral": 2817,
+   "Geral": 2804,
    "Música": 602,
-   "Infantil": 320,
-   "Entretenimento": 694,
-   "Cultura": 701,
-   "Notícias": 819,
-   "Séries": 299,
-   "Esportes": 302,
-   "Variedades": 380,
-   "Documentários": 162,
+   "Infantil": 319,
+   "Entretenimento": 690,
+   "Cultura": 700,
+   "Notícias": 823,
+   "Séries": 298,
+   "Esportes": 292,
+   "Variedades": 381,
+   "Documentários": 163,
    "Animação": 55,
    "Educação": 118
   },
   "withEpgCoverage": 747,
   "withVerifiedPortugueseAudio": 57,
-  "withVerifiedSubtitles": 1229,
-  "withSubtitleDetectionUnreliable": 7602,
+  "withVerifiedSubtitles": 1235,
+  "withSubtitleDetectionUnreliable": 7577,
   "offlineChannels": 0,
-  "unstableChannels": 245,
-  "channelsWithAlternativeStreams": 2398
+  "unstableChannels": 256,
+  "channelsWithAlternativeStreams": 2394
  },
  "epg": {
-  "channelsRequested": 7757,
+  "channelsRequested": 7733,
   "channelsWithGuide": 747,
-  "coveragePercent": 9.63,
-  "programmes": 28651,
+  "coveragePercent": 9.66,
+  "programmes": 28631,
   "horizonHours": 72,
   "sources": [
    {
@@ -188,7 +188,7 @@
     "ok": true,
     "requestedChannels": 210,
     "channelsWithProgrammes": 195,
-    "programmes": 9294,
+    "programmes": 9214,
     "note": null
    },
    {
@@ -196,8 +196,8 @@
     "kind": "grabber",
     "ok": true,
     "requestedChannels": 33,
-    "channelsWithProgrammes": 17,
-    "programmes": 254,
+    "channelsWithProgrammes": 15,
+    "programmes": 275,
     "note": null
    },
    {
@@ -206,7 +206,7 @@
     "ok": true,
     "requestedChannels": 51,
     "channelsWithProgrammes": 51,
-    "programmes": 1776,
+    "programmes": 1817,
     "note": null
    },
    {
@@ -214,8 +214,8 @@
     "kind": "grabber",
     "ok": true,
     "requestedChannels": 38,
-    "channelsWithProgrammes": 29,
-    "programmes": 716,
+    "channelsWithProgrammes": 27,
+    "programmes": 737,
     "note": null
    },
    {
@@ -224,7 +224,7 @@
     "ok": true,
     "requestedChannels": 127,
     "channelsWithProgrammes": 123,
-    "programmes": 4160,
+    "programmes": 4387,
     "note": null
    },
    {
@@ -233,7 +233,7 @@
     "ok": true,
     "requestedChannels": 400,
     "channelsWithProgrammes": 387,
-    "programmes": 12235,
+    "programmes": 12093,
     "note": null
    },
    {
@@ -242,7 +242,7 @@
     "ok": true,
     "requestedChannels": -1,
     "channelsWithProgrammes": 108,
-    "programmes": 216,
+    "programmes": 108,
     "note": null
    },
    {
@@ -256,19 +256,19 @@
    }
   ],
   "dropped": {
-   "duplicates": 11026,
-   "outOfHorizon": 24582,
+   "duplicates": 9733,
+   "outOfHorizon": 24594,
    "invalidTimestamp": 0,
-   "unknownChannel": 49204,
+   "unknownChannel": 49112,
    "malformed": 0
   },
-  "missingChannelsCount": 7010,
+  "missingChannelsCount": 6986,
   "slices": {
    "files": 747,
-   "programmes": 23688,
+   "programmes": 22945,
    "horizonHours": 24,
-   "totalKB": 5388.2,
-   "largestKB": 70.4,
+   "totalKB": 5223,
+   "largestKB": 66.4,
    "indexUrl": "https://raw.githubusercontent.com/melocalex/lighteye/main/docs/epg/index.json"
   }
  },
@@ -276,8 +276,8 @@
   {
    "file": "playlist.m3u",
    "title": "Main (all sections, validated)",
-   "channels": 7757,
-   "entries": 7757,
+   "channels": 7733,
+   "entries": 7733,
    "sections": 100
   },
   {
@@ -304,39 +304,39 @@
   {
    "file": "playlist-series.m3u",
    "title": "Series (TV shows)",
-   "channels": 341,
-   "entries": 341,
+   "channels": 339,
+   "entries": 339,
    "sections": 14
   },
   {
    "file": "playlist-sports.m3u",
    "title": "Sports",
-   "channels": 304,
-   "entries": 304,
+   "channels": 294,
+   "entries": 294,
    "sections": 9
   },
   {
    "file": "playlist-international.m3u",
    "title": "International (everything outside Brazil)",
-   "channels": 7463,
-   "entries": 7463,
+   "channels": 7439,
+   "entries": 7439,
    "sections": 87
   },
   {
    "file": "playlist-all.m3u",
    "title": "Everything, including unverified and unavailable",
-   "channels": 12857,
-   "entries": 19277,
+   "channels": 12867,
+   "entries": 19298,
    "sections": 101
   }
  ],
  "limitations": [
   "Results from 2 observation points (local-br, github-us) are reported separately and **do not add up**: the same stream can be WORKING at one and GEO_BLOCKED at another.",
-  "3905 channels have never been checked. The per-run cap is `validation.maxChecksPerRun` = 1200; coverage grows each round.",
-  "Measured guide coverage: 747 of 7757 channels in the main playlist (7010 without a guide). Measured, with no rounding up.",
-  "8895 channels are served over HLS. ffprobe does not open the subtitle variant playlist, so **absence of a subtitle track does not prove absence of subtitles** on those channels.",
+  "3931 channels have never been checked. The per-run cap is `validation.maxChecksPerRun` = 1200; coverage grows each round.",
+  "Measured guide coverage: 747 of 7733 channels in the main playlist (6986 without a guide). Measured, with no rounding up.",
+  "8930 channels are served over HLS. ffprobe does not open the subtitle variant playlist, so **absence of a subtitle track does not prove absence of subtitles** on those channels.",
   "No playlist performs automatic failover. Alternative streams are kept in `data/channels.json`, but switching streams is up to the player: the project neither implements nor has tested failover, so it does not claim one exists.",
   "Nothing here circumvents DRM, authentication, paywalls or geoblocking. `GEO_BLOCKED` is only a diagnostic label, based on HTTP 451 or explicit text in the response.",
-  "2421 streams have no channel metadata in the source. They stay out of the validated playlists and appear only in `playlist-all.m3u`, because classifying by channel name would be guessing."
+  "2413 streams have no channel metadata in the source. They stay out of the validated playlists and appear only in `playlist-all.m3u`, because classifying by channel name would be guessing."
  ]
 }
