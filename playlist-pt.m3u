@@ -519,6 +519,9 @@ http://170.83.49.66:8083/EVANGELIZARHD/index.m3u8
 #EXTINF:-1 tvg-id="TVLifeAmerica.br@HD" tvg-name="TV Life America" tvg-logo="https://i.imgur.com/HZI0ilU.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Cultura",TV Life America
 #EXTGRP:🇧🇷 Brasil • Cultura
 https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
+#EXTINF:-1 tvg-id="TVMaanaim.br@SD" tvg-name="TV Maanaim" tvg-logo="https://i.imgur.com/PZhdHvf.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Cultura",TV Maanaim
+#EXTGRP:🇧🇷 Brasil • Cultura
+https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
 #EXTINF:-1 tvg-id="TVPadreCicero.br@SD" tvg-name="TV Padre Cicero" tvg-logo="https://i.imgur.com/Y7b29VG.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Cultura",TV Padre Cicero
 #EXTGRP:🇧🇷 Brasil • Cultura
 https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
@@ -796,6 +799,9 @@ http://170.83.49.66:8083/TVCAMARAHD/index.m3u8
 #EXTINF:-1 tvg-id="TVCancaoNova.br@SD" tvg-name="TV Cancao Nova" tvg-logo="https://i.imgur.com/OaM9hkH.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Geral",TV Cancao Nova
 #EXTGRP:🇧🇷 Brasil • Geral
 http://170.83.16.50/CANCAO_NOVA/index.m3u8
+#EXTINF:-1 tvg-id="TVCaravelas.br@SD" tvg-name="TV Caravelas" tvg-logo="https://i.imgur.com/naVyW1Z.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Geral",TV Caravelas
+#EXTGRP:🇧🇷 Brasil • Geral
+https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCidadeVerdeCuiaba.br@SD" tvg-name="TV Cidade Verde Cuiaba" tvg-logo="https://i.imgur.com/e67h04h.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Geral",TV Cidade Verde Cuiaba
 #EXTGRP:🇧🇷 Brasil • Geral
 #EXTVLCOPT:http-referrer=https://www.tvcidadeverde.com.br
@@ -859,9 +865,6 @@ https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSenado.br@SD" tvg-name="TV Senado" tvg-logo="https://i.imgur.com/duy6waL.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Geral",TV Senado
 #EXTGRP:🇧🇷 Brasil • Geral
 http://170.83.16.50/TV_SENADO/index.m3u8
-#EXTINF:-1 tvg-id="TVSulBahia.br@SD" tvg-name="TV Sul Bahia" tvg-logo="https://i.imgur.com/qM6nMWm.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Geral",TV Sul Bahia
-#EXTGRP:🇧🇷 Brasil • Geral
-https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TVVilaReal.br@SD" tvg-name="TV Vila Real" tvg-logo="https://i.imgur.com/Z1uWe7g.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Geral",TV Vila Real
 #EXTGRP:🇧🇷 Brasil • Geral
 https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
@@ -915,9 +918,6 @@ https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m
 #EXTINF:-1 tvg-id="KuriakosKids.pt@SD" tvg-name="Kuriakos Kids" tvg-logo="https://i.imgur.com/SRX6EPY.png" tvg-language="por" tvg-country="PT" group-title="🇵🇹 Portugal • Infantil",Kuriakos Kids
 #EXTGRP:🇵🇹 Portugal • Infantil
 https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.pt@SD" tvg-name="Nickelodeon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" tvg-language="por" tvg-country="PT" group-title="🇵🇹 Portugal • Infantil",Nickelodeon
-#EXTGRP:🇵🇹 Portugal • Infantil
-https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/398241518529a84217dd1f
 #EXTINF:-1 tvg-id="TVIReality.pt@SD" tvg-name="TVI Reality" tvg-logo="https://i.imgur.com/C9rxqA5.png" tvg-language="por" tvg-country="PT" group-title="🇵🇹 Portugal • Entretenimento",TVI Reality
 #EXTGRP:🇵🇹 Portugal • Entretenimento
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8
@@ -948,6 +948,9 @@ https://w1.manasat.com/tvmana-2/smil:tvmana-2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVManaBrasil.pt@SD" tvg-name="TV Mana Brasil" tvg-logo="https://i.imgur.com/AFb712e.png" tvg-language="por" tvg-country="PT" group-title="🇵🇹 Portugal • Cultura",TV Mana Brasil
 #EXTGRP:🇵🇹 Portugal • Cultura
 https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="WayTV.pt@SD" tvg-name="Way TV" tvg-logo="https://i.ibb.co/gdpvKpS/cropped-Asset-1.png" tvg-language="por" tvg-country="PT" group-title="🇵🇹 Portugal • Cultura",Way TV
+#EXTGRP:🇵🇹 Portugal • Cultura
+https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8
 #EXTINF:-1 tvg-id="ManaIglesiaOnline.pt@SD" tvg-name="Mana Iglesia Online" tvg-logo="https://i.imgur.com/0IUvfcJ.png" tvg-language="spa" tvg-country="PT" group-title="🇵🇹 Portugal • Cultura",Mana Iglesia Online
 #EXTGRP:🇵🇹 Portugal • Cultura
 https://w2.manasat.com/iglesia-online/smil:iglesia-online.smil/playlist.m3u8
