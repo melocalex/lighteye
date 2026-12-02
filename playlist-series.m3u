@@ -93,6 +93,9 @@ http://45.171.108.253:8888/LATINA/index.m3u8
 #EXTINF:-1 tvg-id="MegaFiccion.cl@SD" tvg-name="Mega Ficcion" tvg-logo="https://i.imgur.com/aQdhJie.png" tvg-language="spa" tvg-country="CL" group-title="🌎 América Latina • Séries",Mega Ficcion
 #EXTGRP:🌎 América Latina • Séries
 http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
+#EXTINF:-1 tvg-id="TLPlus.sv@HD" tvg-name="TL+" tvg-logo="https://tlmas.elektamedia.com/assets/imgs/logo.png" tvg-language="spa" tvg-country="SV" group-title="🌎 América Latina • Séries",TL+
+#EXTGRP:🌎 América Latina • Séries
+https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="TlnovelasLatinAmerica.mx@SD" tvg-name="Tlnovelas Latin America" tvg-logo="https://i.imgur.com/Rvm38Mu.png" tvg-language="spa" tvg-country="MX" group-title="🌎 América Latina • Séries",Tlnovelas Latin America
 #EXTGRP:🌎 América Latina • Séries
 http://138.121.15.230:9002/TELENOVELAS/index.m3u8
@@ -297,9 +300,6 @@ https://jmp2.uk/plu-65662f8a2c46f300088a84cc.m3u8
 #EXTINF:-1 tvg-id="PlutoTVSeriesLatinas.us@LatAm" tvg-name="Pluto TV Series Latinas" tvg-logo="https://images.pluto.tv/channels/5dd837642c6e9300098ad484/colorLogoPNG.png" tvg-language="spa" tvg-country="US" group-title="🇺🇸 United States • Séries",Pluto TV Series Latinas
 #EXTGRP:🇺🇸 United States • Séries
 https://jmp2.uk/plu-5dd837642c6e9300098ad484.m3u8
-#EXTINF:-1 tvg-id="UnivisionTlnovelas.us@SD" tvg-name="Univision Tlnovelas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Univision_tlnovelas_%282019%29.svg/960px-Univision_tlnovelas_%282019%29.svg.png" tvg-language="spa" tvg-country="US" group-title="🇺🇸 United States • Séries",Univision Tlnovelas
-#EXTGRP:🇺🇸 United States • Séries
-http://200.115.120.1:8000/play/ca110/index.m3u8
 #EXTINF:-1 tvg-id="48Hours.us@CA" tvg-name="48 Hours" tvg-logo="https://images.pluto.tv/channels/6176f39e709f160007ec61c3/colorLogoPNG.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Séries",48 Hours
 #EXTGRP:🇺🇸 United States • Séries
 https://jmp2.uk/plu-634690323ce5fa0007c621f2.m3u8
@@ -1016,10 +1016,6 @@ https://jmp2.uk/plu-67b4b4a21a5ca760802d25fd.m3u8
 #EXTINF:-1 tvg-id="TrueCrimebyPlutoTV.de@FR" tvg-name="True Crime by Pluto TV" tvg-logo="https://images.pluto.tv/channels/5f914f4b36d67d0007a91a04/colorLogoPNG.png" tvg-language="fra" tvg-country="DE" group-title="🏳️ Other Countries • Séries",True Crime by Pluto TV
 #EXTGRP:🏳️ Other Countries • Séries
 https://jmp2.uk/plu-5f914f4b36d67d0007a91a04.m3u8
-#EXTINF:-1 tvg-id="Tviyserial.ua@SD" tvg-name="Tviy serial" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Tviy_Serial.svg/250px-Tviy_Serial.svg.png" tvg-language="ukr" tvg-country="UA" group-title="🏳️ Other Countries • Séries",Tviy serial
-#EXTGRP:🏳️ Other Countries • Séries
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/466/index.m3u8
 #EXTINF:-1 tvg-id="vijuTV1000romantica.ru@HD" tvg-name="viju TV1000 romantica" tvg-logo="https://rnnxdki1nv.a.trbcdn.net/viasat/production/tvchannels/dc243048-c5ad-4ccc-86c6-3a480874ec29/logos/flo59mr6lh1jf68g3021urgwtd5k" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Séries",viju TV1000 romantica
 #EXTGRP:🏳️ Other Countries • Séries
 http://46.53.200.153:7777/play/Viju_Drama/index.m3u8
