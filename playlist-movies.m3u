@@ -346,9 +346,6 @@ https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
 #EXTINF:-1 tvg-id="AMCThrillers.us@SD" tvg-name="AMC Thrillers" tvg-logo="https://i.imgur.com/EVD0aIt.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",AMC Thrillers
 #EXTGRP:🇺🇸 United States • Filmes
 https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="AmericanHorrors.us@SD" tvg-name="American Horrors" tvg-logo="https://image.roku.com/developer_channels/prod/16f5571a82819e8992a748c70b256cbe63105f4b546b73d129668dc2cb701d91.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",American Horrors
-#EXTGRP:🇺🇸 United States • Filmes
-http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
 #EXTINF:-1 tvg-id="ARTFLIXMovieClassics.us@SD" tvg-name="ARTFLIX Movie Classics" tvg-logo="https://i.imgur.com/5pOZQB4.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",ARTFLIX Movie Classics
 #EXTGRP:🇺🇸 United States • Filmes
 https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
@@ -1235,6 +1232,9 @@ http://185.9.2.18/chid_352/index.m3u8
 #EXTINF:-1 tvg-id="NostalgiaTV.ro@HD" tvg-name="Nostalgia TV" tvg-logo="https://assets.antenaplay.ro/2026/03/10/fX5tvuPLymvvR8lQmwO7.png" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Filmes",Nostalgia TV
 #EXTGRP:🏳️ Other Countries • Filmes
 https://hls02ns.antenaplay.ro/hls/nostalgia-hd/index.m3u8
+#EXTINF:-1 tvg-id="NovosilkyTV.ua@SD" tvg-name="Novosilky TV" tvg-logo="https://i.postimg.cc/13kpSHfR/91d432dd-b9c5-40de-a711-7e8c7349abae.jpg" tvg-language="rus" tvg-country="UA" group-title="🏳️ Other Countries • Filmes",Novosilky TV
+#EXTGRP:🏳️ Other Countries • Filmes
+https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
 #EXTINF:-1 tvg-id="ONMovies.vn@SD" tvg-name="ON Movies" tvg-logo="https://i.ibb.co/fdbgvtT8/IMG-2523.webp" tvg-language="vie" tvg-country="VN" group-title="🏳️ Other Countries • Filmes",ON Movies
 #EXTGRP:🏳️ Other Countries • Filmes
 https://freem3u.xyz/api/live/play.m3u8?vid=181
@@ -1427,6 +1427,15 @@ http://178.134.1.158:8081/TVXXI/index.m3u8
 #EXTINF:-1 tvg-id="TV1000RussianKinoGlobal.ru@SD" tvg-name="TV1000 Russian Kino Global" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE_2014.png/1280px-TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE_2014.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Filmes",TV1000 Russian Kino Global
 #EXTGRP:🏳️ Other Countries • Filmes
 http://213.91.179.28:8000/play/a0bx
+#EXTINF:-1 tvg-id="TvoyeKinoAction.ua@SD" tvg-name="Tvoye Kino Action" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/51/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Action_2025.png" tvg-language="ukr" tvg-country="UA" group-title="🏳️ Other Countries • Filmes",Tvoye Kino Action
+#EXTGRP:🏳️ Other Countries • Filmes
+http://194.213.121.1:4321/udp/228.0.3.174:1234
+#EXTINF:-1 tvg-id="TvoyeKinoHit.ua@SD" tvg-name="Tvoye Kino Hit" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/53/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_%D0%A5%D1%96%D1%82_2025.jpg" tvg-language="ukr" tvg-country="UA" group-title="🏳️ Other Countries • Filmes",Tvoye Kino Hit
+#EXTGRP:🏳️ Other Countries • Filmes
+http://194.213.121.1:4321/udp/228.0.3.173:1234
+#EXTINF:-1 tvg-id="TvoyeKinoRelax.ua@SD" tvg-name="Tvoye Kino Relax" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Relax_2025.jpg" tvg-language="ukr" tvg-country="UA" group-title="🏳️ Other Countries • Filmes",Tvoye Kino Relax
+#EXTGRP:🏳️ Other Countries • Filmes
+http://194.213.121.1:4321/udp/228.0.3.175:1234
 #EXTINF:-1 tvg-id="vijuTV1000.ru@SD" tvg-name="viju TV1000" tvg-logo="https://i.imgur.com/ZMsyjSr.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Filmes",viju TV1000
 #EXTGRP:🏳️ Other Countries • Filmes
 http://185.121.1.163:8083/TV1000/index.m3u8
@@ -1443,3 +1452,6 @@ http://88.212.15.50/live/warner_tv/index.m3u8
 #EXTGRP:🏳️ Other Countries • Filmes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://103.175.73.12:8080/live/270/270_0.m3u8
+#EXTINF:-1 tvg-id="ZeeCinema.in@HD" tvg-name="Zee Cinema" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png" tvg-language="hin" tvg-country="IN" group-title="🏳️ Other Countries • Filmes",Zee Cinema
+#EXTGRP:🏳️ Other Countries • Filmes
+https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8

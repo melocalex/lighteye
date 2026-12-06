@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T15:43:14.634Z",
+ "generatedAt": "2026-12-06T15:45:42.680Z",
  "repo": {
   "owner": "melocalex",
   "name": "lighteye",
@@ -19,15 +19,15 @@
   "metadata": "https://raw.githubusercontent.com/melocalex/lighteye/main/data/channels.json"
  },
  "discovery": {
-  "channelsDiscovered": 12776,
-  "streamsDiscovered": 19188,
-  "duplicateStreamUrlsCollapsed": 11487,
+  "channelsDiscovered": 12836,
+  "streamsDiscovered": 19266,
+  "duplicateStreamUrlsCollapsed": 11549,
   "unclassifiedChannels": 2292,
   "sourcesFetched": [
    {
     "id": "iptv-org-index",
     "url": "https://iptv-org.github.io/iptv/index.m3u",
-    "entries": 11487
+    "entries": 11549
    }
   ],
   "sourcesSkippedRedundant": [
@@ -100,86 +100,86 @@
  "validation": {
   "lastRunByVantage": {},
   "channelsByStatus": {
-   "UNKNOWN": 3772,
-   "WORKING": 8419,
-   "UNSTABLE": 292,
-   "TIMEOUT": 222
+   "UNKNOWN": 3797,
+   "WORKING": 8448,
+   "UNSTABLE": 294,
+   "TIMEOUT": 225
   },
   "streamsByStatus": {
-   "WORKING": 12281,
-   "UNSTABLE": 491,
+   "WORKING": 12315,
+   "UNSTABLE": 496,
    "OFFLINE": 0,
-   "TIMEOUT": 381,
+   "TIMEOUT": 387,
    "GEO_BLOCKED": 0,
    "AUTH_REQUIRED": 0,
    "UNSUPPORTED": 0,
-   "UNKNOWN": 5936
+   "UNKNOWN": 5968
   },
   "streamsByVantageAndStatus": {
    "local-br": {
     "OFFLINE": 1035,
     "UNSUPPORTED": 140,
-    "WORKING": 2269,
+    "WORKING": 2268,
     "UNSTABLE": 79,
     "TIMEOUT": 195,
     "AUTH_REQUIRED": 20
    },
    "github-us": {
-    "WORKING": 11273,
-    "UNSTABLE": 496,
-    "OFFLINE": 4021,
-    "UNSUPPORTED": 747,
-    "TIMEOUT": 342,
-    "AUTH_REQUIRED": 35,
+    "WORKING": 11260,
+    "UNSTABLE": 507,
+    "OFFLINE": 4089,
+    "UNSUPPORTED": 748,
+    "TIMEOUT": 347,
+    "AUTH_REQUIRED": 40,
     "GEO_BLOCKED": 18
    }
   },
-  "channelsNeverChecked": 3772
+  "channelsNeverChecked": 3797
  },
  "catalog": {
-  "publishableChannels": 7754,
+  "publishableChannels": 7785,
   "eligibleButUnclassified": 957,
-  "validatedWorkingChannels": 7480,
+  "validatedWorkingChannels": 7509,
   "brazilianChannels": 293,
-  "internationalChannels": 7461,
+  "internationalChannels": 7492,
   "byCountryGroup": {
-   "US": 1261,
-   "OTHER": 4346,
-   "ES": 210,
+   "US": 1273,
+   "OTHER": 4358,
+   "ES": 215,
    "INT": 130,
    "UK": 157,
-   "LATAM": 1318,
+   "LATAM": 1320,
    "PT": 39,
    "BR": 293
   },
   "byCategory": {
-   "Filmes": 463,
-   "Geral": 2837,
-   "Música": 607,
+   "Filmes": 467,
+   "Geral": 2843,
+   "Música": 608,
    "Infantil": 305,
-   "Entretenimento": 687,
-   "Cultura": 705,
-   "Notícias": 832,
-   "Séries": 298,
-   "Esportes": 299,
+   "Entretenimento": 694,
+   "Cultura": 708,
+   "Notícias": 835,
+   "Séries": 301,
+   "Esportes": 298,
    "Variedades": 383,
    "Documentários": 162,
-   "Animação": 57,
+   "Animação": 62,
    "Educação": 119
   },
   "withEpgCoverage": 920,
   "withVerifiedPortugueseAudio": 57,
-  "withVerifiedSubtitles": 1234,
-  "withSubtitleDetectionUnreliable": 7606,
+  "withVerifiedSubtitles": 1235,
+  "withSubtitleDetectionUnreliable": 7635,
   "offlineChannels": 0,
-  "unstableChannels": 274,
-  "channelsWithAlternativeStreams": 2411
+  "unstableChannels": 276,
+  "channelsWithAlternativeStreams": 2414
  },
  "epg": {
-  "channelsRequested": 7754,
+  "channelsRequested": 7785,
   "channelsWithGuide": 920,
-  "coveragePercent": 11.86,
-  "programmes": 36380,
+  "coveragePercent": 11.82,
+  "programmes": 37189,
   "horizonHours": 72,
   "sources": [
    {
@@ -188,7 +188,7 @@
     "ok": true,
     "requestedChannels": 208,
     "channelsWithProgrammes": 193,
-    "programmes": 9074,
+    "programmes": 9364,
     "note": null
    },
    {
@@ -206,7 +206,7 @@
     "ok": true,
     "requestedChannels": 50,
     "channelsWithProgrammes": 50,
-    "programmes": 1802,
+    "programmes": 1725,
     "note": null
    },
    {
@@ -214,8 +214,8 @@
     "kind": "grabber",
     "ok": true,
     "requestedChannels": 36,
-    "channelsWithProgrammes": 25,
-    "programmes": 533,
+    "channelsWithProgrammes": 27,
+    "programmes": 704,
     "note": null
    },
    {
@@ -224,7 +224,7 @@
     "ok": true,
     "requestedChannels": 122,
     "channelsWithProgrammes": 121,
-    "programmes": 4181,
+    "programmes": 4271,
     "note": null
    },
    {
@@ -233,7 +233,7 @@
     "ok": true,
     "requestedChannels": 400,
     "channelsWithProgrammes": 388,
-    "programmes": 11882,
+    "programmes": 12012,
     "note": null
    },
    {
@@ -242,7 +242,7 @@
     "ok": true,
     "requestedChannels": -1,
     "channelsWithProgrammes": 328,
-    "programmes": 8908,
+    "programmes": 9113,
     "note": null
    },
    {
@@ -256,19 +256,19 @@
    }
   ],
   "dropped": {
-   "duplicates": 11781,
-   "outOfHorizon": 11773,
+   "duplicates": 11679,
+   "outOfHorizon": 11577,
    "invalidTimestamp": 0,
-   "unknownChannel": 57953,
+   "unknownChannel": 57966,
    "malformed": 0
   },
-  "missingChannelsCount": 6834,
+  "missingChannelsCount": 6865,
   "slices": {
    "files": 920,
-   "programmes": 28628,
+   "programmes": 28861,
    "horizonHours": 24,
-   "totalKB": 6515.2,
-   "largestKB": 62.2,
+   "totalKB": 6625.3,
+   "largestKB": 69.6,
    "indexUrl": "https://raw.githubusercontent.com/melocalex/lighteye/main/docs/epg/index.json"
   }
  },
@@ -276,8 +276,8 @@
   {
    "file": "playlist.m3u",
    "title": "Main (all sections, validated)",
-   "channels": 7754,
-   "entries": 7754,
+   "channels": 7785,
+   "entries": 7785,
    "sections": 100
   },
   {
@@ -297,44 +297,44 @@
   {
    "file": "playlist-movies.m3u",
    "title": "Movies",
-   "channels": 465,
-   "entries": 465,
+   "channels": 469,
+   "entries": 469,
    "sections": 10
   },
   {
    "file": "playlist-series.m3u",
    "title": "Series (TV shows)",
-   "channels": 339,
-   "entries": 339,
+   "channels": 342,
+   "entries": 342,
    "sections": 14
   },
   {
    "file": "playlist-sports.m3u",
    "title": "Sports",
-   "channels": 301,
-   "entries": 301,
+   "channels": 300,
+   "entries": 300,
    "sections": 9
   },
   {
    "file": "playlist-international.m3u",
    "title": "International (everything outside Brazil)",
-   "channels": 7461,
-   "entries": 7461,
+   "channels": 7492,
+   "entries": 7492,
    "sections": 87
   },
   {
    "file": "playlist-all.m3u",
    "title": "Everything, including unverified and unavailable",
-   "channels": 12705,
-   "entries": 19089,
+   "channels": 12764,
+   "entries": 19166,
    "sections": 101
   }
  ],
  "limitations": [
   "Results from 2 observation points (local-br, github-us) are reported separately and **do not add up**: the same stream can be WORKING at one and GEO_BLOCKED at another.",
-  "3772 channels have never been checked. The per-run cap is `validation.maxChecksPerRun` = 1200; coverage grows each round.",
-  "Measured guide coverage: 920 of 7754 channels in the main playlist (6834 without a guide). Measured, with no rounding up.",
-  "9030 channels are served over HLS. ffprobe does not open the subtitle variant playlist, so **absence of a subtitle track does not prove absence of subtitles** on those channels.",
+  "3797 channels have never been checked. The per-run cap is `validation.maxChecksPerRun` = 1200; coverage grows each round.",
+  "Measured guide coverage: 920 of 7785 channels in the main playlist (6865 without a guide). Measured, with no rounding up.",
+  "9063 channels are served over HLS. ffprobe does not open the subtitle variant playlist, so **absence of a subtitle track does not prove absence of subtitles** on those channels.",
   "No playlist performs automatic failover. Alternative streams are kept in `data/channels.json`, but switching streams is up to the player: the project neither implements nor has tested failover, so it does not claim one exists.",
   "Nothing here circumvents DRM, authentication, paywalls or geoblocking. `GEO_BLOCKED` is only a diagnostic label, based on HTTP 451 or explicit text in the response.",
   "2292 streams have no channel metadata in the source. They stay out of the validated playlists and appear only in `playlist-all.m3u`, because classifying by channel name would be guessing."
