@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-11T23:27:48.182Z",
+ "generatedAt": "2026-12-12T22:08:50.684Z",
  "horizonHours": 72,
- "channelsRequested": 7712,
- "channelsWithGuide": 921,
- "coveragePercent": 11.94,
- "programmes": 31439,
+ "channelsRequested": 7709,
+ "channelsWithGuide": 919,
+ "coveragePercent": 11.92,
+ "programmes": 31962,
  "sources": [
   {
    "id": "mi.tv",
    "kind": "grabber",
    "ok": true,
-   "requestedChannels": 208,
-   "channelsWithProgrammes": 193,
-   "programmes": 7496,
+   "requestedChannels": 207,
+   "channelsWithProgrammes": 192,
+   "programmes": 7662,
    "note": null
   },
   {
@@ -20,8 +20,8 @@
    "kind": "grabber",
    "ok": true,
    "requestedChannels": 33,
-   "channelsWithProgrammes": 17,
-   "programmes": 255,
+   "channelsWithProgrammes": 16,
+   "programmes": 267,
    "note": null
   },
   {
@@ -29,8 +29,8 @@
    "kind": "grabber",
    "ok": true,
    "requestedChannels": 51,
-   "channelsWithProgrammes": 49,
-   "programmes": 1420,
+   "channelsWithProgrammes": 50,
+   "programmes": 1458,
    "note": null
   },
   {
@@ -38,17 +38,17 @@
    "kind": "grabber",
    "ok": true,
    "requestedChannels": 36,
-   "channelsWithProgrammes": 25,
-   "programmes": 337,
+   "channelsWithProgrammes": 23,
+   "programmes": 347,
    "note": null
   },
   {
    "id": "gatotv.com",
    "kind": "grabber",
    "ok": true,
-   "requestedChannels": 123,
-   "channelsWithProgrammes": 107,
-   "programmes": 2627,
+   "requestedChannels": 121,
+   "channelsWithProgrammes": 106,
+   "programmes": 2564,
    "note": null
   },
   {
@@ -57,7 +57,7 @@
    "ok": true,
    "requestedChannels": 400,
    "channelsWithProgrammes": 388,
-   "programmes": 12386,
+   "programmes": 12533,
    "note": null
   },
   {
@@ -65,8 +65,8 @@
    "kind": "published",
    "ok": true,
    "requestedChannels": -1,
-   "channelsWithProgrammes": 324,
-   "programmes": 6918,
+   "channelsWithProgrammes": 330,
+   "programmes": 7131,
    "note": null
   },
   {
@@ -80,16 +80,22 @@
   }
  ],
  "dropped": {
-  "duplicates": 17094,
-  "outOfHorizon": 18421,
+  "duplicates": 16591,
+  "outOfHorizon": 17076,
   "invalidTimestamp": 0,
-  "unknownChannel": 57649,
+  "unknownChannel": 57330,
   "malformed": 0
  },
  "missingChannels": [
   {
    "tvgId": "PlusMaisUm.br@HD",
    "name": "+MaisUm",
+   "countryGroup": "BR",
+   "guideSites": []
+  },
+  {
+   "tvgId": "1001Noites.br@SD",
+   "name": "1001 Noites",
    "countryGroup": "BR",
    "guideSites": []
   },
@@ -856,12 +862,6 @@
   {
    "tvgId": "TVBrusque.br@SD",
    "name": "TV Brusque",
-   "countryGroup": "BR",
-   "guideSites": []
-  },
-  {
-   "tvgId": "TVCAJUIWEB.br@HD",
-   "name": "TV CAJUI WEB",
    "countryGroup": "BR",
    "guideSites": []
   },
@@ -1687,6 +1687,12 @@
    ]
   },
   {
+   "tvgId": "HuelvaTV.es@SD",
+   "name": "Huelva TV",
+   "countryGroup": "ES",
+   "guideSites": []
+  },
+  {
    "tvgId": "La2Canarias.es@SD",
    "name": "La 2 Canarias",
    "countryGroup": "ES",
@@ -1939,12 +1945,6 @@
   {
    "tvgId": "SensaCineTVxPluto.de@ES",
    "name": "SensaCine TV x Pluto",
-   "countryGroup": "ES",
-   "guideSites": []
-  },
-  {
-   "tvgId": "Sintetasnohayparaiso.us@Spain",
-   "name": "Sin tetas no hay paraiso",
    "countryGroup": "ES",
    "guideSites": []
   },
@@ -5660,6 +5660,12 @@
    "guideSites": []
   },
   {
+   "tvgId": "GalaxiATeVe.do@SD",
+   "name": "GalaxiATeVe",
+   "countryGroup": "LATAM",
+   "guideSites": []
+  },
+  {
    "tvgId": "GarabitoTV.cr@SD",
    "name": "Garabito TV",
    "countryGroup": "LATAM",
@@ -5678,6 +5684,12 @@
    "guideSites": []
   },
   {
+   "tvgId": "GeniosTV.pe@SD",
+   "name": "Genios TV",
+   "countryGroup": "LATAM",
+   "guideSites": []
+  },
+  {
    "tvgId": "GHTelevision.do@SD",
    "name": "GH Television",
    "countryGroup": "LATAM",
@@ -5692,6 +5704,12 @@
   {
    "tvgId": "Gigavision.bo@LaPaz",
    "name": "Gigavision",
+   "countryGroup": "LATAM",
+   "guideSites": []
+  },
+  {
+   "tvgId": "GikTVMX.mx@SD",
+   "name": "GikTVMX",
    "countryGroup": "LATAM",
    "guideSites": []
   },
@@ -5728,12 +5746,6 @@
    ]
   },
   {
-   "tvgId": "GOTV.py@SD",
-   "name": "GO TV",
-   "countryGroup": "LATAM",
-   "guideSites": []
-  },
-  {
    "tvgId": "GoGoPlayTV.bo@SD",
    "name": "GoGoPlayTV",
    "countryGroup": "LATAM",
@@ -5764,12 +5776,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "GuayapeTV.hn@SD",
-   "name": "Guayape TV",
-   "countryGroup": "LATAM",
-   "guideSites": []
-  },
-  {
    "tvgId": "GVision.cl@SD",
    "name": "GVision",
    "countryGroup": "LATAM",
@@ -5790,12 +5796,6 @@
   {
    "tvgId": "HechosEcuador.ec@SD",
    "name": "Hechos Ecuador",
-   "countryGroup": "LATAM",
-   "guideSites": []
-  },
-  {
-   "tvgId": "HEiNow.py@SD",
-   "name": "HEi Now",
    "countryGroup": "LATAM",
    "guideSites": []
   },
@@ -14126,6 +14126,12 @@
    "guideSites": []
   },
   {
+   "tvgId": "BihorTV.ro@SD",
+   "name": "Bihor TV",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
    "tvgId": "BikeChannel.it@HD",
    "name": "Bike Channel",
    "countryGroup": "OTHER",
@@ -14750,6 +14756,12 @@
     "tv.sfr.fr",
     "tvcesoir.fr"
    ]
+  },
+  {
+   "tvgId": "C10.in@SD",
+   "name": "C-10",
+   "countryGroup": "OTHER",
+   "guideSites": []
   },
   {
    "tvgId": "C1.mn@SD",
@@ -19619,12 +19631,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "FX1.ir@SD",
-   "name": "FX 1",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
    "tvgId": "FX2.ir@SD",
    "name": "FX 2",
    "countryGroup": "OTHER",
@@ -19650,6 +19656,12 @@
    ]
   },
   {
+   "tvgId": "GamePlus.ca@SD",
+   "name": "Game+",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
    "tvgId": "Gametoon.nl@Polska",
    "name": "Gametoon",
    "countryGroup": "OTHER",
@@ -19660,16 +19672,6 @@
    "name": "Gangaur TV",
    "countryGroup": "OTHER",
    "guideSites": []
-  },
-  {
-   "tvgId": "GarudaTV.id@SD",
-   "name": "Garuda TV",
-   "countryGroup": "OTHER",
-   "guideSites": [
-    "cubmu.com",
-    "tivie.id",
-    "vidio.com"
-   ]
   },
   {
    "tvgId": "GaundaPunjabTV.ca@SD",
@@ -19845,17 +19847,6 @@
    ]
   },
   {
-   "tvgId": "GolfPlus.fr@SD",
-   "name": "Golf +",
-   "countryGroup": "OTHER",
-   "guideSites": [
-    "canalplus.com",
-    "programme-tv.net",
-    "tv-programme.telecablesat.fr",
-    "tv.blue.ch"
-   ]
-  },
-  {
    "tvgId": "GolfChannel.cz@SD",
    "name": "Golf Channel",
    "countryGroup": "OTHER",
@@ -19884,12 +19875,6 @@
   {
    "tvgId": "Good2.tw@SD",
    "name": "Good 2",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
-   "tvgId": "GoodIdeaTV.th@SD",
-   "name": "Good Idea TV",
    "countryGroup": "OTHER",
    "guideSites": []
   },
@@ -20043,12 +20028,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "GTV.gh@SD",
-   "name": "GTV",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
    "tvgId": "GTV.mn@SD",
    "name": "GTV",
    "countryGroup": "OTHER",
@@ -20093,12 +20072,6 @@
    "guideSites": [
     "epg.iptvx.one"
    ]
-  },
-  {
-   "tvgId": "GugakTV.kr@SD",
-   "name": "Gugak TV",
-   "countryGroup": "OTHER",
-   "guideSites": []
   },
   {
    "tvgId": "GugbangTV.kr@SD",
@@ -20319,6 +20292,14 @@
    "name": "HANDICAP TV",
    "countryGroup": "OTHER",
    "guideSites": []
+  },
+  {
+   "tvgId": "Handystar.de@SD",
+   "name": "Handystar",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "sky.com"
+   ]
   },
   {
    "tvgId": "HappyChannel.ro@HD",
@@ -20706,6 +20687,12 @@
    ]
   },
   {
+   "tvgId": "HLAJDTV.kr@SD",
+   "name": "HLAJ-DTV",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
    "tvgId": "HLAMDTV.kr@SD",
    "name": "HLAM-DTV",
    "countryGroup": "OTHER",
@@ -20754,8 +20741,8 @@
    "guideSites": []
   },
   {
-   "tvgId": "HLDPDTV.kr@SD",
-   "name": "HLDP-DTV",
+   "tvgId": "HLDQDTV.kr@SD",
+   "name": "HLDQ-DTV",
    "countryGroup": "OTHER",
    "guideSites": []
   },
@@ -20772,8 +20759,8 @@
    "guideSites": []
   },
   {
-   "tvgId": "HluttawSD.mm@SD",
-   "name": "Hluttaw S & D",
+   "tvgId": "HLKJDTV.kr@SD",
+   "name": "HLKJ-DTV",
    "countryGroup": "OTHER",
    "guideSites": []
   },
@@ -20837,6 +20824,12 @@
   {
    "tvgId": "HopeChannelAfrica.za@SD",
    "name": "Hope Channel Africa",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
+   "tvgId": "HopeChannelBulgaria.bg@SD",
+   "name": "Hope Channel Bulgaria",
    "countryGroup": "OTHER",
    "guideSites": []
   },
@@ -20986,18 +20979,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "HTV4.vn@HD",
-   "name": "HTV4",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
-   "tvgId": "HTV5.vn@HD",
-   "name": "HTV5",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
    "tvgId": "HTV7.vn@HD",
    "name": "HTV7",
    "countryGroup": "OTHER",
@@ -21082,20 +21063,8 @@
    ]
   },
   {
-   "tvgId": "HyaTV.eg@SD",
-   "name": "Hya TV",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
    "tvgId": "HyderTV.ca@SD",
    "name": "Hyder TV",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
-   "tvgId": "HypeVisualRadio.nl@SD",
-   "name": "Hype Visual Radio",
    "countryGroup": "OTHER",
    "guideSites": []
   },
@@ -24589,12 +24558,6 @@
     "dishtv.in",
     "tataplay.com"
    ]
-  },
-  {
-   "tvgId": "MansudaeTelevision.kp@HD",
-   "name": "Mansudae Television",
-   "countryGroup": "OTHER",
-   "guideSites": []
   },
   {
    "tvgId": "MantavyaNews.in@SD",
@@ -33379,6 +33342,12 @@
    ]
   },
   {
+   "tvgId": "ShowPlusTV.az@SD",
+   "name": "Show Plus TV",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
    "tvgId": "ShowTurk.tr@SD",
    "name": "Show Turk",
    "countryGroup": "OTHER",
@@ -37144,6 +37113,12 @@
    ]
   },
   {
+   "tvgId": "TVAlsace.fr@HD",
+   "name": "TV Alsace",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
    "tvgId": "TVArad.ro@SD",
    "name": "TV Arad",
    "countryGroup": "OTHER",
@@ -37398,6 +37373,12 @@
    ]
   },
   {
+   "tvgId": "TVJefimija.rs@SD",
+   "name": "TV Jefimija",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
    "tvgId": "TVJohaniter.al@SD",
    "name": "TV Johaniter",
    "countryGroup": "OTHER",
@@ -37483,6 +37464,12 @@
     "maxstream.tv",
     "visionplus.id"
    ]
+  },
+  {
+   "tvgId": "TVMulhouse.fr@HD",
+   "name": "TV Mulhouse",
+   "countryGroup": "OTHER",
+   "guideSites": []
   },
   {
    "tvgId": "TVMuslimThailand.th@SD",
@@ -37591,6 +37578,12 @@
   {
    "tvgId": "TVPiKanal.rs@SD",
    "name": "TV Pi Kanal",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
+   "tvgId": "TVPirot.rs@SD",
+   "name": "TV Pirot",
    "countryGroup": "OTHER",
    "guideSites": []
   },
@@ -41096,6 +41089,18 @@
    ]
   },
   {
+   "tvgId": "IBCBakthi.uk@SD",
+   "name": "IBC Bakthi",
+   "countryGroup": "UK",
+   "guideSites": []
+  },
+  {
+   "tvgId": "IBCTamil.uk@SD",
+   "name": "IBC Tamil",
+   "countryGroup": "UK",
+   "guideSites": []
+  },
+  {
    "tvgId": "IqraBangla.uk@SD",
    "name": "Iqra Bangla",
    "countryGroup": "UK",
@@ -43912,12 +43917,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "Glendale11AZ.us@SD",
-   "name": "Glendale 11 AZ",
-   "countryGroup": "US",
-   "guideSites": []
-  },
-  {
    "tvgId": "GlobalFashionChannel.us@SD",
    "name": "Global Fashion Channel",
    "countryGroup": "US",
@@ -43974,6 +43973,12 @@
   {
    "tvgId": "GreaterLoveTV.us@SD",
    "name": "Greater Love TV",
+   "countryGroup": "US",
+   "guideSites": []
+  },
+  {
+   "tvgId": "GreensboroTV.us@SD",
+   "name": "Greensboro TV",
    "countryGroup": "US",
    "guideSites": []
   },
@@ -44058,20 +44063,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "HistoryAsia.us@SD",
-   "name": "History Asia",
-   "countryGroup": "US",
-   "guideSites": [
-    "content.astro.com.my",
-    "maxstream.tv",
-    "mncvision.id",
-    "nowplayer.now.com",
-    "singtel.com",
-    "starhubtvplus.com",
-    "visionplus.id"
-   ]
-  },
-  {
    "tvgId": "HMIPROMZNEWS.us@SD",
    "name": "HMI PROMZ NEWS",
    "countryGroup": "US",
@@ -44154,18 +44145,6 @@
   {
    "tvgId": "HTV.us@Argentina",
    "name": "HTV",
-   "countryGroup": "US",
-   "guideSites": []
-  },
-  {
-   "tvgId": "HTV1HoustonTelevision.us@SD",
-   "name": "HTV 1 Houston Television",
-   "countryGroup": "US",
-   "guideSites": []
-  },
-  {
-   "tvgId": "HTV2HoustonTelevision.us@SD",
-   "name": "HTV 2 Houston Television",
    "countryGroup": "US",
    "guideSites": []
   },
