@@ -281,9 +281,17 @@ http://45.186.254.75:8000/play/a07j/index.m3u8
 #EXTGRP:🇺🇸 United States • Filmes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/hbo2/index.m3u8
+#EXTINF:-1 tvg-id="HBOLatinAmerica.us@HD" tvg-name="HBO Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" tvg-language="spa" tvg-country="US" group-title="🇺🇸 United States • Filmes",HBO Latin America
+#EXTGRP:🇺🇸 United States • Filmes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://cdnbarinas.tvzamora.com/hbohd/index.m3u8
 #EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="HBO Xtreme Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png" tvg-language="spa" tvg-country="US" group-title="🇺🇸 United States • Filmes",HBO Xtreme Latin America
 #EXTGRP:🇺🇸 United States • Filmes
 http://181.78.61.202:8000/play/a02a
+#EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us@SD" tvg-name="HBO+ Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" tvg-language="spa" tvg-country="US" group-title="🇺🇸 United States • Filmes",HBO+ Latin America
+#EXTGRP:🇺🇸 United States • Filmes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://cdnbarinas.tvzamora.com/hbomas/index.m3u8
 #EXTINF:-1 tvg-id="LifetimeMovies.us@East" tvg-name="Lifetime Movies" tvg-logo="https://i.imgur.com/BWmqYTO.png" tvg-language="eng;spa" tvg-country="US" group-title="🇺🇸 United States • Filmes",Lifetime Movies
 #EXTGRP:🇺🇸 United States • Filmes
 https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODkiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zXzYzXzEzMzkiLCJ0cyI6MTc5NjkzMzY5NTk4MX0
@@ -340,6 +348,9 @@ https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us@SD" tvg-name="Sony Movies Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" tvg-language="spa" tvg-country="US" group-title="🇺🇸 United States • Filmes",Sony Movies Latin America
 #EXTGRP:🇺🇸 United States • Filmes
 http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
+#EXTINF:-1 tvg-id="Starz.us@West" tvg-name="Starz" tvg-logo="https://i.imgur.com/N7oSm4d.png" tvg-language="eng;spa" tvg-country="US" group-title="🇺🇸 United States • Filmes",Starz
+#EXTGRP:🇺🇸 United States • Filmes
+http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
 #EXTINF:-1 tvg-id="00sReplay.us@SD" tvg-name="00s Replay" tvg-logo="https://images.pluto.tv/channels/62ba60f059624e000781c436/colorLogoPNG.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",00s Replay
 #EXTGRP:🇺🇸 United States • Filmes
 https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8
@@ -431,6 +442,10 @@ https://jmp2.uk/plu-628e685ba3811100070551a8.m3u8
 #EXTINF:-1 tvg-id="HallmarkMystery.us@East" tvg-name="Hallmark Mystery" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/32/Hallmark_Mystery_2024.svg" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",Hallmark Mystery
 #EXTGRP:🇺🇸 United States • Filmes
 http://41.205.93.154/HALLMARK/index.m3u8
+#EXTINF:-1 tvg-id="HBOSignatureLatinAmerica.us@SD" tvg-name="HBO Signature Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",HBO Signature Latin America
+#EXTGRP:🇺🇸 United States • Filmes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8
 #EXTINF:-1 tvg-id="IFC.us@East" tvg-name="IFC" tvg-logo="https://i.imgur.com/bQdkyF9.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",IFC
 #EXTGRP:🇺🇸 United States • Filmes
 http://23.237.104.106:8080/USA_IFC/index.m3u8
@@ -759,9 +774,6 @@ http://27.124.71.27/Movies_Now/index.m3u8
 #EXTINF:-1 tvg-id="MoviesThriller.sa@SD" tvg-name="Movies Thriller" tvg-logo="https://i.imgur.com/JWihdcl.png" tvg-language="ara;eng" tvg-country="SA" group-title="🏳️ Other Countries • Filmes",Movies Thriller
 #EXTGRP:🏳️ Other Countries • Filmes
 https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
-#EXTINF:-1 tvg-id="MyCinemaEurope.ch@SD" tvg-name="My Cinema Europe" tvg-logo="https://i.imgur.com/jz0d8tH.png" tvg-language="eng" tvg-country="CH" group-title="🏳️ Other Countries • Filmes",My Cinema Europe
-#EXTGRP:🏳️ Other Countries • Filmes
-https://op-group1-densxvisionhd-1.dens.tv/h/h18/index.m3u8
 #EXTINF:-1 tvg-id="NonStopKungFu.se@DK" tvg-name="NonStop Kung Fu" tvg-logo="https://images.pluto.tv/channels/6728d2be529ac9000830dc15/colorLogoPNG_1732110461260.png" tvg-language="eng;dan" tvg-country="SE" group-title="🏳️ Other Countries • Filmes",NonStop Kung Fu
 #EXTGRP:🏳️ Other Countries • Filmes
 https://jmp2.uk/plu-6728d30cdaad7f000881d979.m3u8
@@ -1205,9 +1217,6 @@ https://metafilmhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="MHOneMovies.in@SD" tvg-name="MH One Movies" tvg-language="hin" tvg-country="IN" group-title="🏳️ Other Countries • Filmes",MH One Movies
 #EXTGRP:🏳️ Other Countries • Filmes
 https://samitaorigin.tangotv.in/MHONEMOVIE/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="MixHollywood.eg@SD" tvg-name="Mix Hollywood" tvg-logo="https://i.imgur.com/1ENdbZn.png" tvg-language="ara" tvg-country="EG" group-title="🏳️ Other Countries • Filmes",Mix Hollywood
-#EXTGRP:🏳️ Other Countries • Filmes
-https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
 #EXTINF:-1 tvg-id="MNPlus.mn@SD" tvg-name="MN+" tvg-logo="https://new.skytel.mn/uploads/channel/mn-676145a957d06.jpeg" tvg-language="mon" tvg-country="MN" group-title="🏳️ Other Countries • Filmes",MN+
 #EXTGRP:🏳️ Other Countries • Filmes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
