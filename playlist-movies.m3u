@@ -201,6 +201,9 @@ https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8
 #EXTGRP:🌎 América Latina • Filmes
 #EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1456
 https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8
+#EXTINF:-1 tvg-id="Atrescine.es@SD" tvg-name="Atrescine" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Atrescine_logo.svg/960px-Atrescine_logo.svg.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Filmes",Atrescine
+#EXTGRP:🇪🇸 España • Filmes
+http://138.59.177.78:9999/play/a0fv/index.m3u8
 #EXTINF:-1 tvg-id="BomCine.es@SD" tvg-name="Bom Cine" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Logo-bom.svg/960px-Logo-bom.svg.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Filmes",Bom Cine
 #EXTGRP:🇪🇸 España • Filmes
 https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
@@ -356,7 +359,7 @@ https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8
 https://cdnbarinas.tvzamora.com/sony/index.m3u8
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us@SD" tvg-name="Sony Movies Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" tvg-language="spa" tvg-country="US" group-title="🇺🇸 United States • Filmes",Sony Movies Latin America
 #EXTGRP:🇺🇸 United States • Filmes
-http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
+https://cdn-6.nxplay.com.br/SONY_MOVIES/index.m3u8
 #EXTINF:-1 tvg-id="Starz.us@West" tvg-name="Starz" tvg-logo="https://i.imgur.com/N7oSm4d.png" tvg-language="eng;spa" tvg-country="US" group-title="🇺🇸 United States • Filmes",Starz
 #EXTGRP:🇺🇸 United States • Filmes
 http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
@@ -759,6 +762,9 @@ https://webtvstream.bhtelecom.ba/filmbox_stars.m3u8
 #EXTINF:-1 tvg-id="FreeTVMovies10Stars.il@SD" tvg-name="FreeTV Movies 10 Stars" tvg-logo="https://antifriz.tv/storage/images/channel_logos/eea82b9c9355872e3b5d457aee38184c.png" tvg-language="eng;heb" tvg-country="IL" group-title="🏳️ Other Countries • Filmes",FreeTV Movies 10 Stars
 #EXTGRP:🏳️ Other Countries • Filmes
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesFamily.il@SD" tvg-name="FreeTV Movies Family" tvg-logo="https://cms.freetv.tv/uploads/movies_family_dba8c5d33e.png" tvg-language="eng;heb" tvg-country="IL" group-title="🏳️ Other Countries • Filmes",FreeTV Movies Family
+#EXTGRP:🏳️ Other Countries • Filmes
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_family/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="GrjngoWesternMovies.de@SD" tvg-name="Grjngo Western Movies" tvg-logo="https://i.imgur.com/wFqhK3p.png" tvg-language="eng;deu" tvg-country="DE" group-title="🏳️ Other Countries • Filmes",Grjngo Western Movies
 #EXTGRP:🏳️ Other Countries • Filmes
 https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/playlist.m3u8
@@ -818,7 +824,7 @@ https://jmp2.uk/plu-63dbe80f60bc8f0008aa7c78.m3u8
 https://jmp2.uk/plu-63a1c954d3897300079fcb12.m3u8
 #EXTINF:-1 tvg-id="PlutoTVWildWest.se@DK" tvg-name="Pluto TV Wild West" tvg-logo="https://images.pluto.tv/channels/68c01732b3900870ec74766f/colorLogoPNG_1761917904777.png" tvg-language="eng;dan" tvg-country="SE" group-title="🏳️ Other Countries • Filmes",Pluto TV Wild West
 #EXTGRP:🏳️ Other Countries • Filmes
-https://jmp2.uk/plu-68c01785b3900870ec7480e4.m3u8
+https://jmp2.uk/plu-68c01732b3900870ec74766f.m3u8
 #EXTINF:-1 tvg-id="StarChannel.bg@SD" tvg-name="Star Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" tvg-language="bul;eng" tvg-country="BG" group-title="🏳️ Other Countries • Filmes",Star Channel
 #EXTGRP:🏳️ Other Countries • Filmes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
@@ -829,6 +835,9 @@ https://jmp2.uk/plu-6400c281dff38e00083f59da.m3u8
 #EXTINF:-1 tvg-id="StarTrekTheOriginalSeries.se@DK" tvg-name="Star Trek: The Original Series" tvg-logo="https://images.pluto.tv/channels/693add137e308621c051e733/colorLogoPNG_1765465486347.png" tvg-language="eng;dan" tvg-country="SE" group-title="🏳️ Other Countries • Filmes",Star Trek: The Original Series
 #EXTGRP:🏳️ Other Countries • Filmes
 https://jmp2.uk/plu-693add137e308621c051e733.m3u8
+#EXTINF:-1 tvg-id="TCMCinema.fr@SD" tvg-name="TCM Cinema" tvg-logo="https://i.imgur.com/fT4XxM6.png" tvg-language="fra;eng" tvg-country="FR" group-title="🏳️ Other Countries • Filmes",TCM Cinema
+#EXTGRP:🏳️ Other Countries • Filmes
+http://edge01.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
 #EXTINF:-1 tvg-id="TheTwilightZone.se@DK" tvg-name="The Twilight Zone" tvg-logo="https://images.pluto.tv/channels/6512ec9f3a0d700008db4f0c/colorLogoPNG.png" tvg-language="eng;dan" tvg-country="SE" group-title="🏳️ Other Countries • Filmes",The Twilight Zone
 #EXTGRP:🏳️ Other Countries • Filmes
 https://jmp2.uk/plu-6512ec9f3a0d700008db4f0c.m3u8
@@ -1090,6 +1099,27 @@ http://88.212.15.50/live/test_filmbox/playlist.m3u8
 #EXTINF:-1 tvg-id="FilmUADrama.ua@SD" tvg-name="FilmUADrama" tvg-logo="https://i.imgur.com/Hnwsh5d.png" tvg-language="rus;ukr" tvg-country="UA" group-title="🏳️ Other Countries • Filmes",FilmUADrama
 #EXTGRP:🏳️ Other Countries • Filmes
 https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesAction.il@SD" tvg-name="FreeTV Movies Action" tvg-logo="https://cms.freetv.tv/uploads/movies_action_a5e6590270.webp" tvg-language="heb" tvg-country="IL" group-title="🏳️ Other Countries • Filmes",FreeTV Movies Action
+#EXTGRP:🏳️ Other Countries • Filmes
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_action/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesComedy.il@SD" tvg-name="FreeTV Movies Comedy" tvg-logo="https://cms.freetv.tv/uploads/movies_comedy_08ad949d19.webp" tvg-language="heb" tvg-country="IL" group-title="🏳️ Other Countries • Filmes",FreeTV Movies Comedy
+#EXTGRP:🏳️ Other Countries • Filmes
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_comedy/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesDrama.il@SD" tvg-name="FreeTV Movies Drama" tvg-logo="https://cms.freetv.tv/uploads/movies_drama_a61206165b.webp" tvg-language="heb" tvg-country="IL" group-title="🏳️ Other Countries • Filmes",FreeTV Movies Drama
+#EXTGRP:🏳️ Other Countries • Filmes
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_drama/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesHorror.il@SD" tvg-name="FreeTV Movies Horror" tvg-logo="https://cms.freetv.tv/uploads/movies_horror_c9da326579.webp" tvg-language="heb" tvg-country="IL" group-title="🏳️ Other Countries • Filmes",FreeTV Movies Horror
+#EXTGRP:🏳️ Other Countries • Filmes
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_horror/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesIsraeli.il@SD" tvg-name="FreeTV Movies Israeli" tvg-logo="https://cms.freetv.tv/uploads/movies_israeli_cba89b2f95.webp" tvg-language="heb" tvg-country="IL" group-title="🏳️ Other Countries • Filmes",FreeTV Movies Israeli
+#EXTGRP:🏳️ Other Countries • Filmes
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_israeli_movies/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesRomantic.il@SD" tvg-name="FreeTV Movies Romantic" tvg-logo="https://cms.freetv.tv/uploads/movie_romance_ad8b023d3f.webp" tvg-language="heb" tvg-country="IL" group-title="🏳️ Other Countries • Filmes",FreeTV Movies Romantic
+#EXTGRP:🏳️ Other Countries • Filmes
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_romance/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesThriller.il@SD" tvg-name="FreeTV Movies Thriller" tvg-logo="https://cms.freetv.tv/uploads/tvthriller_679621a6ed.png" tvg-language="heb" tvg-country="IL" group-title="🏳️ Other Countries • Filmes",FreeTV Movies Thriller
+#EXTGRP:🏳️ Other Countries • Filmes
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_thriller/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="GoldStar.ir@SD" tvg-name="Gold Star" tvg-language="fas" tvg-country="IR" group-title="🏳️ Other Countries • Filmes",Gold Star
 #EXTGRP:🏳️ Other Countries • Filmes
 https://moviethls.wns.live/hls/stream.m3u8
@@ -1489,6 +1519,9 @@ http://194.213.121.1:4321/udp/228.0.3.175:1234
 #EXTINF:-1 tvg-id="vijuTV1000.ru@SD" tvg-name="viju TV1000" tvg-logo="https://i.imgur.com/ZMsyjSr.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Filmes",viju TV1000
 #EXTGRP:🏳️ Other Countries • Filmes
 http://185.121.1.163:8083/TV1000/index.m3u8
+#EXTINF:-1 tvg-id="vijuTV1000action.ru@HD" tvg-name="viju TV1000 action" tvg-logo="https://i.imgur.com/TMmyuzh.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Filmes",viju TV1000 action
+#EXTGRP:🏳️ Other Countries • Filmes
+http://edge01.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
 #EXTINF:-1 tvg-id="vijuTV1000russkoe.ru@SD" tvg-name="viju TV1000 russkoe" tvg-logo="https://i.imgur.com/Meak2y4.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Filmes",viju TV1000 russkoe
 #EXTGRP:🏳️ Other Countries • Filmes
 http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8

@@ -44,6 +44,9 @@ https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalShowsport.ar@SD" tvg-name="Canal Showsport" tvg-logo="https://i.imgur.com/0L9tW3Z.png" tvg-language="spa" tvg-country="AR" group-title="🌎 América Latina • Esportes",Canal Showsport
 #EXTGRP:🌎 América Latina • Esportes
 https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
+#EXTINF:-1 tvg-id="CDNDeportes.do@SD" tvg-name="CDN Deportes" tvg-logo="https://i.imgur.com/yU5LqTL.png" tvg-language="spa" tvg-country="DO" group-title="🌎 América Latina • Esportes",CDN Deportes
+#EXTGRP:🌎 América Latina • Esportes
+https://canalesdominicanos.live/s.php?c=036&f=stream.m3u8
 #EXTINF:-1 tvg-id="ClaroSports.mx@SD" tvg-name="Claro Sports" tvg-logo="https://i.imgur.com/n0kd17r.png" tvg-language="spa" tvg-country="MX" group-title="🌎 América Latina • Esportes",Claro Sports
 #EXTGRP:🌎 América Latina • Esportes
 http://45.171.64.30:6060/play/a00w/index.m3u8
@@ -406,8 +409,7 @@ https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8
 http://181.78.12.119:16123/play/ch19/index.m3u8
 #EXTINF:-1 tvg-id="ESPN6LatinAmerica.us@SD" tvg-name="ESPN 6 Latin America" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png" tvg-language="spa" group-title="🌐 International • Esportes",ESPN 6 Latin America
 #EXTGRP:🌐 International • Esportes
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8
+http://38.250.174.39:8199/play/a01a/index.m3u8
 #EXTINF:-1 tvg-id="ESPN7LatinAmerica.us@SD" tvg-name="ESPN 7 Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/960px-ESPN_7_logo.svg.png" tvg-language="spa" group-title="🌐 International • Esportes",ESPN 7 Latin America
 #EXTGRP:🌐 International • Esportes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
@@ -595,6 +597,9 @@ http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8
 #EXTINF:-1 tvg-id="AlkassSHOOF2.qa@SD" tvg-name="Alkass SHOOF 2" tvg-logo="https://shoof.alkass.net/assets/images/shoof2.png" tvg-language="ara" tvg-country="QA" group-title="🏳️ Other Countries • Esportes",Alkass SHOOF 2
 #EXTGRP:🏳️ Other Countries • Esportes
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8
+#EXTINF:-1 tvg-id="AlkassSHOOF3.qa@SD" tvg-name="Alkass SHOOF 3" tvg-logo="https://shoof.alkass.net/assets/images/shoof3.png" tvg-language="ara" tvg-country="QA" group-title="🏳️ Other Countries • Esportes",Alkass SHOOF 3
+#EXTGRP:🏳️ Other Countries • Esportes
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8
 #EXTINF:-1 tvg-id="AlkassSix.qa@SD" tvg-name="Alkass Six" tvg-logo="https://i.imgur.com/CrPSPSC.png" tvg-language="ara" tvg-country="QA" group-title="🏳️ Other Countries • Esportes",Alkass Six
 #EXTGRP:🏳️ Other Countries • Esportes
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8
@@ -677,6 +682,27 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
 #EXTINF:-1 tvg-id="beINSportsXtra2.qa@SD" tvg-name="beIN Sports Xtra 2" tvg-logo="https://i.imgur.com/08Y2CW1.png" tvg-language="ara" tvg-country="QA" group-title="🏳️ Other Countries • Esportes",beIN Sports Xtra 2
 #EXTGRP:🏳️ Other Countries • Esportes
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra3.qa@SD" tvg-name="beIN Sports Xtra 3" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/logos-_beINSPORTSXTRA3.png" tvg-language="ara" tvg-country="QA" group-title="🏳️ Other Countries • Esportes",beIN Sports Xtra 3
+#EXTGRP:🏳️ Other Countries • Esportes
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra4.qa@SD" tvg-name="beIN Sports Xtra 4" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRclZPKBJ19uLwHVtsdzc0a_SMaxHne7MiyG8KRmB-FlkPwiEMF6YXpp5pG&s=10" tvg-language="ara" tvg-country="QA" group-title="🏳️ Other Countries • Esportes",beIN Sports Xtra 4
+#EXTGRP:🏳️ Other Countries • Esportes
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra5.qa@SD" tvg-name="beIN Sports Xtra 5" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSkp6IxRtgjtowTSi2Kc4dwr7IQTWeksc74Dhwczn7xmHUdLtK78r_lVA&s=10" tvg-language="ara" tvg-country="QA" group-title="🏳️ Other Countries • Esportes",beIN Sports Xtra 5
+#EXTGRP:🏳️ Other Countries • Esportes
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra6.qa@SD" tvg-name="beIN Sports Xtra 6" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTgsn6DAZ83OYm60D1GTM45z_7Gwg3Mj7hz-SXQ7kCF2bZOx2ZrOo4LnE&s=10" tvg-language="ara" tvg-country="QA" group-title="🏳️ Other Countries • Esportes",beIN Sports Xtra 6
+#EXTGRP:🏳️ Other Countries • Esportes
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra7.qa@SD" tvg-name="beIN Sports Xtra 7" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_07_bein.com_.png" tvg-language="ara" tvg-country="QA" group-title="🏳️ Other Countries • Esportes",beIN Sports Xtra 7
+#EXTGRP:🏳️ Other Countries • Esportes
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra8.qa@SD" tvg-name="beIN Sports Xtra 8" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_08_Bein.com_.png" tvg-language="ara" tvg-country="QA" group-title="🏳️ Other Countries • Esportes",beIN Sports Xtra 8
+#EXTGRP:🏳️ Other Countries • Esportes
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra9.qa@SD" tvg-name="beIN Sports Xtra 9" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_Digital_09_Bein.com_.png" tvg-language="ara" tvg-country="QA" group-title="🏳️ Other Countries • Esportes",beIN Sports Xtra 9
+#EXTGRP:🏳️ Other Countries • Esportes
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8
 #EXTINF:-1 tvg-id="Belarus5.by@HD" tvg-name="Belarus-5" tvg-logo="https://i.imgur.com/NJsRFud.png" tvg-language="rus" tvg-country="BY" group-title="🏳️ Other Countries • Esportes",Belarus-5
 #EXTGRP:🏳️ Other Countries • Esportes
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8
@@ -742,6 +768,9 @@ https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 #EXTINF:-1 tvg-id="InterTV.it@SD" tvg-name="Inter TV" tvg-logo="https://i.imgur.com/FUTqh2L.png" tvg-language="ita" tvg-country="IT" group-title="🏳️ Other Countries • Esportes",Inter TV
 #EXTGRP:🏳️ Other Countries • Esportes
 https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
+#EXTINF:-1 tvg-id="IRIB3.ir@SD" tvg-name="IRIB 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/IRIB_TV3_LOGO.svg/960px-IRIB_TV3_LOGO.svg.png" tvg-language="fas" tvg-country="IR" group-title="🏳️ Other Countries • Esportes",IRIB 3
+#EXTGRP:🏳️ Other Countries • Esportes
+http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8
 #EXTINF:-1 tvg-id="JordanSport.jo@SD" tvg-name="Jordan Sport" tvg-logo="https://i.imgur.com/2EmrZPQ.png" tvg-language="ara" tvg-country="JO" group-title="🏳️ Other Countries • Esportes",Jordan Sport
 #EXTGRP:🏳️ Other Countries • Esportes
 https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8
