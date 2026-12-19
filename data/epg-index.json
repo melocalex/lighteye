@@ -1,25 +1,25 @@
 {
- "generatedAt": "2026-12-18T12:44:39.960Z",
+ "generatedAt": "2026-12-19T12:04:56.904Z",
  "horizonHours": 72,
- "channelsInGuide": 939,
- "programmes": 40627,
+ "channelsInGuide": 931,
+ "programmes": 39792,
  "sources": [
   {
    "id": "mi.tv",
    "kind": "grabber",
    "ok": true,
-   "requestedChannels": 226,
-   "channelsWithProgrammes": 210,
-   "programmes": 10552,
+   "requestedChannels": 213,
+   "channelsWithProgrammes": 197,
+   "programmes": 9717,
    "note": null
   },
   {
    "id": "meuguia.tv",
    "kind": "grabber",
    "ok": true,
-   "requestedChannels": 46,
-   "channelsWithProgrammes": 28,
-   "programmes": 711,
+   "requestedChannels": 37,
+   "channelsWithProgrammes": 24,
+   "programmes": 714,
    "note": null
   },
   {
@@ -28,25 +28,25 @@
    "ok": true,
    "requestedChannels": 52,
    "channelsWithProgrammes": 50,
-   "programmes": 2076,
+   "programmes": 1859,
    "note": null
   },
   {
    "id": "nostv.pt",
    "kind": "grabber",
    "ok": true,
-   "requestedChannels": 40,
-   "channelsWithProgrammes": 28,
-   "programmes": 567,
+   "requestedChannels": 39,
+   "channelsWithProgrammes": 26,
+   "programmes": 566,
    "note": null
   },
   {
    "id": "gatotv.com",
    "kind": "grabber",
    "ok": true,
-   "requestedChannels": 122,
-   "channelsWithProgrammes": 121,
-   "programmes": 4660,
+   "requestedChannels": 124,
+   "channelsWithProgrammes": 123,
+   "programmes": 4639,
    "note": null
   },
   {
@@ -55,7 +55,7 @@
    "ok": true,
    "requestedChannels": 400,
    "channelsWithProgrammes": 388,
-   "programmes": 12258,
+   "programmes": 12150,
    "note": null
   },
   {
@@ -63,8 +63,8 @@
    "kind": "published",
    "ok": true,
    "requestedChannels": -1,
-   "channelsWithProgrammes": 327,
-   "programmes": 9803,
+   "channelsWithProgrammes": 331,
+   "programmes": 10147,
    "note": null
   },
   {
@@ -78,10 +78,10 @@
   }
  ],
  "dropped": {
-  "duplicates": 12967,
-  "outOfHorizon": 9193,
+  "duplicates": 12040,
+  "outOfHorizon": 8588,
   "invalidTimestamp": 0,
-  "unknownChannel": 56067,
+  "unknownChannel": 55709,
   "malformed": 0
  },
  "missing": [
@@ -100,12 +100,6 @@
   {
    "tvgId": "AgroCanal.br@SD",
    "name": "AgroCanal",
-   "countryGroup": "BR",
-   "guideSites": []
-  },
-  {
-   "tvgId": "AnimalPlanet.br@HD",
-   "name": "Animal Planet",
    "countryGroup": "BR",
    "guideSites": []
   },
@@ -134,12 +128,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "BandRS.br@SD",
-   "name": "Band RS",
-   "countryGroup": "BR",
-   "guideSites": []
-  },
-  {
    "tvgId": "BemMaisTV.br@HD",
    "name": "Bem Mais TV",
    "countryGroup": "BR",
@@ -154,12 +142,6 @@
   {
    "tvgId": "BobEsponjaCalcaQuadrada.us@BR",
    "name": "Bob Esponja Calca Quadrada",
-   "countryGroup": "BR",
-   "guideSites": []
-  },
-  {
-   "tvgId": "BoxKidsTV.br@SD",
-   "name": "Box Kids TV",
    "countryGroup": "BR",
    "guideSites": []
   },
@@ -398,12 +380,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "Futura.br@SD",
-   "name": "Futura",
-   "countryGroup": "BR",
-   "guideSites": []
-  },
-  {
    "tvgId": "GloboplayNovelas.br@SD",
    "name": "Globoplay Novelas",
    "countryGroup": "BR",
@@ -418,12 +394,6 @@
   {
    "tvgId": "GospelMovieTV.br@SD",
    "name": "Gospel Movie TV",
-   "countryGroup": "BR",
-   "guideSites": []
-  },
-  {
-   "tvgId": "HBO.br@HD",
-   "name": "HBO",
    "countryGroup": "BR",
    "guideSites": []
   },
@@ -852,6 +822,12 @@
    "guideSites": []
   },
   {
+   "tvgId": "Tooncast.us@Brazil",
+   "name": "Tooncast",
+   "countryGroup": "BR",
+   "guideSites": []
+  },
+  {
    "tvgId": "TooncastBrasil.br@SD",
    "name": "Tooncast Brasil",
    "countryGroup": "BR",
@@ -1146,18 +1122,6 @@
   {
    "tvgId": "UnisulTV.br@SD",
    "name": "Unisul TV",
-   "countryGroup": "BR",
-   "guideSites": []
-  },
-  {
-   "tvgId": "UrbanDocs.br@SD",
-   "name": "Urban Docs",
-   "countryGroup": "BR",
-   "guideSites": []
-  },
-  {
-   "tvgId": "UrbanKids.br@SD",
-   "name": "Urban Kids",
    "countryGroup": "BR",
    "guideSites": []
   },
@@ -1457,6 +1421,15 @@
    "guideSites": []
   },
   {
+   "tvgId": "CanalHollywood.es@SD",
+   "name": "Canal Hollywood",
+   "countryGroup": "ES",
+   "guideSites": [
+    "orangetv.orange.es",
+    "programacion-tv.elpais.com"
+   ]
+  },
+  {
    "tvgId": "CanalMalagaRTV.es@SD",
    "name": "Canal Malaga RTV",
    "countryGroup": "ES",
@@ -1587,14 +1560,6 @@
    "guideSites": [
     "i.mjh.nz",
     "plex.tv"
-   ]
-  },
-  {
-   "tvgId": "DAZNF1.uk@Spain",
-   "name": "DAZN F1",
-   "countryGroup": "ES",
-   "guideSites": [
-    "movistarplus.es"
    ]
   },
   {
@@ -1849,15 +1814,6 @@
    ]
   },
   {
-   "tvgId": "LosAsesinatosdeMidsomer.us@Spain",
-   "name": "Los Asesinatos de Midsomer",
-   "countryGroup": "ES",
-   "guideSites": [
-    "i.mjh.nz",
-    "plex.tv"
-   ]
-  },
-  {
    "tvgId": "M95TelevisionMarbella.es@SD",
    "name": "M95 Television Marbella",
    "countryGroup": "ES",
@@ -1940,6 +1896,12 @@
     "movistarplus.es",
     "watch.whaletvplus.com"
    ]
+  },
+  {
+   "tvgId": "Nickelodeon.es@HD",
+   "name": "Nickelodeon",
+   "countryGroup": "ES",
+   "guideSites": []
   },
   {
    "tvgId": "Nortevision.es@SD",
@@ -2499,6 +2461,12 @@
    "guideSites": []
   },
   {
+   "tvgId": "AMCLatinAmerica.us@Panregional",
+   "name": "AMC Latin America",
+   "countryGroup": "INT",
+   "guideSites": []
+  },
+  {
    "tvgId": "AMCSeriesLatinAmerica.us@Panregional",
    "name": "AMC Series Latin America",
    "countryGroup": "INT",
@@ -2740,6 +2708,16 @@
    "countryGroup": "INT",
    "guideSites": [
     "melita.com"
+   ]
+  },
+  {
+   "tvgId": "DisneyInternationalHD.in@SD",
+   "name": "Disney International HD",
+   "countryGroup": "INT",
+   "guideSites": [
+    "airtelxstream.in",
+    "dishtv.in",
+    "tataplay.com"
    ]
   },
   {
@@ -3191,12 +3169,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "Tooncast.us@Argentina",
-   "name": "Tooncast",
-   "countryGroup": "INT",
-   "guideSites": []
-  },
-  {
    "tvgId": "TVAlsaceInternational.fr@HD",
    "name": "TV Alsace International",
    "countryGroup": "INT",
@@ -3450,6 +3422,12 @@
    "guideSites": []
   },
   {
+   "tvgId": "AIONTV.do@SD",
+   "name": "AION TV",
+   "countryGroup": "LATAM",
+   "guideSites": []
+  },
+  {
    "tvgId": "AiredeSantaFe.ar@SD",
    "name": "Aire de Santa Fe",
    "countryGroup": "LATAM",
@@ -3476,12 +3454,6 @@
   {
    "tvgId": "AlegreTVRD.do@SD",
    "name": "Alegre TV RD",
-   "countryGroup": "LATAM",
-   "guideSites": []
-  },
-  {
-   "tvgId": "AllegroHD.ar@SD",
-   "name": "Allegro HD",
    "countryGroup": "LATAM",
    "guideSites": []
   },
@@ -3794,6 +3766,12 @@
   {
    "tvgId": "BAMOSTV.mx@SD",
    "name": "BAMOS TV",
+   "countryGroup": "LATAM",
+   "guideSites": []
+  },
+  {
+   "tvgId": "BaniVision.do@HD",
+   "name": "Bani Vision",
    "countryGroup": "LATAM",
    "guideSites": []
   },
@@ -5018,6 +4996,12 @@
    ]
   },
   {
+   "tvgId": "ClaroVisionTV.do@SD",
+   "name": "Claro Vision TV",
+   "countryGroup": "LATAM",
+   "guideSites": []
+  },
+  {
    "tvgId": "ClubTV.cl@SD",
    "name": "Club TV",
    "countryGroup": "LATAM",
@@ -5984,6 +5968,12 @@
    "guideSites": []
   },
   {
+   "tvgId": "HogarTV.co@SD",
+   "name": "Hogar TV",
+   "countryGroup": "LATAM",
+   "guideSites": []
+  },
+  {
    "tvgId": "HolvoetTV.cl@SD",
    "name": "Holvoet TV",
    "countryGroup": "LATAM",
@@ -6567,6 +6557,12 @@
    "guideSites": []
   },
   {
+   "tvgId": "LunaTVCanal53.do@SD",
+   "name": "Luna TV Canal 53",
+   "countryGroup": "LATAM",
+   "guideSites": []
+  },
+  {
    "tvgId": "LuzDivinaTV.do@HD",
    "name": "Luz Divina TV",
    "countryGroup": "LATAM",
@@ -6937,6 +6933,12 @@
   {
    "tvgId": "MonterricoTV.pe@SD",
    "name": "Monterrico TV",
+   "countryGroup": "LATAM",
+   "guideSites": []
+  },
+  {
+   "tvgId": "MontonesTV.do@HD",
+   "name": "Montones TV",
    "countryGroup": "LATAM",
    "guideSites": []
   },
@@ -7623,6 +7625,12 @@
    "guideSites": []
   },
   {
+   "tvgId": "RTelevision.do@HD",
+   "name": "R Television",
+   "countryGroup": "LATAM",
+   "guideSites": []
+  },
+  {
    "tvgId": "RETV.do@SD",
    "name": "R&E TV",
    "countryGroup": "LATAM",
@@ -8025,12 +8033,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "RCCTV.py@SD",
-   "name": "RCC TV",
-   "countryGroup": "LATAM",
-   "guideSites": []
-  },
-  {
    "tvgId": "RCGTV.mx@SD",
    "name": "RCG TV",
    "countryGroup": "LATAM",
@@ -8088,8 +8090,8 @@
    "guideSites": []
   },
   {
-   "tvgId": "RedInteriorTV.py@SD",
-   "name": "Red Interior TV",
+   "tvgId": "RedTVShop.bo@SD",
+   "name": "Red TV Shop",
    "countryGroup": "LATAM",
    "guideSites": []
   },
@@ -8138,12 +8140,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "RepublicaTV.py@SD",
-   "name": "Republica TV",
-   "countryGroup": "LATAM",
-   "guideSites": []
-  },
-  {
    "tvgId": "RetrovisionTV.do@HD",
    "name": "Retro vision TV",
    "countryGroup": "LATAM",
@@ -8180,8 +8176,14 @@
    "guideSites": []
   },
   {
-   "tvgId": "RNN.do@SD",
+   "tvgId": "RNN.do@DOS",
    "name": "RNN",
+   "countryGroup": "LATAM",
+   "guideSites": []
+  },
+  {
+   "tvgId": "RocavisionTV.do@SD",
+   "name": "Rocavision TV",
    "countryGroup": "LATAM",
    "guideSites": []
   },
@@ -8926,8 +8928,8 @@
    "guideSites": []
   },
   {
-   "tvgId": "TelefeBuenosAires.ar@SD",
-   "name": "Telefe Buenos Aires",
+   "tvgId": "Telefuturo.do@SD",
+   "name": "Telefuturo",
    "countryGroup": "LATAM",
    "guideSites": []
   },
@@ -9238,12 +9240,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "TNTLatinAmerica.us@Argentina",
-   "name": "TNT Latin America",
-   "countryGroup": "LATAM",
-   "guideSites": []
-  },
-  {
    "tvgId": "TNTSportsPremium.cl@ArgentinaHD",
    "name": "TNT Sports Premium",
    "countryGroup": "LATAM",
@@ -9318,6 +9314,12 @@
   {
    "tvgId": "TurfMovil.cl@SD",
    "name": "Turf Movil",
+   "countryGroup": "LATAM",
+   "guideSites": []
+  },
+  {
+   "tvgId": "TurismoRDTV.do@HD",
+   "name": "Turismo RDTV",
    "countryGroup": "LATAM",
    "guideSites": []
   },
@@ -11714,6 +11716,12 @@
    "guideSites": []
   },
   {
+   "tvgId": "AICTV.ye@SD",
+   "name": "AIC TV",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
    "tvgId": "AigaioTV.gr@SD",
    "name": "Aigaio TV",
    "countryGroup": "OTHER",
@@ -12182,6 +12190,14 @@
    "guideSites": []
   },
   {
+   "tvgId": "AlHawyah.ye@SD",
+   "name": "Al-Hawyah",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "sat.tv"
+   ]
+  },
+  {
    "tvgId": "AlImanTV.lb@SD",
    "name": "Al-Iman TV",
    "countryGroup": "OTHER",
@@ -12577,6 +12593,14 @@
    "countryGroup": "OTHER",
    "guideSites": [
     "web.magentatv.de"
+   ]
+  },
+  {
+   "tvgId": "Althania.sy@SD",
+   "name": "Althania",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "elcinema.com"
    ]
   },
   {
@@ -15437,12 +15461,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "CanalPlusActionEurope.nl@Austria",
-   "name": "Canal+ Action Europe",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
    "tvgId": "CanalPlusDomo.pl@SD",
    "name": "Canal+ Domo",
    "countryGroup": "OTHER",
@@ -16911,21 +16929,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "ComediePlus.fr@SD",
-   "name": "Comedie+",
-   "countryGroup": "OTHER",
-   "guideSites": [
-    "canalplus.com",
-    "chaines-tv.orange.fr",
-    "guidetnt.com",
-    "mon-programme-tv.be",
-    "programme-tv.net",
-    "tv-programme.telecablesat.fr",
-    "tv.blue.ch",
-    "tvcesoir.fr"
-   ]
-  },
-  {
    "tvgId": "ComedyCentral.fr@HD",
    "name": "Comedy Central",
    "countryGroup": "OTHER",
@@ -17164,15 +17167,6 @@
    "guideSites": [
     "dishtv.in",
     "tataplay.com"
-   ]
-  },
-  {
-   "tvgId": "Cufo.al@SD",
-   "name": "Cufo",
-   "countryGroup": "OTHER",
-   "guideSites": [
-    "ipko.tv",
-    "tvprofil.com"
    ]
   },
   {
@@ -18447,7 +18441,7 @@
    "guideSites": []
   },
   {
-   "tvgId": "DocuBox.nl@Polska",
+   "tvgId": "DocuBox.nl@Russia",
    "name": "DocuBox",
    "countryGroup": "OTHER",
    "guideSites": []
@@ -20475,12 +20469,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "Gametoon.nl@Polska",
-   "name": "Gametoon",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
    "tvgId": "GangaurTV.in@SD",
    "name": "Gangaur TV",
    "countryGroup": "OTHER",
@@ -20860,12 +20848,6 @@
    "guideSites": [
     "tv.cctv.com"
    ]
-  },
-  {
-   "tvgId": "GuangxiVarietyTravelChannel.cn@SD",
-   "name": "Guangxi Variety & Travel Channel",
-   "countryGroup": "OTHER",
-   "guideSites": []
   },
   {
    "tvgId": "GuangzhouTV.cn@SD",
@@ -23053,6 +23035,18 @@
    ]
   },
   {
+   "tvgId": "K2.it@SD",
+   "name": "K2",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "guida.tv",
+    "sky.com",
+    "superguidatv.it",
+    "teleboy.ch",
+    "tv.blue.ch"
+   ]
+  },
+  {
    "tvgId": "K2.ua@SD",
    "name": "K2",
    "countryGroup": "OTHER",
@@ -23267,6 +23261,15 @@
    "guideSites": []
   },
   {
+   "tvgId": "Kanal5.se@SD",
+   "name": "Kanal 5",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "tv.nu",
+    "tv24.se"
+   ]
+  },
+  {
    "tvgId": "Kanal58.tr@SD",
    "name": "Kanal 58",
    "countryGroup": "OTHER",
@@ -23287,6 +23290,15 @@
    "countryGroup": "OTHER",
    "guideSites": [
     "alexastream.kanal8.mk"
+   ]
+  },
+  {
+   "tvgId": "Kanal9.se@SD",
+   "name": "Kanal 9",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "tv.nu",
+    "tv24.se"
    ]
   },
   {
@@ -25325,14 +25337,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "Match4.hu@SD",
-   "name": "Match4",
-   "countryGroup": "OTHER",
-   "guideSites": [
-    "musor.tv"
-   ]
-  },
-  {
    "tvgId": "Matele.be@SD",
    "name": "Matele",
    "countryGroup": "OTHER",
@@ -25411,14 +25415,6 @@
    "countryGroup": "OTHER",
    "guideSites": [
     "tv.blue.ch"
-   ]
-  },
-  {
-   "tvgId": "MAX4.hu@SD",
-   "name": "MAX4",
-   "countryGroup": "OTHER",
-   "guideSites": [
-    "musor.tv"
    ]
   },
   {
@@ -26561,16 +26557,6 @@
    ]
   },
   {
-   "tvgId": "MTV.nl@SD",
-   "name": "MTV",
-   "countryGroup": "OTHER",
-   "guideSites": [
-    "pickx.be",
-    "webtv.delta.nl",
-    "ziggogo.tv"
-   ]
-  },
-  {
    "tvgId": "MTV.pl@SD",
    "name": "MTV",
    "countryGroup": "OTHER",
@@ -26718,6 +26704,12 @@
    "guideSites": [
     "dishtv.in"
    ]
+  },
+  {
+   "tvgId": "MusicTVPL.pl@SD",
+   "name": "Music TV PL",
+   "countryGroup": "OTHER",
+   "guideSites": []
   },
   {
    "tvgId": "MusicPlusTV.hu@SD",
@@ -27910,14 +27902,6 @@
    ]
   },
   {
-   "tvgId": "Nickelodeon.pl@SD",
-   "name": "Nickelodeon",
-   "countryGroup": "OTHER",
-   "guideSites": [
-    "programtv.onet.pl"
-   ]
-  },
-  {
    "tvgId": "Nickelodeon.ro@SD",
    "name": "Nickelodeon",
    "countryGroup": "OTHER",
@@ -28967,12 +28951,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "ONPhimViet.vn@SD",
-   "name": "ON Phim Viet",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
    "tvgId": "ONSports.vn@HD",
    "name": "ON Sports",
    "countryGroup": "OTHER",
@@ -29519,6 +29497,14 @@
    ]
   },
   {
+   "tvgId": "ParamountNetwork.pl@SD",
+   "name": "Paramount Network",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "programtv.onet.pl"
+   ]
+  },
+  {
    "tvgId": "ParasGold.in@SD",
    "name": "Paras Gold",
    "countryGroup": "OTHER",
@@ -30027,6 +30013,15 @@
    "guideSites": [
     "dishtv.in",
     "tataplay.com"
+   ]
+  },
+  {
+   "tvgId": "Polonia1.pl@SD",
+   "name": "Polonia 1",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "epg.iptvx.one",
+    "m.tv.sms.cz"
    ]
   },
   {
@@ -30934,6 +30929,14 @@
    "guideSites": []
   },
   {
+   "tvgId": "R101TV.it@SD",
+   "name": "R101 TV",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "superguidatv.it"
+   ]
+  },
+  {
    "tvgId": "r8DioTV.se@DK",
    "name": "r8Dio TV",
    "countryGroup": "OTHER",
@@ -31435,6 +31438,36 @@
    ]
   },
   {
+   "tvgId": "RaiPremium.it@SD",
+   "name": "Rai Premium",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "guida.tv",
+    "guidatv.sky.it",
+    "m.tv.sms.cz",
+    "raiplay.it",
+    "sky.com",
+    "superguidatv.it",
+    "teleboy.ch",
+    "tv.blue.ch"
+   ]
+  },
+  {
+   "tvgId": "RaiSport.it@SD",
+   "name": "Rai Sport",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "epg.iptvx.one",
+    "guidatv.sky.it",
+    "m.tv.sms.cz",
+    "neo.io",
+    "raiplay.it",
+    "superguidatv.it",
+    "teleboy.ch",
+    "tv.blue.ch"
+   ]
+  },
+  {
    "tvgId": "RaiSudtirol.it@SD",
    "name": "Rai Sudtirol",
    "countryGroup": "OTHER",
@@ -31584,12 +31617,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "RazaviTV.ir@SD",
-   "name": "Razavi TV",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
    "tvgId": "rbbFernsehen.de@Berlin",
    "name": "rbb Fernsehen",
    "countryGroup": "OTHER",
@@ -31609,12 +31636,6 @@
   {
    "tvgId": "RBW.de@SD",
    "name": "RBW",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
-   "tvgId": "RCTV.id@SD",
-   "name": "RCTV",
    "countryGroup": "OTHER",
    "guideSites": []
   },
@@ -31719,12 +31740,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "RefletTV.ci@SD",
-   "name": "Reflet TV",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
    "tvgId": "ReggioTV.it@SD",
    "name": "ReggioTV",
    "countryGroup": "OTHER",
@@ -31749,14 +31764,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "Regio90TV.nl@SD",
-   "name": "Regio90 TV",
-   "countryGroup": "OTHER",
-   "guideSites": [
-    "webtv.delta.nl"
-   ]
-  },
-  {
    "tvgId": "ReiTV.it@SD",
    "name": "Rei TV",
    "countryGroup": "OTHER",
@@ -31771,12 +31778,6 @@
   {
    "tvgId": "ReloadPlay.gr@SD",
    "name": "Reload Play",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
-   "tvgId": "RemontyTV.pl@HD",
-   "name": "Remonty TV",
    "countryGroup": "OTHER",
    "guideSites": []
   },
@@ -31908,19 +31909,16 @@
    "guideSites": []
   },
   {
-   "tvgId": "ReteTVItalia.it@SD",
-   "name": "Rete TV Italia",
+   "tvgId": "ReteOro.it@SD",
+   "name": "Rete Oro",
    "countryGroup": "OTHER",
    "guideSites": []
   },
   {
-   "tvgId": "Retro.ru@SD",
-   "name": "Retro",
+   "tvgId": "ReteTVItalia.it@SD",
+   "name": "Rete TV Italia",
    "countryGroup": "OTHER",
-   "guideSites": [
-    "epg.iptvx.one",
-    "tv.mail.ru"
-   ]
+   "guideSites": []
   },
   {
    "tvgId": "RetroMusicTV.cz@SD",
@@ -31938,6 +31936,24 @@
    "countryGroup": "OTHER",
    "guideSites": [
     "web.magentatv.de"
+   ]
+  },
+  {
+   "tvgId": "RFMTV.fr@SD",
+   "name": "RFM TV",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "canalplus.com",
+    "chaines-tv.orange.fr",
+    "osn.com",
+    "pickx.be",
+    "programme-tv.net",
+    "programtv.onet.pl",
+    "teliatv.ee",
+    "tv.blue.ch",
+    "tv.post.lu",
+    "tv.sfr.fr",
+    "tvcesoir.fr"
    ]
   },
   {
@@ -32022,12 +32038,6 @@
    ]
   },
   {
-   "tvgId": "RinjaniTV.id@SD",
-   "name": "Rinjani TV",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
    "tvgId": "RioniTV.ge@SD",
    "name": "Rioni TV",
    "countryGroup": "OTHER",
@@ -32048,12 +32058,6 @@
    "guideSites": [
     "epg.iptvx.one"
    ]
-  },
-  {
-   "tvgId": "RLPROTV.cd@SD",
-   "name": "RL PRO TV",
-   "countryGroup": "OTHER",
-   "guideSites": []
   },
   {
    "tvgId": "RMCDecouverte.fr@SD",
@@ -32125,12 +32129,6 @@
    ]
   },
   {
-   "tvgId": "RockTV.mk@SD",
-   "name": "Rock TV",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
    "tvgId": "RockTV.ro@SD",
    "name": "Rock TV",
    "countryGroup": "OTHER",
@@ -32149,14 +32147,6 @@
    "name": "Roman TV",
    "countryGroup": "OTHER",
    "guideSites": []
-  },
-  {
-   "tvgId": "RomanceTV.pl@SD",
-   "name": "Romance TV",
-   "countryGroup": "OTHER",
-   "guideSites": [
-    "programtv.onet.pl"
-   ]
   },
   {
    "tvgId": "RomaniaTV.ro@SD",
@@ -32335,20 +32325,8 @@
    "guideSites": []
   },
   {
-   "tvgId": "RTB.bf@SD",
-   "name": "RTB",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
-   "tvgId": "RTB3.bf@SD",
-   "name": "RTB 3",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
-   "tvgId": "RTCTelecalabria.it@SD",
-   "name": "RTC Telecalabria",
+   "tvgId": "RTAEducation.af@SD",
+   "name": "RTA Education",
    "countryGroup": "OTHER",
    "guideSites": []
   },
@@ -32572,6 +32550,12 @@
    "guideSites": []
   },
   {
+   "tvgId": "RTNBTV.bi@SD",
+   "name": "RTNB TV",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
    "tvgId": "RTP.it@SD",
    "name": "RTP",
    "countryGroup": "OTHER",
@@ -32608,6 +32592,16 @@
    ]
   },
   {
+   "tvgId": "RTS2.rs@SD",
+   "name": "RTS 2",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "neo.io",
+    "tv2go.t-2.net",
+    "tvprofil.com"
+   ]
+  },
+  {
    "tvgId": "RTSSvet.rs@SD",
    "name": "RTS Svet",
    "countryGroup": "OTHER",
@@ -32624,12 +32618,6 @@
   },
   {
    "tvgId": "RTV.at@SD",
-   "name": "RTV",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
-   "tvgId": "RTV.bd@SD",
    "name": "RTV",
    "countryGroup": "OTHER",
    "guideSites": []
@@ -32717,6 +32705,14 @@
    "guideSites": []
   },
   {
+   "tvgId": "RTVNoviPazar.rs@SD",
+   "name": "RTV Novi Pazar",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "epg.telemach.ba"
+   ]
+  },
+  {
    "tvgId": "RTVOost.nl@SD",
    "name": "RTV Oost",
    "countryGroup": "OTHER",
@@ -32768,8 +32764,8 @@
    ]
   },
   {
-   "tvgId": "RTVZenica.ba@SD",
-   "name": "RTV Zenica",
+   "tvgId": "RTVWesterwolde.nl@SD",
+   "name": "RTV Westerwolde",
    "countryGroup": "OTHER",
    "guideSites": []
   },
@@ -32803,17 +32799,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "RTVi.ru@SD",
-   "name": "RTVi",
-   "countryGroup": "OTHER",
-   "guideSites": [
-    "epg.iptvx.one",
-    "m.tv.sms.cz",
-    "magticom.ge",
-    "tv.blue.ch"
-   ]
-  },
-  {
    "tvgId": "RUTV.ru@SD",
    "name": "RU.TV",
    "countryGroup": "OTHER",
@@ -32843,12 +32828,6 @@
   {
    "tvgId": "Rupavahini.lk@SD",
    "name": "Rupavahini",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
-   "tvgId": "Rus.ru@SD",
-   "name": "Rus",
    "countryGroup": "OTHER",
    "guideSites": []
   },
@@ -34116,10 +34095,68 @@
    "guideSites": []
   },
   {
+   "tvgId": "SkyArte.it@HD",
+   "name": "Sky Arte",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "guidatv.sky.it",
+    "sky.com"
+   ]
+  },
+  {
+   "tvgId": "SkyCinemaComedy.it@SD",
+   "name": "Sky Cinema Comedy",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "guida.tv",
+    "guidatv.sky.it",
+    "superguidatv.it"
+   ]
+  },
+  {
+   "tvgId": "SkyCinemaDrama.it@SD",
+   "name": "Sky Cinema Drama",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "guida.tv",
+    "guidatv.sky.it",
+    "superguidatv.it"
+   ]
+  },
+  {
+   "tvgId": "SkyCrime.it@HD",
+   "name": "Sky Crime",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "guidatv.sky.it",
+    "sky.com"
+   ]
+  },
+  {
+   "tvgId": "SkyDocumentaries.it@SD",
+   "name": "Sky Documentaries",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "guidatv.sky.it",
+    "sky.com",
+    "superguidatv.it"
+   ]
+  },
+  {
    "tvgId": "SkyFolkTV.mk@SD",
    "name": "Sky Folk TV",
    "countryGroup": "OTHER",
    "guideSites": []
+  },
+  {
+   "tvgId": "SkyInvestigation.it@SD",
+   "name": "Sky Investigation",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "guidatv.sky.it",
+    "sky.com",
+    "superguidatv.it"
+   ]
   },
   {
    "tvgId": "SkyNews.ie@SD",
@@ -34162,6 +34199,42 @@
    "guideSites": []
   },
   {
+   "tvgId": "SkyPrimafila1.it@SD",
+   "name": "Sky Primafila 1",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
+   "tvgId": "SkyPrimafila10.it@SD",
+   "name": "Sky Primafila 10",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
+   "tvgId": "SkyPrimafila16.it@SD",
+   "name": "Sky Primafila 16",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
+   "tvgId": "SkyPrimafila2.it@SD",
+   "name": "Sky Primafila 2",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
+   "tvgId": "SkyPrimafila4.it@SD",
+   "name": "Sky Primafila 4",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
+   "tvgId": "SkyPrimafila5.it@SD",
+   "name": "Sky Primafila 5",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
    "tvgId": "SkyRacing1.au@SD",
    "name": "Sky Racing 1",
    "countryGroup": "OTHER",
@@ -34170,11 +34243,31 @@
    ]
   },
   {
-   "tvgId": "SkySportsNews.ie@SD",
-   "name": "Sky Sports News",
+   "tvgId": "SkySerie.it@SD",
+   "name": "Sky Serie",
    "countryGroup": "OTHER",
    "guideSites": [
-    "sky.com"
+    "guidatv.sky.it",
+    "sky.com",
+    "superguidatv.it"
+   ]
+  },
+  {
+   "tvgId": "SkySportMax.it@SD",
+   "name": "Sky Sport Max",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "guidatv.sky.it"
+   ]
+  },
+  {
+   "tvgId": "SkySportMotoGP.it@SD",
+   "name": "Sky Sport Moto GP",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "guida.tv",
+    "guidatv.sky.it",
+    "superguidatv.it"
    ]
   },
   {
@@ -35670,6 +35763,18 @@
    "guideSites": []
   },
   {
+   "tvgId": "SVT1.se@HD",
+   "name": "SVT1",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
+   "tvgId": "SVT2.se@HD",
+   "name": "SVT2",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
    "tvgId": "SwadeshNews.in@SD",
    "name": "Swadesh News",
    "countryGroup": "OTHER",
@@ -36512,6 +36617,12 @@
   {
    "tvgId": "TequilaMusicTV.ro@SD",
    "name": "Tequila Music TV",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
+   "tvgId": "TET.ua@SD",
+   "name": "TET",
    "countryGroup": "OTHER",
    "guideSites": []
   },
@@ -39490,6 +39601,36 @@
    "guideSites": []
   },
   {
+   "tvgId": "VSportGolf.se@SD",
+   "name": "V Sport Golf",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "epg.iptvx.one",
+    "telkussa.fi",
+    "tv.nu",
+    "tv24.se"
+   ]
+  },
+  {
+   "tvgId": "VSportMotor.se@SD",
+   "name": "V Sport Motor",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "epg.iptvx.one",
+    "tv.nu",
+    "tv24.se"
+   ]
+  },
+  {
+   "tvgId": "VSportVinter.se@SD",
+   "name": "V Sport Vinter",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "tv.nu",
+    "tv24.se"
+   ]
+  },
+  {
    "tvgId": "V6News.in@SD",
    "name": "V6 News",
    "countryGroup": "OTHER",
@@ -41595,6 +41736,12 @@
    ]
   },
   {
+   "tvgId": "CBeebiesAsia.uk@Vietnam",
+   "name": "CBeebies Asia",
+   "countryGroup": "UK",
+   "guideSites": []
+  },
+  {
    "tvgId": "Channel4.uk@UK",
    "name": "Channel 4",
    "countryGroup": "UK",
@@ -41843,14 +41990,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "IqraBangla.uk@SD",
-   "name": "Iqra Bangla",
-   "countryGroup": "UK",
-   "guideSites": [
-    "sky.com"
-   ]
-  },
-  {
    "tvgId": "IranInternational.uk@SD",
    "name": "Iran International",
    "countryGroup": "UK",
@@ -42092,6 +42231,12 @@
    "guideSites": []
   },
   {
+   "tvgId": "NewMediaTV.uk@SD",
+   "name": "New Media TV",
+   "countryGroup": "UK",
+   "guideSites": []
+  },
+  {
    "tvgId": "Nickelodeon.uk@SD",
    "name": "Nickelodeon",
    "countryGroup": "UK",
@@ -42146,6 +42291,14 @@
   {
    "tvgId": "PanjabTV.uk@SD",
    "name": "Panjab TV",
+   "countryGroup": "UK",
+   "guideSites": [
+    "sky.com"
+   ]
+  },
+  {
+   "tvgId": "PBC.uk@SD",
+   "name": "PBC",
    "countryGroup": "UK",
    "guideSites": [
     "sky.com"
@@ -42292,6 +42445,15 @@
    ]
   },
   {
+   "tvgId": "RevelationTV.uk@SD",
+   "name": "Revelation TV",
+   "countryGroup": "UK",
+   "guideSites": [
+    "freeview.co.uk",
+    "sky.com"
+   ]
+  },
+  {
    "tvgId": "SabrinaTheTeenageWitch.de@GB",
    "name": "Sabrina The Teenage Witch",
    "countryGroup": "UK",
@@ -42333,14 +42495,6 @@
    "guideSites": [
     "mytelly.co.uk",
     "player.ee.co.uk"
-   ]
-  },
-  {
-   "tvgId": "SkyNewsWeather.uk@SD",
-   "name": "Sky News Weather",
-   "countryGroup": "UK",
-   "guideSites": [
-    "i.mjh.nz"
    ]
   },
   {
@@ -42521,31 +42675,6 @@
    "guideSites": [
     "i.mjh.nz",
     "plex.tv"
-   ]
-  },
-  {
-   "tvgId": "UtsavBharat.uk@SD",
-   "name": "Utsav Bharat",
-   "countryGroup": "UK",
-   "guideSites": [
-    "mytelly.co.uk",
-    "sky.com",
-    "tv.sfr.fr",
-    "tvireland.ie",
-    "virgintvgo.virginmedia.com"
-   ]
-  },
-  {
-   "tvgId": "UtsavPlus.uk@SD",
-   "name": "Utsav Plus",
-   "countryGroup": "UK",
-   "guideSites": [
-    "mytelly.co.uk",
-    "sky.com",
-    "tv.blue.ch",
-    "tv.sfr.fr",
-    "tvireland.ie",
-    "ziggogo.tv"
    ]
   },
   {
@@ -44570,12 +44699,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "FITE247.us@SD",
-   "name": "FITE 24/7",
-   "countryGroup": "US",
-   "guideSites": []
-  },
-  {
    "tvgId": "FloHockey.us@HD",
    "name": "FloHockey",
    "countryGroup": "US",
@@ -44975,12 +45098,6 @@
     "tvpassport.com",
     "tvtv.us"
    ]
-  },
-  {
-   "tvgId": "HTV.us@Argentina",
-   "name": "HTV",
-   "countryGroup": "US",
-   "guideSites": []
   },
   {
    "tvgId": "Hungry.us@SD",
@@ -46645,6 +46762,18 @@
    "guideSites": []
   },
   {
+   "tvgId": "RTHTV1.us@SD",
+   "name": "RTH-TV1",
+   "countryGroup": "US",
+   "guideSites": []
+  },
+  {
+   "tvgId": "RTHTV2Gospel.us@SD",
+   "name": "RTH-TV2 Gospel",
+   "countryGroup": "US",
+   "guideSites": []
+  },
+  {
    "tvgId": "RTNChicago.us@SD",
    "name": "RTN Chicago",
    "countryGroup": "US",
@@ -47432,16 +47561,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "TheWalkingDeadenEspanol.us@SD",
-   "name": "The Walking Dead en Espanol",
-   "countryGroup": "US",
-   "guideSites": [
-    "i.mjh.nz",
-    "plex.tv",
-    "pluto.tv"
-   ]
-  },
-  {
    "tvgId": "TheWildWildWest.us@SD",
    "name": "The Wild Wild West",
    "countryGroup": "US",
@@ -47511,15 +47630,6 @@
    "name": "TLN Media San Francisco",
    "countryGroup": "US",
    "guideSites": []
-  },
-  {
-   "tvgId": "TMZ.us@SD",
-   "name": "TMZ",
-   "countryGroup": "US",
-   "guideSites": [
-    "i.mjh.nz",
-    "plex.tv"
-   ]
   },
   {
    "tvgId": "TomAndJerry.do@HD",
@@ -47916,12 +48026,6 @@
    ]
   },
   {
-   "tvgId": "VH010.us@HD",
-   "name": "VH010",
-   "countryGroup": "US",
-   "guideSites": []
-  },
-  {
    "tvgId": "VH1QueensofReality.us@SD",
    "name": "VH1 Queens of Reality",
    "countryGroup": "US",
@@ -48167,12 +48271,10 @@
    "guideSites": []
   },
   {
-   "tvgId": "WorldChannel.us@SD",
+   "tvgId": "WorldChannel.us@KOCETV",
    "name": "World Channel",
    "countryGroup": "US",
-   "guideSites": [
-    "tvpassport.com"
-   ]
+   "guideSites": []
   },
   {
    "tvgId": "WorldHarvestTV.us@SD",
@@ -48285,944 +48387,936 @@
   }
  ],
  "byChannel": {
-  "13C.cl@SD": 52,
-  "247CanaldeNoticias.ar@SD": 13,
-  "24Horas.cl@SD": 106,
-  "24Horas.es@SD": 132,
-  "24HourFreeMovies.us@SD": 11,
+  "13C.cl@SD": 54,
+  "247CanaldeNoticias.ar@SD": 10,
+  "24Horas.cl@SD": 75,
+  "24Horas.es@SD": 147,
+  "24HourFreeMovies.us@SD": 13,
   "3ABNLatino.us@SD": 65,
   "3sat.de@SD": 9,
-  "50CentAction.us@SD": 20,
-  "5Cops.us@UK": 30,
-  "70sCinema.us@SD": 14,
-  "80sRewind.us@SD": 15,
-  "90sThrowback.us@SD": 15,
-  "A24.ar@SD": 31,
-  "ABC.us@East": 35,
-  "ABCNewsLive.us@SD": 39,
-  "ACCDigitalNetwork.us@SD": 31,
+  "50CentAction.us@SD": 19,
+  "5Cops.us@UK": 29,
+  "70sCinema.us@SD": 13,
+  "80sRewind.us@SD": 17,
+  "90sThrowback.us@SD": 14,
+  "A24.ar@SD": 29,
+  "ABC.us@East": 33,
+  "ABCNewsLive.us@SD": 35,
+  "ACCDigitalNetwork.us@SD": 16,
   "ACLCornholeTV.us@SD": 11,
-  "AELatinAmerica.us@Brazil": 70,
-  "ALLBLKGems.us@SD": 83,
-  "AMCLatinAmerica.us@Brazil": 27,
+  "AELatinAmerica.us@Brazil": 72,
+  "ALLBLKGems.us@SD": 86,
   "AMCThrillers.us@SD": 21,
   "AMCenEspanol.us@SD": 39,
   "ARTV.pt@SD": 15,
-  "ATV.pe@SD": 66,
-  "ATVPlus.pe@SD": 42,
-  "ATVSur.pe@SD": 37,
-  "AXN.br@SD": 50,
-  "AXNLatinAmerica.us@Andes": 96,
+  "ATV.pe@SD": 71,
+  "ATVPlus.pe@SD": 27,
+  "ATVSur.pe@SD": 38,
+  "AXN.br@SD": 51,
+  "AXN.es@SD": 29,
+  "AXNLatinAmerica.us@Andes": 93,
   "AXNMovies.pt@SD": 37,
-  "AcapulcoShore.us@LatAm": 28,
-  "AccuWeatherNOW.us@SD": 8,
+  "AcapulcoShore.us@LatAm": 26,
+  "AccuWeatherNOW.us@SD": 6,
   "AdrenalinaPuraTV.us@Brazil": 15,
   "AdventureEarth.de@SD": 39,
   "AgroMais.br@SD": 38,
-  "AgrotendenciaTV.cr@SD": 75,
+  "AgrotendenciaTV.cr@SD": 74,
   "AlJazeera.qa@Arabic": 55,
-  "AlientoVision.us@SD": 73,
+  "AlientoVision.us@SD": 68,
   "AllRealitybyWEtv.us@SD": 70,
-  "AllWeddingsWEtv.us@SD": 42,
-  "AmazonSat.br@SD": 44,
-  "AmericaSports.ar@SD": 66,
-  "AmericaTV.ar@SD": 48,
-  "AmericaTelevision.pe@SD": 43,
+  "AllWeddingsWEtv.us@SD": 43,
+  "AmazonSat.br@SD": 75,
+  "AmericaSports.ar@SD": 62,
+  "AmericaTV.ar@SD": 52,
+  "AmericaTelevision.pe@SD": 32,
   "AmericanHeroesChannel.us@SD": 43,
-  "AmericasTestKitchen.us@SD": 51,
-  "AmericasVoiceNews.us@SD": 24,
-  "AngerManagementChannel.us@SD": 83,
+  "AmericasTestKitchen.us@SD": 49,
+  "AmericasVoiceNews.us@SD": 25,
+  "AngerManagementChannel.us@SD": 86,
   "AnimalPlanet.us@East": 43,
-  "AnimexHIDIVE.us@SD": 122,
-  "Antena3Internacional.es@SD": 28,
-  "AntiquesRoadTrip.us@SD": 88,
-  "AntiquesRoadshowUK.us@SD": 63,
-  "AreWeThereYet.us@SD": 87,
+  "AnimexHIDIVE.us@SD": 123,
+  "Antena3Internacional.es@SD": 34,
+  "AntiquesRoadTrip.us@SD": 97,
+  "AntiquesRoadshowUK.us@SD": 58,
+  "AreWeThereYet.us@SD": 89,
   "ArgentinisimaSatelital.ar@SD": 14,
   "Arte1.br@SD": 49,
   "AsianCrush.us@SD": 28,
   "AsianDrama.hk@SD": 43,
-  "AtHomewithFamilyHandyman.us@SD": 52,
-  "Atrescine.es@SD": 26,
-  "AtreseriesInternacional.es@SD": 30,
-  "AyMSports.mx@SD": 27,
-  "AzCinema.mx@SD": 26,
-  "AzCorazon.mx@SD": 69,
-  "Azteca7.mx@SD": 60,
-  "BBCFood.us@SD": 52,
-  "BBCHomeGarden.us@SD": 38,
-  "BBCNews.uk@Africa": 59,
-  "BBCTravel.us@Germany": 89,
+  "AtHomewithFamilyHandyman.us@SD": 50,
+  "Atrescine.es@SD": 27,
+  "AtreseriesInternacional.es@SD": 25,
+  "AyMSports.mx@SD": 28,
+  "AzCinema.mx@SD": 15,
+  "AzCorazon.mx@SD": 82,
+  "Azteca7.mx@SD": 54,
+  "BBCFood.us@SD": 51,
+  "BBCHomeGarden.us@SD": 41,
+  "BBCNews.uk@Africa": 50,
+  "BBCTravel.us@Germany": 90,
   "BETPlutoTV.us@BR": 38,
   "BFMBusiness.fr@SD": 8,
   "BFMTV.fr@SD": 8,
   "BMCNews.br@SD": 25,
   "BNT4.bg@SD": 9,
-  "BVN.nl@SD": 144,
-  "BYUTV.us@SD": 68,
-  "Backstage.us@SD": 24,
-  "Band.br@SD": 36,
-  "BandNews.br@SD": 47,
-  "BandSports.br@SD": 41,
-  "Bandamax.mx@SD": 55,
-  "Baywatch.us@US": 42,
-  "BellatorMMA.us@SD": 20,
-  "BethelTV.pe@SD": 49,
-  "BeverlyHillbillies.us@US": 53,
-  "BeyondBeliefFactorFiction.us@UK": 67,
-  "BigTenNetwork.us@SD": 49,
-  "BilliardTV.us@SD": 8,
+  "BVN.nl@SD": 108,
+  "BYUTV.us@SD": 58,
+  "Backstage.us@SD": 25,
+  "BandNews.br@SD": 56,
+  "BandSports.br@SD": 35,
+  "Bandamax.mx@SD": 59,
+  "Baywatch.us@US": 43,
+  "BellatorMMA.us@SD": 14,
+  "BethelTV.pe@SD": 48,
+  "BeverlyHillbillies.us@US": 52,
+  "BeyondBeliefFactorFiction.us@UK": 68,
+  "BigTenNetwork.us@SD": 53,
+  "BilliardTV.us@SD": 15,
   "BlackInkCrew.us@SD": 30,
-  "BlazeLive.us@SD": 21,
-  "BlueBloods.us@SD": 30,
-  "Boomerang.us@SD": 153,
-  "BounceXL.us@SD": 47,
+  "BlazeLive.us@SD": 23,
+  "BlueBloods.us@SD": 29,
+  "Boomerang.us@SD": 179,
+  "BounceXL.us@SD": 44,
   "Bravo.us@East": 44,
-  "BritBoxMysteries.us@SD": 34,
-  "BritishComedy.us@CA": 39,
-  "Buzzr.us@SD": 63,
-  "CBCNewsNetwork.ca@SD": 37,
-  "CBSNews247.us@SD": 43,
-  "CBSNewsBaltimore.us@SD": 40,
-  "CBSNewsBayArea.us@SD": 48,
-  "CBSNewsBoston.us@SD": 47,
-  "CBSNewsChicago.us@SD": 34,
-  "CBSNewsColorado.us@SD": 35,
-  "CBSNewsDetroit.us@SD": 39,
-  "CBSNewsLosAngeles.us@SD": 47,
-  "CBSNewsMiami.us@SD": 39,
-  "CBSNewsMinnesota.us@SD": 35,
-  "CBSNewsNewYork.us@SD": 33,
-  "CBSNewsPittsburgh.us@SD": 40,
-  "CBSNewsSacramento.us@SD": 32,
-  "CBSSportsGolazoNetwork.us@SD": 21,
-  "CBSSportsHQ.us@SD": 16,
-  "CCIChannel.hn@SD": 60,
+  "BritBoxMysteries.us@SD": 37,
+  "BritishComedy.us@CA": 38,
+  "Buzzr.us@SD": 64,
+  "CBCNewsNetwork.ca@SD": 36,
+  "CBSNews247.us@SD": 40,
+  "CBSNewsBaltimore.us@SD": 32,
+  "CBSNewsBayArea.us@SD": 46,
+  "CBSNewsBoston.us@SD": 41,
+  "CBSNewsChicago.us@SD": 32,
+  "CBSNewsColorado.us@SD": 30,
+  "CBSNewsDetroit.us@SD": 41,
+  "CBSNewsLosAngeles.us@SD": 50,
+  "CBSNewsMiami.us@SD": 40,
+  "CBSNewsMinnesota.us@SD": 31,
+  "CBSNewsNewYork.us@SD": 34,
+  "CBSNewsPittsburgh.us@SD": 41,
+  "CBSNewsSacramento.us@SD": 31,
+  "CBSSportsGolazoNetwork.us@SD": 28,
+  "CBSSportsHQ.us@SD": 15,
+  "CCIChannel.hn@SD": 56,
   "CCPlutoTV.de@DACH": 49,
-  "CCTV4America.cn@SD": 69,
-  "CCTV4Europe.cn@SD": 61,
-  "CDMInternacional.pr@SD": 66,
+  "CCTV4America.cn@SD": 67,
+  "CCTV4Europe.cn@SD": 55,
+  "CDMInternacional.pr@SD": 67,
   "CDNDeportes.do@SD": 11,
-  "CGTN.cn@SD": 74,
-  "CGTNDocumentary.cn@SD": 52,
-  "CMT.us@East": 51,
+  "CGTN.cn@SD": 82,
+  "CGTNDocumentary.cn@SD": 42,
+  "CMT.us@East": 30,
   "CMTEqualPlay.us@SD": 30,
-  "CNBCEurope.uk@SD": 56,
-  "CNNBrasil.br@SD": 43,
-  "CNNPortugal.pt@SD": 40,
-  "CNNenEspanol.us@SD": 62,
+  "CNBCEurope.uk@SD": 54,
+  "CNNBrasil.br@SD": 52,
+  "CNNPortugal.pt@SD": 45,
+  "CNNenEspanol.us@SD": 95,
   "CSI.us@SD": 29,
   "CSIenespanol.us@SD": 22,
-  "Cablenoticias.co@SD": 75,
-  "CaliTV.co@SD": 46,
-  "Canal1.co@SD": 102,
-  "Canal10.sv@SD": 34,
-  "Canal11.cr@SD": 49,
-  "Canal11.hn@SD": 29,
-  "Canal13.cl@SD": 56,
-  "Canal2.sv@SD": 63,
+  "Cablenoticias.co@SD": 96,
+  "CaliTV.co@SD": 48,
+  "Canal1.co@SD": 87,
+  "Canal10.sv@SD": 61,
+  "Canal11.cr@SD": 53,
+  "Canal11.hn@SD": 23,
+  "Canal13.cl@SD": 54,
+  "Canal2.sv@SD": 56,
   "Canal20VillaMaria.ar@SD": 12,
-  "Canal26.ar@SD": 15,
-  "Canal3.gt@SD": 25,
-  "Canal4.cr@SD": 24,
+  "Canal26.ar@SD": 12,
+  "Canal3.gt@SD": 27,
+  "Canal4.cr@SD": 22,
   "Canal4.uy@SD": 32,
-  "Canal5.mx@SD": 37,
-  "Canal5ElLider.hn@SD": 28,
-  "Canal6.sv@SD": 46,
-  "Canal7Jujuy.ar@SD": 33,
-  "Canal8.cr@SD": 42,
-  "Canal9BioBioTelevision.cl@SD": 26,
-  "CanalCapital.co@SD": 47,
-  "CanalCongreso.co@SD": 44,
-  "CanalFutura.br@SD": 96,
-  "CanalISB.cl@SD": 56,
-  "CanalInstitucional.co@SD": 71,
-  "CanalOrbe21.ar@SD": 44,
-  "CanalRCN.co@SD": 34,
-  "CanalRural.br@SD": 44,
-  "CanalSurAndalucia.es@SD": 16,
-  "CanalTRO.co@SD": 102,
-  "CanaldoBoi.br@SD": 74,
-  "CaracolInternacional.co@SD": 72,
-  "CaracolTV.co@SD": 60,
-  "CartoonNetwork.us@East": 120,
-  "CartoonNetworkLatinAmerica.us@Brazil": 348,
-  "CartoonNetworkWesternEurope.uk@Portugal": 181,
-  "CartoonitoLatinAmerica.us@Brazil": 293,
-  "CelebrityNameGame.us@SD": 88,
-  "ChaosCity.us@Germany": 59,
-  "CheddarNews.us@SD": 67,
-  "ChileVision.cl@SD": 38,
-  "Cine666byPlutoTV.de@FR": 43,
-  "CineActionbyPlutoTV.de@FR": 15,
+  "Canal5.mx@SD": 32,
+  "Canal5ElLider.hn@SD": 25,
+  "Canal6.sv@SD": 52,
+  "Canal7Jujuy.ar@SD": 34,
+  "Canal8.cr@SD": 50,
+  "Canal9BioBioTelevision.cl@SD": 52,
+  "CanalCapital.co@SD": 46,
+  "CanalCongreso.co@SD": 41,
+  "CanalFutura.br@SD": 88,
+  "CanalISB.cl@SD": 30,
+  "CanalInstitucional.co@SD": 72,
+  "CanalOrbe21.ar@SD": 18,
+  "CanalRCN.co@SD": 36,
+  "CanalRural.br@SD": 33,
+  "CanalSurAndalucia.es@SD": 12,
+  "CanalTRO.co@SD": 97,
+  "CanaldoBoi.br@SD": 61,
+  "CaracolInternacional.co@SD": 65,
+  "CaracolTV.co@SD": 53,
+  "CartoonNetwork.us@East": 113,
+  "CartoonNetworkLatinAmerica.us@Brazil": 322,
+  "CartoonitoLatinAmerica.us@Brazil": 278,
+  "CelebrityNameGame.us@SD": 90,
+  "ChaosCity.us@Germany": 57,
+  "CheddarNews.us@SD": 72,
+  "ChileVision.cl@SD": 41,
+  "Cine666byPlutoTV.de@FR": 42,
+  "CineActionbyPlutoTV.de@FR": 16,
   "CineAdrenalina.us@SD": 11,
   "CineAr.ar@SD": 23,
-  "CineCatastrophebyPlutoTV.de@FR": 17,
-  "CineHorreurbyPlutoTV.de@FR": 42,
-  "CineLatino.mx@SD": 44,
-  "CinePremiere.us@SD": 11,
-  "CineRetrobyPlutoTV.de@FR": 13,
-  "CineRomancebyPlutoTV.de@FR": 16,
+  "CineCatastrophebyPlutoTV.de@FR": 15,
+  "CineHorreurbyPlutoTV.de@FR": 41,
+  "CineLatino.mx@SD": 55,
+  "CinePremiere.us@SD": 10,
+  "CineRetrobyPlutoTV.de@FR": 15,
+  "CineRomancebyPlutoTV.de@FR": 15,
   "CineSciFibyPlutoTV.de@FR": 16,
-  "CineSony.us@SD": 21,
-  "CineTerror.us@BR": 16,
-  "CineThrillersbyPlutoTV.de@FR": 16,
-  "CineWesternbyPlutoTV.de@FR": 17,
-  "CinebyPlutoTV.de@FR": 16,
+  "CineSony.us@SD": 22,
+  "CineTerror.us@BR": 15,
+  "CineThrillersbyPlutoTV.de@FR": 15,
+  "CineWesternbyPlutoTV.de@FR": 16,
+  "CinebyPlutoTV.de@FR": 14,
   "Cinecanal.us@Pacific": 37,
-  "CinedAsiebyPlutoTV.de@FR": 16,
-  "Cinemax.br@SD": 39,
-  "CinemaxClassics.us@East": 39,
-  "CinemaxHits.us@East": 25,
-  "CinevaultWesterns.us@SD": 24,
-  "CitytvBogota.co@SD": 35,
-  "Clan.es@SD": 89,
-  "ClassicMoviesChannel.us@SD": 16,
-  "ClassicTVComedy.us@SD": 52,
+  "CinedAsiebyPlutoTV.de@FR": 14,
+  "CinemaxClassics.us@East": 30,
+  "CinemaxHits.us@East": 24,
+  "CinevaultWesterns.us@SD": 23,
+  "CitytvBogota.co@SD": 37,
+  "Clan.es@SD": 90,
+  "ClassicMoviesChannel.us@SD": 15,
+  "ClassicTVComedy.us@SD": 53,
   "ClassicTVDrama.us@SD": 29,
-  "ClassicTVFamilies.us@CA": 51,
-  "Classica.us@SD": 23,
+  "ClassicTVFamilies.us@CA": 53,
+  "Classica.us@SD": 22,
   "ColorVision.do@SD": 36,
   "ComediaalobestiadePlutoTV.de@ES": 58,
-  "ComedyCentralLatinAmerica.us@Panregional": 109,
-  "ComedyCentralPlutoTV.us@BR": 49,
-  "ComedyCentralenEspanol.us@SD": 31,
-  "ComedyDynamics.us@SD": 32,
-  "ConcertChannel.us@SD": 62,
-  "CookingChannel.us@SD": 63,
-  "CookingPanda.us@SD": 54,
+  "ComedyCentralLatinAmerica.us@Panregional": 107,
+  "ComedyCentralPlutoTV.us@BR": 48,
+  "ComedyCentralenEspanol.us@SD": 26,
+  "ComedyDynamics.us@SD": 31,
+  "ConcertChannel.us@SD": 59,
+  "CookingChannel.us@SD": 66,
+  "CookingPanda.us@SD": 63,
   "CourtTV.us@SD": 43,
-  "Crime360.us@SD": 59,
+  "Crime360.us@SD": 43,
   "CrimePlusInvestigation.us@SD": 47,
-  "CrimenesImperfectos.us@SD": 39,
-  "Cristovision.co@SD": 70,
-  "CubavisionInternacional.cu@SD": 67,
-  "CuriosityChannel.de@SD": 50,
-  "CuriosityNOW.de@EN": 10,
-  "DAZNDartsxPlutoTV.de@DACH": 21,
-  "DAZNHeldinnenxPlutoTV.de@DACH": 21,
-  "DarkMatterTV.us@SD": 20,
-  "Dateline247.us@SD": 32,
-  "DaystarTV.us@SD": 84,
-  "DaystarTVEspanol.us@SD": 62,
-  "DePeliculaLatinAmerica.mx@SD": 76,
-  "DeadlyWomen.us@UK": 29,
-  "DealorNoDeal.us@SD": 65,
+  "CrimenesImperfectos.us@SD": 40,
+  "Cristovision.co@SD": 57,
+  "CubavisionInternacional.cu@SD": 57,
+  "CuriosityChannel.de@SD": 51,
+  "CuriosityNOW.de@EN": 28,
+  "DAZNDartsxPlutoTV.de@DACH": 20,
+  "DAZNHeldinnenxPlutoTV.de@DACH": 24,
+  "DarkMatterTV.us@SD": 22,
+  "Dateline247.us@SD": 33,
+  "DaystarTV.us@SD": 80,
+  "DaystarTVEspanol.us@SD": 68,
+  "DePeliculaLatinAmerica.mx@SD": 79,
+  "DeadlyWomen.us@UK": 30,
+  "DealorNoDeal.us@SD": 67,
   "Degrassi.us@US": 130,
-  "DesignatedSurvivor.us@SD": 44,
-  "DestinationAmerica.us@SD": 69,
-  "Digital15.do@SD": 25,
-  "DiscoveryChannel.us@East": 42,
-  "DiscoveryChannelLatinAmerica.us@Brazil": 70,
-  "DiscoveryHomeHealthLatinAmerica.mx@Panregional": 45,
+  "DesignatedSurvivor.us@SD": 43,
+  "DestinationAmerica.us@SD": 74,
+  "Digital15.do@SD": 28,
+  "DiscoveryChannel.us@East": 43,
+  "DiscoveryChannelLatinAmerica.us@Brazil": 85,
+  "DiscoveryHomeHealthLatinAmerica.mx@Panregional": 41,
   "DiscoveryKidsLatinAmerica.us@Brazil": 190,
-  "DiscoveryScienceLatinAmerica.us@Brazil": 53,
-  "DiscoveryTheater.br@SD": 53,
-  "DiscoveryTheaterLatinAmerica.us@SD": 104,
-  "DiscoveryTurboLatinAmerica.us@Brazil": 89,
-  "DiscoveryWorld.us@Brazil": 92,
-  "DisneyChannelLatinAmerica.ar@Center": 157,
+  "DiscoveryScienceLatinAmerica.us@Brazil": 54,
+  "DiscoveryTheaterLatinAmerica.us@SD": 100,
+  "DiscoveryTurboLatinAmerica.us@Brazil": 91,
+  "DiscoveryWorld.us@Brazil": 94,
+  "DisneyChannelLatinAmerica.ar@Center": 165,
   "DisneyJrLatinAmerica.ar@North": 69,
-  "DistritoComedia.mx@SD": 35,
-  "DoctorWhoClassic.us@US": 55,
+  "DistritoComedia.mx@SD": 36,
+  "DoctorWhoClassic.us@US": 57,
   "DocumentaryPlus.us@US": 26,
-  "DogWhisperer.us@UK": 37,
-  "DogtheBountyHunter.us@UK": 53,
-  "DontTellTheBride.uk@SD": 37,
-  "DuckDynasty.us@UK": 57,
-  "E.us@East": 53,
-  "ESNETV.us@SD": 52,
-  "ESPN4LatinAmerica.us@South": 33,
-  "EbonyTVbyLionsgate.us@SD": 48,
+  "DogWhisperer.us@UK": 36,
+  "DogtheBountyHunter.us@UK": 48,
+  "DontTellTheBride.uk@SD": 36,
+  "DuckDynasty.us@UK": 54,
+  "E.us@East": 38,
+  "ESNETV.us@SD": 57,
+  "ESPN4LatinAmerica.us@South": 25,
+  "EbonyTVbyLionsgate.us@SD": 38,
   "EcuadorTV.ec@SD": 41,
-  "ElTrece.ar@SD": 47,
-  "ElTreceInternacionalLatinAmerica.ar@SD": 24,
-  "ElectricNow.us@SD": 32,
+  "ElTrece.ar@SD": 38,
+  "ElTreceInternacionalLatinAmerica.ar@SD": 18,
+  "ElectricNow.us@SD": 35,
   "Enlace.cr@SD": 69,
-  "EntertainmentTonight.us@SD": 50,
+  "EntertainmentTonight.us@SD": 41,
   "EstrellaGames.us@SD": 36,
-  "EstrellaNews.us@SD": 15,
-  "EstrellaTV.us@SD": 69,
-  "Eurochannel.uk@SD": 51,
-  "EuronewsGerman.fr@SD": 193,
-  "EuronewsPortuguese.fr@SD": 153,
-  "EuronewsSpanish.fr@SD": 182,
-  "EuropaEuropa.ar@SD": 46,
-  "F1Channel.ie@US": 15,
-  "FBIFiles.us@UK": 61,
+  "EstrellaNews.us@SD": 20,
+  "EstrellaTV.us@SD": 72,
+  "Eurochannel.uk@SD": 54,
+  "EuronewsGerman.fr@SD": 213,
+  "EuronewsPortuguese.fr@SD": 162,
+  "EuronewsSpanish.fr@SD": 185,
+  "EuropaEuropa.ar@SD": 38,
+  "F1Channel.ie@US": 23,
+  "FBIFiles.us@UK": 62,
   "FIFAPlus.uk@English": 17,
   "FREEDOM.ua@SD": 8,
-  "FUTV.cr@SD": 39,
+  "FUTV.cr@SD": 31,
   "FXLatinAmerica.us@Panregional": 23,
-  "FXX.us@East": 76,
-  "FailArmy.us@Brazil": 48,
+  "FXX.us@East": 83,
+  "FailArmy.us@Brazil": 49,
   "FamilyTies.us@SD": 53,
-  "Farscape.us@SD": 67,
-  "FashionTV.br@SD": 151,
-  "FastTV.us@SD": 35,
+  "Farscape.us@SD": 71,
+  "FastTV.us@SD": 34,
   "FightNetwork.ca@SD": 32,
-  "FilmArts.ar@Panregional": 41,
-  "FilmRiseAnime.us@SD": 57,
-  "FishTV.br@SD": 38,
-  "FlicksofFury.us@SD": 18,
-  "FoodNetwork.us@East": 61,
-  "FoodNetworkEMEA.us@SD": 40,
-  "FoodNetworkLatinAmerica.us@Brazil": 84,
+  "FilmArts.ar@Panregional": 39,
+  "FilmRiseAnime.us@SD": 60,
+  "FishTV.br@SD": 65,
+  "FlicksofFury.us@SD": 16,
+  "FoodNetwork.us@East": 52,
+  "FoodNetworkEMEA.us@SD": 50,
+  "FoodNetworkLatinAmerica.us@Brazil": 86,
   "ForensicFiles.us@SD": 126,
-  "ForeverKids.us@SD": 59,
-  "FoxBusinessNetwork.us@SD": 56,
-  "FoxDeportes.us@SD": 39,
-  "FoxNewsChannel.us@SD": 51,
-  "FoxSports1.us@HD": 29,
-  "France2.fr@SD": 52,
-  "France4.fr@SD": 49,
-  "France5.fr@SD": 47,
+  "ForeverKids.us@SD": 57,
+  "FoxBusinessNetwork.us@SD": 61,
+  "FoxDeportes.us@SD": 36,
+  "FoxNewsChannel.us@SD": 52,
+  "FoxSports1.us@HD": 30,
+  "France2.fr@SD": 51,
+  "France4.fr@SD": 52,
+  "France5.fr@SD": 46,
   "Franceinfo.fr@SD": 6,
-  "FunBox.cl@SD": 68,
-  "FunnyAF.us@SD": 81,
-  "Fuse.us@East": 62,
-  "GaliciaTVAmerica.es@SD": 36,
-  "GaliciaTVEuropa.es@SD": 42,
+  "FunBox.cl@SD": 116,
+  "FunnyAF.us@SD": 85,
+  "Fuse.us@East": 65,
+  "GaliciaTVAmerica.es@SD": 48,
+  "GaliciaTVEuropa.es@SD": 46,
   "GalxyTV.us@SD": 2,
-  "Gamavision.ec@SD": 38,
-  "GameShowCentral.us@SD": 131,
-  "GameShowNetwork.us@East": 74,
-  "GarageTVLatinAmerica.ar@SD": 75,
+  "Gamavision.ec@SD": 34,
+  "GameShowCentral.us@SD": 138,
+  "GameShowNetwork.us@East": 76,
+  "Gametoon.nl@SD": 8,
+  "GarageTVLatinAmerica.ar@SD": 72,
   "GarfieldandFriends.us@US": 54,
   "Getfactual.us@UK": 36,
-  "GhostHunters.us@UK": 98,
-  "GirlfriendsFilms.us@SD": 59,
-  "GlobalTV.pe@SD": 25,
-  "GloboNews.br@SD": 60,
-  "Golden.mx@Panregional": 45,
-  "GoldenEdge.mx@Panregional": 23,
-  "GoldenPlus.mx@SD": 23,
-  "GolfChannelLatinAmerica.us@SD": 33,
+  "GhostHunters.us@UK": 100,
+  "GirlfriendsFilms.us@SD": 61,
+  "GlobalTV.pe@SD": 22,
+  "GloboNews.br@SD": 81,
+  "Golden.mx@Panregional": 49,
+  "GoldenEdge.mx@Panregional": 22,
+  "GoldenPlus.mx@SD": 24,
+  "GolfChannelLatinAmerica.us@SD": 35,
   "GordonRamsaysHellsKitchen.us@SD": 30,
-  "GravitasMovies.us@SD": 18,
-  "GritXtra.us@SD": 35,
+  "GravitasMovies.us@SD": 22,
+  "GritXtra.us@SD": 25,
   "GrjngoWesternMovies.de@SD": 21,
-  "Guatevision.gt@SD": 81,
-  "Gunsmoke.us@SD": 53,
-  "HBCUGOSports.us@SD": 26,
-  "HBO2.br@SD": 45,
-  "HBOFamily.br@SD": 48,
-  "HBOMundi.br@SD": 24,
-  "HBOPlus.br@SD": 42,
-  "HBOPlusLatinAmerica.us@SD": 43,
-  "HBOPop.br@SD": 25,
-  "HBOPopLatinAmerica.us@SD": 50,
-  "HBOSignature.br@SD": 62,
-  "HBOSignatureLatinAmerica.us@SD": 67,
-  "HBOXtremeLatinAmerica.us@SD": 45,
-  "HGTVLatinAmerica.us@Brazil": 76,
-  "HLN.us@SD": 92,
+  "Guatevision.gt@SD": 85,
+  "Gunsmoke.us@SD": 52,
+  "HBCUGOSports.us@SD": 34,
+  "HBOPlusLatinAmerica.us@SD": 50,
+  "HBOPopLatinAmerica.us@SD": 49,
+  "HBOSignatureLatinAmerica.us@SD": 64,
+  "HBOXtremeLatinAmerica.us@SD": 47,
+  "HGTVLatinAmerica.us@Brazil": 78,
+  "HLN.us@SD": 87,
   "HSN.us@East": 30,
-  "HallmarkMoviesMore.us@SD": 38,
-  "Heartland.us@Eastern": 42,
-  "HellsKitchen.us@UK": 30,
+  "HTV.us@SD": 19,
+  "HallmarkMoviesMore.us@SD": 43,
+  "Heartland.us@Eastern": 44,
+  "HellsKitchen.us@UK": 31,
   "HiYAH.us@SD": 18,
-  "HighwaytoHeaven.us@UK": 64,
-  "History.br@SD": 55,
+  "HighwaytoHeaven.us@UK": 62,
+  "History.br@SD": 54,
   "History.us@East": 42,
   "History2LatinAmerica.us@Brazil": 56,
-  "HistoryHit.uk@SD": 36,
-  "HistoryLatinAmerica.us@Panregional": 50,
-  "HolaTVLatinAmerica.us@SD": 62,
-  "HomeMadeNation.us@SD": 42,
-  "Homeful.ca@US": 41,
+  "HistoryHit.uk@SD": 38,
+  "HistoryLatinAmerica.us@Panregional": 52,
+  "HolaTVLatinAmerica.us@SD": 27,
+  "HomeMadeNation.us@SD": 43,
+  "Homeful.ca@US": 60,
   "HomesUnderHammer.us@UK": 23,
-  "IFC.us@East": 21,
-  "IONTV.us@East": 40,
+  "IFC.us@East": 34,
+  "IONTV.us@East": 34,
   "IcePilots.us@Germany": 30,
-  "ImpossibleQuizShow.us@SD": 42,
-  "InWonder.nl@SD": 52,
-  "InsideCrime.us@UK": 30,
+  "ImpossibleQuizShow.us@SD": 44,
+  "InWonder.nl@SD": 53,
+  "InsideCrime.us@UK": 28,
   "Investiga.us@LatAm": 25,
-  "InvestigationDiscovery.br@SD": 61,
   "InvestigationDiscovery.us@East": 43,
-  "InvestigationDiscoveryEurope.us@SD": 40,
-  "InvestigationDiscoveryLatinAmerica.us@Panregional": 71,
-  "InvestigationbyPlutoTV.de@FR": 28,
-  "IronChef.us@US": 42,
-  "JerseyShore.us@SD": 30,
-  "Journy.us@SD": 72,
-  "JovemPanNews.br@SD": 27,
-  "JudgeFaith.us@SD": 95,
-  "JudgeNosey.us@US": 30,
-  "JustforLaughsGags.us@SD": 71,
+  "InvestigationDiscoveryEurope.us@SD": 34,
+  "InvestigationDiscoveryLatinAmerica.us@Panregional": 102,
+  "InvestigationbyPlutoTV.de@FR": 30,
+  "IronChef.us@US": 43,
+  "JerseyShore.us@SD": 29,
+  "Journy.us@SD": 80,
+  "JovemPanNews.br@SD": 26,
+  "JudgeFaith.us@SD": 96,
+  "JudgeNosey.us@US": 51,
+  "JustforLaughsGags.us@SD": 72,
   "KNXVTV611.us@HD": 2,
-  "KartoonChannel.us@SD": 54,
+  "KartoonChannel.us@SD": 57,
   "KevinHartsLOLNetwork.us@SD": 27,
   "KidsFlix.us@SD": 28,
-  "KuriakosTV.pt@SD": 50,
-  "LEGOKidsTV.us@SD": 58,
+  "KuriakosTV.pt@SD": 47,
+  "LEGOKidsTV.us@SD": 60,
   "LaRed.cl@SD": 15,
-  "LaTele.pe@SD": 47,
-  "LasEstrellasLatinAmerica.mx@SD": 66,
-  "Latele.py@SD": 39,
-  "Latina.pe@SD": 52,
-  "LawCrime.us@SD": 43,
-  "LifetimeLatinAmerica.us@Brazil": 59,
+  "LaTele.pe@SD": 46,
+  "LasEstrellasLatinAmerica.mx@SD": 55,
+  "Latele.py@SD": 35,
+  "Latina.pe@SD": 49,
+  "LawCrime.us@SD": 49,
+  "LifetimeLatinAmerica.us@Brazil": 39,
   "LifetimeMovies.us@East": 25,
-  "LittleStarsUniverse.us@SD": 54,
+  "LittleStarsUniverse.us@SD": 52,
   "LiveNOWfromFOX.us@SD": 12,
-  "LogoPlutoTV.us@SD": 29,
-  "LoveHipHop.us@SD": 30,
-  "LovePets.ca@US": 52,
-  "LoveThyNeighbor.us@SD": 85,
-  "M6.fr@HD": 37,
-  "MC.mx@SD": 23,
+  "LogoPlutoTV.us@SD": 31,
+  "LosAsesinatosdeMidsomer.us@Spain": 21,
+  "LoveHipHop.us@SD": 29,
+  "LovePets.ca@US": 54,
+  "LoveThyNeighbor.us@SD": 88,
+  "M6.fr@HD": 41,
+  "MC.mx@SD": 24,
   "MCMTop.fr@SD": 16,
-  "MLB.us@SD": 19,
-  "MST3K.us@US": 36,
-  "MTV.us@East": 57,
-  "MTVLatinAmerica.us@Panregional": 148,
+  "MLB.us@SD": 22,
+  "MST3K.us@US": 39,
+  "MTV.us@East": 67,
+  "MTVLatinAmerica.us@Panregional": 139,
   "MTVPlutoTV.us@BR": 34,
   "MTVenEspanol.us@SD": 21,
-  "MariaVision.mx@SD": 74,
-  "MasterChef.us@Brazil": 14,
-  "MaverickBlackCinema.us@SD": 19,
-  "Mega.cl@SD": 52,
-  "MegavisionCanal19.sv@SD": 31,
-  "MegavisionCanal21.sv@SD": 75,
-  "MexiquenseTV.mx@SD": 40,
-  "MidnightPulp.us@SD": 19,
-  "MidsomerMurders.us@SD": 36,
-  "MilenioTelevision.mx@SD": 90,
-  "Misteriossinresolver.us@SD": 22,
-  "MonsterJam.us@SD": 33,
-  "MoreTVDrama.us@SD": 30,
-  "MoreTVSitcoms.us@SD": 53,
-  "MostHaunted.uk@UK": 26,
-  "Motorvision.de@SD": 155,
+  "MariaVision.mx@SD": 68,
+  "MasterChef.us@Brazil": 15,
+  "MaverickBlackCinema.us@SD": 22,
+  "Mega.cl@SD": 43,
+  "MegavisionCanal19.sv@SD": 36,
+  "MegavisionCanal21.sv@SD": 53,
+  "MexiquenseTV.mx@SD": 42,
+  "MidnightPulp.us@SD": 18,
+  "MidsomerMurders.us@SD": 38,
+  "MilenioTelevision.mx@SD": 83,
+  "Misteriossinresolver.us@SD": 21,
+  "MonsterJam.us@SD": 28,
+  "MoreTVDrama.us@SD": 25,
+  "MoreTVSitcoms.us@SD": 52,
+  "MostHaunted.uk@UK": 30,
+  "Motorvision.de@SD": 156,
   "Moviedome.us@Germany": 17,
-  "MrBeanAnimated.uk@English": 3,
-  "MultiPremier.mx@SD": 26,
-  "MusicBoxBrazil.br@SD": 111,
-  "MyTimeMovieNetworkEast.us@SD": 23,
-  "MyZenTV.fr@SD": 48,
-  "Mythbusters.us@UK": 87,
-  "N24Doku.de@SD": 27,
-  "NBATV.us@SD": 49,
-  "NBC.us@East": 41,
-  "NBCComedyVault.us@SD": 92,
-  "NBCNewsNOW.us@SD": 38,
-  "NBCSportsNOW.us@SD": 18,
-  "NETTV.ar@SD": 30,
+  "MrBeanAnimated.uk@English": 2,
+  "MultiPremier.mx@SD": 24,
+  "MyTimeMovieNetworkEast.us@SD": 21,
+  "MyZenTV.fr@SD": 47,
+  "Mythbusters.us@UK": 95,
+  "N24Doku.de@SD": 24,
+  "NBATV.us@SD": 51,
+  "NBC.us@East": 36,
+  "NBCComedyVault.us@SD": 93,
+  "NBCNewsNOW.us@SD": 33,
+  "NBCSportsNOW.us@SD": 26,
+  "NETTV.ar@SD": 32,
   "NEWKMOVIES.us@SD": 19,
-  "NEWKPOP.us@SD": 24,
-  "NFLChannel.us@SD": 24,
-  "NHKWorldPremium.jp@SD": 104,
-  "NHLNetwork.us@SD": 51,
-  "NPY.py@SD": 29,
-  "NTN24.co@SD": 46,
-  "Naruto.us@Brazil": 54,
-  "NashBridges.us@SD": 40,
-  "NationalGeographic.mx@SD": 42,
-  "NationalGeographic.us@East": 47,
-  "NationalGeographicLatinAmerica.us@Panregional": 48,
-  "NauticalChannel.it@SD": 66,
+  "NEWKPOP.us@SD": 25,
+  "NFLChannel.us@SD": 18,
+  "NHKWorldPremium.jp@SD": 94,
+  "NHLNetwork.us@SD": 49,
+  "NPY.py@SD": 30,
+  "NTN24.co@SD": 48,
+  "Naruto.us@Brazil": 58,
+  "NashBridges.us@SD": 41,
+  "NationalGeographic.mx@SD": 40,
+  "NationalGeographic.us@East": 48,
+  "NationalGeographicLatinAmerica.us@Panregional": 42,
+  "NationalGeographicWild.us@East": 47,
+  "NauticalChannel.it@SD": 70,
   "News12NewYork.us@SD": 74,
-  "NewsmaxTV.us@SD": 39,
-  "NickJr.us@East": 86,
-  "NickJrPlutoTV.us@CA": 53,
+  "NewsmaxTV.us@SD": 43,
+  "NickJr.us@East": 76,
+  "NickJrPlutoTV.us@CA": 50,
   "NickelodeonLatinAmerica.us@Panregional": 113,
-  "NickelodeonPlutoTV.us@SD": 62,
+  "NickelodeonPlutoTV.us@SD": 61,
   "NinjaKidzTV.us@SD": 2,
-  "NoticiasRCN.co@SD": 34,
-  "Now90s00s.uk@Poland": 50,
-  "OEncantadordeCaes.us@Brazil": 34,
-  "OReinoInfantil.us@Brazil": 49,
-  "OWN.us@East": 44,
-  "OnTheCase.us@UK": 30,
-  "OuterSphere.us@SD": 21,
-  "OutsideTV.us@SD": 41,
+  "NoticiasRCN.co@SD": 36,
+  "Now90s00s.uk@Poland": 49,
+  "OEncantadordeCaes.us@Brazil": 30,
+  "OReinoInfantil.us@Brazil": 47,
+  "OWN.us@East": 46,
+  "OnTheCase.us@UK": 29,
+  "OuterSphere.us@SD": 20,
+  "OutsideTV.us@SD": 40,
   "PBRRidePass.us@SD": 19,
-  "PBS.us@East": 62,
-  "PBSAntiquesRoadshow.us@SD": 113,
-  "PBSNature.us@SD": 60,
+  "PBS.us@East": 63,
+  "PBSAntiquesRoadshow.us@SD": 69,
+  "PBSNature.us@SD": 62,
   "PBSRetro.us@SD": 71,
-  "PBSTravel.us@SD": 57,
-  "PFLMMA.us@SD": 15,
-  "PGATour.us@SD": 35,
-  "PROTVInternational.ro@SD": 40,
-  "PanamericanaTV.pe@SD": 59,
+  "PBSTravel.us@SD": 48,
+  "PFLMMA.us@SD": 35,
+  "PGATour.us@SD": 24,
+  "PROTVInternational.ro@SD": 43,
+  "PanamericanaTV.pe@SD": 63,
   "Panico.mx@SD": 26,
-  "ParaguayTV.py@SD": 32,
-  "ParamountMovieChannel.us@SD": 15,
-  "ParamountNetwork.us@East": 30,
-  "ParamountPlusPicks.us@SD": 37,
-  "ParanormalState.us@UK": 54,
+  "ParaguayTV.py@SD": 33,
+  "ParamountMovieChannel.us@SD": 14,
+  "ParamountNetwork.us@East": 22,
+  "ParamountPlusPicks.us@SD": 43,
+  "ParanormalState.us@UK": 56,
   "Paravision.py@SD": 35,
-  "PlutoTV90sClassics.de@FR": 59,
-  "PlutoTVALaMexicana.us@LatAm": 18,
-  "PlutoTVANIMEGO.de@FR": 57,
+  "PlutoTV90sClassics.de@FR": 61,
+  "PlutoTVALaMexicana.us@LatAm": 17,
+  "PlutoTVANIMEGO.de@FR": 60,
   "PlutoTVAction.us@US": 14,
   "PlutoTVActionMovies.us@CA": 15,
   "PlutoTVAdultAnimation.de@DACH": 58,
-  "PlutoTVAdventure.us@CA": 44,
+  "PlutoTVAdventure.us@CA": 52,
   "PlutoTVAlbertoSordi.de@IT": 16,
-  "PlutoTVAlienInvasion.se@DK": 27,
-  "PlutoTVAliens.us@BR": 30,
-  "PlutoTVAmoryMentiras.us@LatAm": 26,
-  "PlutoTVAnimais.us@BR": 29,
+  "PlutoTVAlienInvasion.se@DK": 28,
+  "PlutoTVAliens.us@BR": 31,
+  "PlutoTVAmoryMentiras.us@LatAm": 31,
+  "PlutoTVAnimais.us@BR": 25,
   "PlutoTVAnimales.de@ES": 27,
   "PlutoTVAnimals.de@DACH": 27,
-  "PlutoTVAnimaux.de@FR": 31,
-  "PlutoTVAnime.us@BR": 54,
-  "PlutoTVAnimeAcao.us@BR": 38,
-  "PlutoTVAnimeMovies.us@SD": 19,
-  "PlutoTVAventura.us@LatAm": 30,
-  "PlutoTVAventure.de@FR": 33,
+  "PlutoTVAnimaux.de@FR": 38,
+  "PlutoTVAnime.us@BR": 52,
+  "PlutoTVAnimeAcao.us@BR": 16,
+  "PlutoTVAnimeMovies.us@SD": 18,
+  "PlutoTVAventura.us@LatAm": 29,
+  "PlutoTVAventure.de@FR": 36,
   "PlutoTVBangBang.us@BR": 15,
-  "PlutoTVBrigadeCriminelle.de@FR": 19,
-  "PlutoTVBritischeSerien.de@DACH": 34,
-  "PlutoTVBudTerence.se@DK": 15,
-  "PlutoTVBuskis.se@SE": 15,
-  "PlutoTVCanalUOL.us@BR": 20,
-  "PlutoTVCars.us@CA": 42,
-  "PlutoTVCatastrofes.de@ES": 17,
+  "PlutoTVBrigadeCriminelle.de@FR": 17,
+  "PlutoTVBritischeSerien.de@DACH": 38,
+  "PlutoTVBudTerence.se@DK": 14,
+  "PlutoTVBuskis.se@SE": 12,
+  "PlutoTVCanalUOL.us@BR": 33,
+  "PlutoTVCars.us@CA": 41,
+  "PlutoTVCatastrofes.de@ES": 16,
   "PlutoTVChristmastuttolanno.de@IT": 18,
-  "PlutoTVCineAccion.us@LatAm": 28,
+  "PlutoTVCineAccion.us@LatAm": 26,
   "PlutoTVCineClasico.us@LatAm": 16,
-  "PlutoTVCineClassicos.us@BR": 14,
-  "PlutoTVCineComedia.de@ES": 17,
-  "PlutoTVCineComedia.us@BR": 15,
-  "PlutoTVCineComediaRomantica.us@BR": 15,
-  "PlutoTVCineCrime.us@BR": 15,
+  "PlutoTVCineClassicos.us@BR": 13,
+  "PlutoTVCineComedia.de@ES": 16,
+  "PlutoTVCineComedia.us@BR": 16,
+  "PlutoTVCineComediaRomantica.us@BR": 14,
+  "PlutoTVCineCrime.us@BR": 14,
   "PlutoTVCineCrimen.us@LatAm": 14,
-  "PlutoTVCineDrama.us@BR": 14,
+  "PlutoTVCineDrama.us@BR": 12,
   "PlutoTVCineEstelar.us@LatAm": 29,
-  "PlutoTVCineFamilia.us@BR": 16,
-  "PlutoTVCineInspiracao.us@BR": 15,
+  "PlutoTVCineFamilia.us@BR": 15,
+  "PlutoTVCineInspiracao.us@BR": 14,
   "PlutoTVCineInspirador.us@LatAm": 18,
-  "PlutoTVCineRomance.us@BR": 15,
+  "PlutoTVCineRomance.us@BR": 14,
   "PlutoTVCineRomantico.de@ES": 15,
   "PlutoTVCineSucessos.us@BR": 14,
-  "PlutoTVCineSuspenso.us@LatAm": 15,
-  "PlutoTVCinedeautor.de@ES": 13,
+  "PlutoTVCineSuspenso.us@LatAm": 16,
+  "PlutoTVCinedeautor.de@ES": 14,
   "PlutoTVCinemaItaliano.de@IT": 17,
-  "PlutoTVCinemaOrientale.de@IT": 18,
-  "PlutoTVClassicTVVariety.us@CA": 36,
-  "PlutoTVCocina.de@ES": 44,
-  "PlutoTVComediamadeinSpain.de@ES": 56,
-  "PlutoTVComedie.de@FR": 49,
-  "PlutoTVComediesCultes.de@FR": 16,
-  "PlutoTVComedy.us@CA": 57,
-  "PlutoTVComedyMovies.us@CA": 14,
-  "PlutoTVCompetencias.us@LatAm": 59,
-  "PlutoTVCompetition.us@SD": 36,
-  "PlutoTVCozinha.us@BR": 32,
-  "PlutoTVCrime.de@DACH": 28,
+  "PlutoTVCinemaOrientale.de@IT": 17,
+  "PlutoTVClassicTVVariety.us@CA": 35,
+  "PlutoTVCocina.de@ES": 43,
+  "PlutoTVComediamadeinSpain.de@ES": 47,
+  "PlutoTVComedie.de@FR": 48,
+  "PlutoTVComediesCultes.de@FR": 17,
+  "PlutoTVComedy.us@CA": 58,
+  "PlutoTVComedyMovies.us@CA": 15,
+  "PlutoTVCompetencias.us@LatAm": 58,
+  "PlutoTVCompetition.us@SD": 35,
+  "PlutoTVCozinha.us@BR": 36,
+  "PlutoTVCrime.de@DACH": 27,
   "PlutoTVCrimeDrama.us@CA": 30,
-  "PlutoTVCrimeMovies.us@SD": 15,
-  "PlutoTVCucina.de@IT": 25,
-  "PlutoTVCuisine.de@FR": 48,
+  "PlutoTVCrimeMovies.us@SD": 14,
+  "PlutoTVCucina.de@IT": 24,
+  "PlutoTVCuisine.de@FR": 47,
   "PlutoTVCultFilms.us@US": 16,
   "PlutoTVDanskeklassikere.se@DK": 16,
-  "PlutoTVDating.de@FR": 50,
+  "PlutoTVDating.de@FR": 49,
   "PlutoTVDeportes.us@LatAm": 14,
-  "PlutoTVDesenhosClassicos.us@BR": 54,
-  "PlutoTVDeutscheComedy.de@DACH": 28,
+  "PlutoTVDesenhosClassicos.us@BR": 53,
+  "PlutoTVDeutscheComedy.de@DACH": 25,
   "PlutoTVDiseno.de@ES": 26,
-  "PlutoTVDocumentales.us@LatAm": 28,
-  "PlutoTVDocumentari.de@IT": 30,
-  "PlutoTVDokumentar.se@DK": 29,
+  "PlutoTVDocumentales.us@LatAm": 27,
+  "PlutoTVDocumentari.de@IT": 25,
+  "PlutoTVDokumentar.se@DK": 24,
   "PlutoTVDrama.us@US": 15,
-  "PlutoTVDramaMovies.us@CA": 14,
-  "PlutoTVDramasCoreanos.us@LatAm": 27,
-  "PlutoTVDramasCoreanosTeen.us@LatAm": 23,
-  "PlutoTVESports.us@LatAm": 109,
-  "PlutoTVElReinoInfantil.us@SD": 37,
-  "PlutoTVEsportes.us@BR": 26,
+  "PlutoTVDramaMovies.us@CA": 12,
+  "PlutoTVDramasCoreanos.us@LatAm": 22,
+  "PlutoTVDramasCoreanosTeen.us@LatAm": 21,
+  "PlutoTVESports.us@LatAm": 101,
+  "PlutoTVElReinoInfantil.us@SD": 39,
+  "PlutoTVEsportes.us@BR": 31,
   "PlutoTVEstilodeVida.us@LatAm": 29,
-  "PlutoTVExplore.de@DACH": 28,
+  "PlutoTVExplore.de@DACH": 24,
   "PlutoTVFBI.us@CA": 31,
-  "PlutoTVFantastic.us@SD": 14,
-  "PlutoTVFiccaoCientifica.us@BR": 17,
-  "PlutoTVFilm.de@IT": 15,
-  "PlutoTVFilm.se@DK": 15,
-  "PlutoTVFilmAzione.de@IT": 15,
+  "PlutoTVFantastic.us@SD": 16,
+  "PlutoTVFiccaoCientifica.us@BR": 15,
+  "PlutoTVFilm.de@IT": 14,
+  "PlutoTVFilm.se@DK": 14,
+  "PlutoTVFilmAzione.de@IT": 16,
   "PlutoTVFilmCommedia.de@IT": 16,
   "PlutoTVFilmRomantici.de@IT": 17,
-  "PlutoTVFilmStorici.de@IT": 15,
-  "PlutoTVFilmThriller.de@IT": 16,
-  "PlutoTVFilmesAcao.us@BR": 15,
-  "PlutoTVFilmesAventura.us@BR": 15,
+  "PlutoTVFilmStorici.de@IT": 16,
+  "PlutoTVFilmThriller.de@IT": 15,
+  "PlutoTVFilmesAcao.us@BR": 14,
+  "PlutoTVFilmesAventura.us@BR": 14,
   "PlutoTVFilmesNacionais.us@BR": 15,
-  "PlutoTVFilmesdeLuta.us@BR": 15,
-  "PlutoTVFishing.se@DK": 53,
-  "PlutoTVFood.de@DACH": 34,
+  "PlutoTVFilmesdeLuta.us@BR": 14,
+  "PlutoTVFishing.se@DK": 52,
+  "PlutoTVFood.de@DACH": 37,
   "PlutoTVFrenchCollection.de@FR": 23,
-  "PlutoTVGameShows.us@SD": 47,
-  "PlutoTVGasolina.de@ES": 51,
-  "PlutoTVGoreSlasher.de@ES": 47,
-  "PlutoTVHandboldHighlights.se@DK": 14,
-  "PlutoTVHandboldLive.se@DK": 50,
-  "PlutoTVHandbollHighlights.se@SE": 15,
-  "PlutoTVHandbollLive.se@SE": 50,
+  "PlutoTVGameShows.us@SD": 54,
+  "PlutoTVGasolina.de@ES": 53,
+  "PlutoTVGoreSlasher.de@ES": 42,
+  "PlutoTVHandboldHighlights.se@DK": 15,
+  "PlutoTVHandboldLive.se@DK": 51,
+  "PlutoTVHandbollHighlights.se@SE": 16,
+  "PlutoTVHandbollLive.se@SE": 51,
   "PlutoTVHarlequin.se@DK": 16,
-  "PlutoTVHistoire.de@FR": 34,
+  "PlutoTVHistoire.de@FR": 29,
   "PlutoTVHistoria.de@ES": 35,
-  "PlutoTVHistoria.us@BR": 29,
-  "PlutoTVHistory.us@US": 34,
-  "PlutoTVHometownDrama.us@SD": 30,
-  "PlutoTVHorror.us@CA": 19,
-  "PlutoTVHorrorSerien.de@DACH": 43,
-  "PlutoTVHumor.us@LatAm": 52,
-  "PlutoTVIcons.us@SD": 10,
-  "PlutoTVImpacto.de@ES": 55,
-  "PlutoTVInside.de@FR": 28,
+  "PlutoTVHistoria.us@BR": 34,
+  "PlutoTVHistory.us@US": 35,
+  "PlutoTVHometownDrama.us@SD": 29,
+  "PlutoTVHorror.us@CA": 17,
+  "PlutoTVHorrorSerien.de@DACH": 40,
+  "PlutoTVHumor.us@LatAm": 53,
+  "PlutoTVIcons.us@SD": 11,
+  "PlutoTVImpacto.de@ES": 53,
+  "PlutoTVInside.de@FR": 31,
   "PlutoTVInvasionAlien.de@ES": 22,
-  "PlutoTVInvestigacao.us@BR": 25,
-  "PlutoTVJohnWayne.se@DK": 13,
+  "PlutoTVInvestigacao.us@BR": 29,
+  "PlutoTVJohnWayne.se@DK": 14,
   "PlutoTVJunior.us@BR": 63,
-  "PlutoTVJuniorklubben.se@DK": 65,
-  "PlutoTVKDrama.de@ES": 22,
-  "PlutoTVKFOOD.us@BR": 30,
-  "PlutoTVKids.us@BR": 76,
-  "PlutoTVKidsClassics.de@ES": 50,
-  "PlutoTVKidsClub.us@BR": 52,
-  "PlutoTVKlassisketegnefilm.se@DK": 50,
-  "PlutoTVKlassisketegnefilmer.se@NO": 50,
+  "PlutoTVJuniorklubben.se@DK": 64,
+  "PlutoTVKDrama.de@ES": 23,
+  "PlutoTVKFOOD.us@BR": 29,
+  "PlutoTVKids.us@BR": 75,
+  "PlutoTVKidsClassics.de@ES": 49,
+  "PlutoTVKidsClub.us@BR": 51,
+  "PlutoTVKlassisketegnefilm.se@DK": 49,
+  "PlutoTVKlassisketegnefilmer.se@NO": 51,
   "PlutoTVKomedi.se@SE": 16,
-  "PlutoTVKomedie.se@NO": 15,
-  "PlutoTVKultComedies.de@DACH": 16,
-  "PlutoTVKultfilm.se@DK": 14,
+  "PlutoTVKomedie.se@NO": 16,
+  "PlutoTVKultComedies.de@DACH": 15,
+  "PlutoTVKultfilm.se@DK": 15,
   "PlutoTVKultfilme.de@DACH": 14,
   "PlutoTVKultfilmer.se@NO": 16,
   "PlutoTVLegamiLetali.de@IT": 18,
   "PlutoTVLives.us@US": 22,
-  "PlutoTVMilitary.us@SD": 18,
-  "PlutoTVMisterios.us@BR": 34,
-  "PlutoTVMotor.de@ES": 32,
+  "PlutoTVMilitary.us@SD": 24,
+  "PlutoTVMisterios.us@BR": 35,
+  "PlutoTVMotor.de@ES": 31,
   "PlutoTVMotor.se@DK": 35,
   "PlutoTVMovies.de@DACH": 15,
   "PlutoTVMystery.de@DACH": 28,
-  "PlutoTVNatura.de@IT": 42,
-  "PlutoTVNaturaleza.us@LatAm": 27,
-  "PlutoTVNature.de@DACH": 29,
-  "PlutoTVNatureza.us@BR": 25,
-  "PlutoTVNegocioFechado.us@BR": 58,
+  "PlutoTVNatura.de@IT": 49,
+  "PlutoTVNaturaleza.us@LatAm": 26,
+  "PlutoTVNature.de@DACH": 32,
+  "PlutoTVNatureza.us@BR": 27,
+  "PlutoTVNegocioFechado.us@BR": 57,
   "PlutoTVNetmovies.us@BR": 16,
-  "PlutoTVNottidiPassione.de@IT": 26,
-  "PlutoTVNovelas.us@BR": 28,
+  "PlutoTVNottidiPassione.de@IT": 24,
+  "PlutoTVNovelas.us@BR": 29,
   "PlutoTVNovelasdeMexico.us@LatAm": 30,
-  "PlutoTVNovelasdeOtrosContinentes.us@LatAm": 27,
-  "PlutoTVNovelasdeVenezuela.us@LatAm": 29,
+  "PlutoTVNovelasdeOtrosContinentes.us@LatAm": 28,
+  "PlutoTVNovelasdeVenezuela.us@LatAm": 30,
   "PlutoTVNuestroCine.us@LatAm": 15,
   "PlutoTVOvernaturlig.se@NO": 36,
-  "PlutoTVPaisagensporStingray.us@BR": 27,
-  "PlutoTVParanormal.us@CA": 37,
-  "PlutoTVPeleas.us@LatAm": 16,
-  "PlutoTVPolar.de@FR": 33,
-  "PlutoTVPolicial.us@BR": 37,
-  "PlutoTVPolizeiserien.de@DACH": 23,
-  "PlutoTVPsycho.de@ES": 18,
-  "PlutoTVReaction.us@SD": 10,
-  "PlutoTVRealLife.de@IT": 39,
-  "PlutoTVReality.us@CA": 30,
-  "PlutoTVRecordNews.us@BR": 29,
-  "PlutoTVRetro.us@BR": 41,
+  "PlutoTVPaisagensporStingray.us@BR": 26,
+  "PlutoTVParanormal.us@CA": 29,
+  "PlutoTVPeleas.us@LatAm": 17,
+  "PlutoTVPolar.de@FR": 30,
+  "PlutoTVPolicial.us@BR": 38,
+  "PlutoTVPolizeiserien.de@DACH": 24,
+  "PlutoTVPsycho.de@ES": 17,
+  "PlutoTVReaction.us@SD": 11,
+  "PlutoTVRealLife.de@IT": 48,
+  "PlutoTVReality.us@CA": 31,
+  "PlutoTVRecordNews.us@BR": 27,
+  "PlutoTVRetro.us@BR": 39,
   "PlutoTVRetroActionMovies.us@CA": 14,
-  "PlutoTVRetroCrimeAction.us@CA": 27,
-  "PlutoTVRetroCrimeDrama.us@CA": 25,
+  "PlutoTVRetroCrimeAction.us@CA": 28,
+  "PlutoTVRetroCrimeDrama.us@CA": 26,
   "PlutoTVRetroKid.us@CA": 48,
-  "PlutoTVRetroToons.de@FR": 60,
+  "PlutoTVRetroToons.de@FR": 55,
   "PlutoTVRomance.us@US": 11,
-  "PlutoTVRomantik.se@DK": 17,
-  "PlutoTVRomantikk.se@NO": 16,
-  "PlutoTVScherzierisate.de@IT": 48,
-  "PlutoTVSciFi.us@CA": 31,
-  "PlutoTVScience.us@US": 26,
-  "PlutoTVSerie.de@DACH": 32,
-  "PlutoTVSerieCrime.de@IT": 26,
-  "PlutoTVSerieSciFi.de@IT": 31,
-  "PlutoTVSeries.us@LatAm": 30,
-  "PlutoTVSeriesAcao.us@BR": 30,
-  "PlutoTVSeriesComedia.us@BR": 50,
-  "PlutoTVSeriesCriminais.us@BR": 30,
-  "PlutoTVSeriesDrama.us@BR": 39,
-  "PlutoTVSeriesFantastiques.de@FR": 29,
+  "PlutoTVRomantik.se@DK": 16,
+  "PlutoTVRomantikk.se@NO": 18,
+  "PlutoTVScherzierisate.de@IT": 46,
+  "PlutoTVSciFi.us@CA": 30,
+  "PlutoTVScience.us@US": 27,
+  "PlutoTVSerie.de@DACH": 30,
+  "PlutoTVSerieCrime.de@IT": 25,
+  "PlutoTVSerieSciFi.de@IT": 30,
+  "PlutoTVSeries.us@LatAm": 29,
+  "PlutoTVSeriesAcao.us@BR": 29,
+  "PlutoTVSeriesComedia.us@BR": 58,
+  "PlutoTVSeriesCriminais.us@BR": 31,
+  "PlutoTVSeriesDrama.us@BR": 36,
+  "PlutoTVSeriesFantastiques.de@FR": 33,
   "PlutoTVSeriesLatinas.us@LatAm": 30,
-  "PlutoTVSeriesNovelescas.us@BR": 29,
-  "PlutoTVSeriesRetro.us@LatAm": 43,
-  "PlutoTVSeriesSciFi.us@BR": 31,
+  "PlutoTVSeriesNovelescas.us@BR": 30,
+  "PlutoTVSeriesRetro.us@LatAm": 28,
+  "PlutoTVSeriesSciFi.us@BR": 30,
   "PlutoTVSeriescriminales.de@ES": 29,
-  "PlutoTVSeriesdeAccion.us@LatAm": 28,
-  "PlutoTVSeriesdeComedia.us@LatAm": 48,
-  "PlutoTVSeriesdeCrimen.us@LatAm": 23,
-  "PlutoTVSeriesdeDrama.us@LatAm": 29,
-  "PlutoTVSeriesdeOtrosContinentes.us@LatAm": 21,
-  "PlutoTVSeriesdeSciFi.us@LatAm": 27,
-  "PlutoTVShore.de@IT": 40,
+  "PlutoTVSeriesdeAccion.us@LatAm": 31,
+  "PlutoTVSeriesdeComedia.us@LatAm": 51,
+  "PlutoTVSeriesdeCrimen.us@LatAm": 24,
+  "PlutoTVSeriesdeDrama.us@LatAm": 30,
+  "PlutoTVSeriesdeOtrosContinentes.us@LatAm": 22,
+  "PlutoTVSeriesdeSciFi.us@LatAm": 30,
+  "PlutoTVShore.de@IT": 44,
   "PlutoTVShowsporStingray.us@BR": 27,
-  "PlutoTVSitcoms.de@DACH": 48,
-  "PlutoTVSnooker900.se@DK": 11,
-  "PlutoTVSnooker900.us@CA": 11,
+  "PlutoTVSitcoms.de@DACH": 37,
+  "PlutoTVSnooker900.se@DK": 10,
+  "PlutoTVSnooker900.us@CA": 10,
   "PlutoTVSpace.de@DACH": 32,
-  "PlutoTVSpace.se@DK": 47,
-  "PlutoTVSport.de@IT": 52,
-  "PlutoTVSport.se@DK": 28,
-  "PlutoTVSpotlight.us@SD": 11,
-  "PlutoTVStaffPicks.us@SD": 12,
-  "PlutoTVStarTrek.de@DACH": 30,
-  "PlutoTVStarTrek.se@DK": 30,
-  "PlutoTVStarTrekAnimation.de@DACH": 54,
-  "PlutoTVStoria.de@IT": 25,
-  "PlutoTVSuperKids.de@FR": 94,
-  "PlutoTVTecknadeklassiker.se@SE": 50,
+  "PlutoTVSpace.se@DK": 45,
+  "PlutoTVSport.de@IT": 23,
+  "PlutoTVSport.se@DK": 29,
+  "PlutoTVSpotlight.us@SD": 12,
+  "PlutoTVStaffPicks.us@SD": 11,
+  "PlutoTVStarTrek.de@DACH": 31,
+  "PlutoTVStarTrek.se@DK": 36,
+  "PlutoTVStarTrekAnimation.de@DACH": 52,
+  "PlutoTVStoria.de@IT": 28,
+  "PlutoTVSuperKids.de@FR": 98,
+  "PlutoTVTecknadeklassiker.se@SE": 51,
   "PlutoTVTecknat.se@SE": 49,
-  "PlutoTVTeen.de@ES": 50,
-  "PlutoTVTegnefilm.se@DK": 50,
+  "PlutoTVTeen.de@ES": 49,
+  "PlutoTVTegnefilm.se@DK": 49,
   "PlutoTVTelenovelasClasicas.de@ES": 29,
   "PlutoTVTerror.us@SD": 13,
-  "PlutoTVTerrorTrash.us@BR": 17,
-  "PlutoTVTheTwilightZone.us@SD": 39,
-  "PlutoTVThrillers.us@US": 10,
+  "PlutoTVTerrorTrash.us@BR": 16,
+  "PlutoTVTheTwilightZone.us@SD": 38,
+  "PlutoTVThrillers.us@US": 11,
   "PlutoTVToons.de@FR": 49,
-  "PlutoTVToto.de@IT": 16,
-  "PlutoTVTrendingNow.us@SD": 10,
-  "PlutoTVTrueCrime.us@CA": 30,
-  "PlutoTVTurbo.us@BR": 46,
-  "PlutoTVUngdomsserier.se@DK": 50,
+  "PlutoTVToto.de@IT": 17,
+  "PlutoTVTrendingNow.us@SD": 9,
+  "PlutoTVTrueCrime.us@CA": 28,
+  "PlutoTVTurbo.us@BR": 35,
+  "PlutoTVUngdomsserier.se@DK": 49,
   "PlutoTVVarldskrigen.se@SE": 26,
-  "PlutoTVVelocidad.us@LatAm": 46,
-  "PlutoTVVerdenskrigene.se@DK": 26,
-  "PlutoTVViagens.us@BR": 37,
-  "PlutoTVViaggi.de@IT": 27,
-  "PlutoTVVidaReal.us@BR": 53,
+  "PlutoTVVelocidad.us@LatAm": 58,
+  "PlutoTVVerdenskrigene.se@DK": 25,
+  "PlutoTVViagens.us@BR": 38,
+  "PlutoTVViaggi.de@IT": 33,
+  "PlutoTVVidaReal.us@BR": 55,
   "PlutoTVWestern.de@DACH": 15,
-  "PlutoTVWesternSerien.de@DACH": 34,
+  "PlutoTVWesternSerien.de@DACH": 36,
   "PlutoTVWesterns.us@CA": 49,
   "PlutoTVWildWest.se@DK": 25,
-  "PlutoTVZombies.de@ES": 49,
-  "PodRadiopaPlutoTV.se@DK": 26,
+  "PlutoTVZombies.de@ES": 44,
+  "PodRadiopaPlutoTV.se@DK": 25,
   "PokerGo.us@US": 19,
-  "Portlandia.us@SD": 81,
-  "PortoCanal.pt@SD": 35,
+  "Portlandia.us@SD": 83,
+  "PortoCanal.pt@SD": 31,
   "PowerNationTV.us@SD": 44,
-  "PursuitUP.us@SD": 69,
-  "QVC.us@SD": 24,
-  "QVC2.us@SD": 24,
-  "RBATV.br@SD": 36,
-  "RCNNovelas.co@SD": 24,
-  "RTP1.pt@HD": 41,
-  "RTP2.pt@HD": 99,
-  "RTPAcores.pt@HD": 46,
-  "RTPAfrica.pt@SD": 57,
-  "RTPNoticias.pt@HD": 54,
-  "RTS.ec@SD": 39,
-  "RTenEspanol.ru@SD": 83,
-  "RacerSelect.us@SD": 44,
+  "PursuitUP.us@SD": 70,
+  "QVC.us@SD": 19,
+  "QVC2.us@SD": 23,
+  "RBATV.br@SD": 28,
+  "RCNNovelas.co@SD": 11,
+  "RTP1.pt@HD": 30,
+  "RTP2.pt@HD": 102,
+  "RTPAcores.pt@HD": 54,
+  "RTPAfrica.pt@SD": 55,
+  "RTPNoticias.pt@HD": 51,
+  "RTS.ec@SD": 38,
+  "RTenEspanol.ru@SD": 36,
+  "RacerSelect.us@SD": 39,
   "RaiStoria.it@SD": 9,
-  "RealMadridTV.es@SD": 15,
-  "RealWild.uk@SD": 37,
-  "Record.br@SD": 40,
-  "RecordNews.br@SD": 73,
-  "RecordTVSaoPaulo.br@SD": 33,
-  "RedeBrasil.br@SD": 73,
-  "RedeFamilia.br@SD": 12,
-  "RedeGospel.br@SD": 47,
-  "RedeMeioNorte.br@SD": 29,
-  "RedeMinas.br@SD": 48,
-  "RedeVida.br@SD": 96,
-  "Reelz.us@SD": 34,
-  "RetroCrush.us@SD": 63,
-  "RevryLatinX.us@SD": 11,
-  "RiffTrax.us@US": 14,
+  "RealMadridTV.es@SD": 11,
+  "RealWild.uk@SD": 38,
+  "Record.br@SD": 35,
+  "RecordNews.br@SD": 81,
+  "RecordTVSaoPaulo.br@SD": 28,
+  "RedeBrasil.br@SD": 65,
+  "RedeFamilia.br@SD": 13,
+  "RedeGospel.br@SD": 44,
+  "RedeMeioNorte.br@SD": 30,
+  "RedeMinas.br@SD": 50,
+  "RedeVida.br@SD": 113,
+  "Reelz.us@SD": 33,
+  "RetroCrush.us@SD": 66,
+  "RevryLatinX.us@SD": 36,
+  "RiffTrax.us@US": 15,
   "RumbaTV.co@SD": 42,
-  "RuntimeEspanol.us@SD": 29,
+  "RuntimeEspanol.us@SD": 27,
   "RyanandFriends.us@SD": 44,
-  "SBNTVInternational.us@SD": 24,
-  "SBTNacional.br@SD": 30,
-  "SECNetwork.us@SD": 30,
-  "SESCTV.br@SD": 67,
-  "SICTV.br@SD": 34,
-  "SNLVault.us@SD": 38,
+  "SBNTVInternational.us@SD": 34,
+  "SBTNacional.br@SD": 26,
+  "SECNetwork.us@SD": 35,
+  "SESCTV.br@SD": 62,
+  "SICTV.br@SD": 26,
+  "SNLVault.us@SD": 39,
   "SPEEDVISION.us@SD": 70,
-  "SURTVItapua.py@SD": 28,
-  "ScrippsNews.us@SD": 46,
-  "SemillitasTV.us@SD": 252,
-  "SenalColombia.co@SD": 80,
+  "SURTVItapua.py@SD": 33,
+  "ScrippsNews.us@SD": 61,
+  "SemillitasTV.us@SD": 259,
+  "SenalColombia.co@SD": 72,
   "SensingMurder.us@UK": 24,
   "SeriesbyPlutoTV.de@FR": 39,
-  "ShowtimeFamilyZone.us@East": 25,
-  "SkySports1.mx@SD": 23,
-  "SmithsonianChannelPlutoTV.us@BR": 26,
+  "ShowtimeFamilyZone.us@East": 27,
+  "SkySports1.mx@SD": 26,
+  "SmithsonianChannelPlutoTV.us@BR": 28,
   "SmithsonianChannelSelects.us@SD": 22,
-  "SonyChannel.br@SD": 39,
-  "SonyChannel.mx@SD": 31,
-  "Space.ar@Brazil": 54,
-  "SparkTVLightLove.us@SD": 21,
+  "SonyChannel.br@SD": 27,
+  "SonyChannel.mx@SD": 30,
+  "Space.ar@Brazil": 59,
+  "SparkTVLightLove.us@SD": 22,
   "SpikeOutdoors.us@SD": 22,
-  "SpikePlutoTV.us@SD": 30,
-  "SportsGrid.us@SD": 30,
-  "Stadium.us@SD": 15,
-  "StarChannel.cl@SD": 24,
-  "StarTrek.us@BR": 29,
+  "SpikePlutoTV.us@SD": 33,
+  "SportsGrid.us@SD": 24,
+  "Stadium.us@SD": 12,
+  "StarChannel.cl@SD": 25,
+  "StarTrek.us@BR": 28,
   "StarzComedy.us@East": 26,
   "StarzKidsFamily.us@East": 29,
-  "StingrayClassica.ca@SD": 62,
-  "StingrayDJAZZ.ca@SD": 53,
+  "StingrayClassica.ca@SD": 64,
+  "StingrayDJAZZ.ca@SD": 55,
   "StingrayKaraoke.ca@SD": 36,
   "StoriesbyAMC.us@SD": 38,
-  "StudioUniversalLatinAmerica.us@Brazil": 30,
-  "SunChannel.ve@SD": 75,
+  "StudioUniversalLatinAmerica.us@Brazil": 32,
+  "SunChannel.ve@SD": 73,
   "Survivor.us@SD": 20,
-  "SwerveSports.us@SD": 23,
-  "TBS.us@East": 56,
-  "TCM.us@East": 23,
-  "TCMLatinAmerica.us@Brazil": 44,
-  "TGJunior.us@SD": 95,
+  "SwerveSports.us@SD": 22,
+  "TBS.us@East": 64,
+  "TCM.es@SD": 27,
+  "TCM.us@East": 24,
+  "TCMLatinAmerica.us@Brazil": 45,
+  "TGJunior.us@SD": 96,
   "TLCLatinAmerica.us@Brazil": 128,
-  "TNAWrestlingChannel.pl@SD": 20,
-  "TNT.us@East": 29,
+  "TMZ.us@SD": 49,
+  "TNAWrestlingChannel.pl@SD": 22,
+  "TNT.us@East": 27,
+  "TNTLatinAmerica.us@Brazil": 72,
   "TNTSeriesLatinAmerica.us@Brazil": 46,
-  "TODAYAllDay.us@SD": 57,
-  "TSi.hn@SD": 34,
+  "TODAYAllDay.us@SD": 59,
+  "TSi.hn@SD": 35,
   "TUDN.us@SD": 41,
-  "TV5MondeEurope.fr@SD": 76,
-  "TVACritica.br@SD": 30,
-  "TVAgro.co@SD": 83,
-  "TVAparecida.br@SD": 47,
-  "TVBahia.br@HD": 42,
-  "TVBrasil.br@SD": 93,
-  "TVCamara.br@SD": 49,
-  "TVCancaoNova.br@SD": 64,
-  "TVChile.cl@SD": 37,
-  "TVCidadeVerdeCuiaba.br@SD": 34,
-  "TVClube.br@SD": 29,
-  "TVEBahia.br@SD": 43,
-  "TVERS.br@SD": 92,
-  "TVEscola.br@SD": 135,
-  "TVGazeta.br@SD": 27,
-  "TVGloboBrasilia.br@SD": 42,
-  "TVGloboSaoPaulo.br@SD": 42,
-  "TVGuara.br@SD": 40,
-  "TVI.pt@SD": 29,
-  "TVIReality.pt@SD": 18,
-  "TVJustica.br@SD": 52,
+  "TV5MondeEurope.fr@SD": 65,
+  "TVACritica.br@SD": 27,
+  "TVAgro.co@SD": 84,
+  "TVAparecida.br@SD": 42,
+  "TVBahia.br@HD": 35,
+  "TVBrasil.br@SD": 71,
+  "TVCamara.br@SD": 50,
+  "TVCancaoNova.br@SD": 61,
+  "TVChile.cl@SD": 40,
+  "TVCidadeVerdeCuiaba.br@SD": 26,
+  "TVClube.br@SD": 11,
+  "TVEBahia.br@SD": 47,
+  "TVERS.br@SD": 67,
+  "TVGazeta.br@SD": 30,
+  "TVGloboBrasilia.br@SD": 34,
+  "TVGloboSaoPaulo.br@SD": 18,
+  "TVGuara.br@SD": 33,
+  "TVI.pt@SD": 24,
+  "TVIReality.pt@SD": 22,
+  "TVJustica.br@SD": 60,
   "TVLandDrama.us@SD": 21,
-  "TVLandSitcoms.us@SD": 39,
+  "TVLandSitcoms.us@SD": 40,
   "TVMax.pa@SD": 11,
-  "TVN.cl@SD": 31,
+  "TVN.cl@SD": 33,
   "TVOCanal23.sv@SD": 11,
-  "TVParanaTurismo.br@SD": 59,
-  "TVPeru.pe@SD": 37,
+  "TVParanaTurismo.br@SD": 22,
+  "TVPeru.pe@SD": 36,
   "TVRInternational.ro@SD": 6,
-  "TVRaTimBum.br@SD": 170,
-  "TVSenado.br@SD": 48,
-  "TVSenado.cl@SD": 18,
-  "TastemadeBrasil.us@Brazil": 27,
+  "TVRaTimBum.br@SD": 162,
+  "TVSenado.br@SD": 62,
+  "TVSenado.cl@SD": 6,
+  "TastemadeBrasil.us@Brazil": 26,
   "TeenMom.us@SD": 55,
   "TeleFormula.mx@SD": 35,
-  "TeleHit.mx@SD": 98,
-  "TeleNostalgia.co@SD": 49,
-  "Teleantioquia.co@SD": 106,
-  "Telecafe.co@SD": 67,
-  "Telecaribe.co@SD": 78,
-  "Teleceiba.hn@SD": 24,
-  "Telecentro.do@SD": 34,
+  "TeleHit.mx@SD": 73,
+  "TeleNostalgia.co@SD": 46,
+  "Teleantioquia.co@SD": 100,
+  "Telecafe.co@SD": 64,
+  "Telecaribe.co@SD": 73,
+  "Teleceiba.hn@SD": 40,
+  "Telecentro.do@SD": 29,
   "TelecineAction.br@SD": 23,
-  "Telefe.ar@SD": 55,
-  "TelefeInternacional.ar@SD": 40,
-  "Telefuturo.py@SD": 45,
-  "Teleislas.co@SD": 81,
-  "Telemax.ar@SD": 28,
-  "Telemedellin.co@SD": 59,
-  "TelemicroInternacional.do@SD": 15,
+  "Telefe.ar@SD": 44,
+  "TelefeInternacional.ar@SD": 33,
+  "Telefuturo.py@SD": 51,
+  "Teleislas.co@SD": 84,
+  "Telemax.ar@SD": 36,
+  "Telemedellin.co@SD": 56,
+  "TelemicroInternacional.do@SD": 29,
   "TelemundoTelenovelasClasicas.us@SD": 22,
-  "Telepacifico.co@SD": 79,
-  "Telesistema11.do@SD": 46,
+  "Telepacifico.co@SD": 75,
+  "Telesistema11.do@SD": 35,
   "Teletubbies.uk@SD": 124,
-  "Teleunion.do@SD": 29,
-  "Televen.ve@SD": 38,
-  "TelevisionCanaria.es@SD": 17,
-  "TennisChannel.us@Plus2": 14,
-  "TerraMaterWILD.de@German": 50,
-  "TerraViva.br@SD": 26,
-  "TheAddamsFamily.us@SD": 71,
-  "TheAmazingRace.us@SD": 19,
-  "TheAsylum.us@US": 22,
-  "TheBobRossChannel.us@SD": 61,
-  "TheConners.us@SD": 84,
-  "TheFirstTV.us@SD": 23,
+  "Teleunion.do@SD": 25,
+  "Televen.ve@SD": 39,
+  "TelevisionCanaria.es@SD": 40,
+  "TennisChannel.us@Plus2": 15,
+  "TerraMaterWILD.de@German": 49,
+  "TerraViva.br@SD": 16,
+  "TheAddamsFamily.us@SD": 72,
+  "TheAmazingRace.us@SD": 21,
+  "TheAsylum.us@US": 25,
+  "TheBobRossChannel.us@SD": 63,
+  "TheConners.us@SD": 85,
+  "TheFirstTV.us@SD": 22,
   "TheGrahamNortonShow.uk@SD": 49,
-  "TheJamieOliverChannel.us@SD": 66,
-  "TheLoveBoat.us@SD": 21,
+  "TheJamieOliverChannel.us@SD": 65,
+  "TheLoveBoat.us@SD": 20,
   "ThePriceIsRightTheBarkerEra.us@SD": 22,
-  "TheRifleman.us@SD": 67,
+  "TheRifleman.us@SD": 68,
   "TheWalkingDeadUniverse.us@SD": 41,
-  "TheWeatherChannel.us@SD": 26,
-  "ThisOldHouse.us@SD": 71,
-  "TimelessDiziChannel.ro@SD": 43,
-  "TinyHouseNation.us@SD": 14,
-  "TlnovelasLatinAmerica.mx@SD": 83,
-  "TlnovelasMexico.mx@SD": 45,
-  "Tokusato.us@Brazil": 52,
-  "ToonGoggles.us@SD": 82,
+  "TheWalkingDeadenEspanol.us@SD": 40,
+  "TheWeatherChannel.us@SD": 34,
+  "ThisOldHouse.us@SD": 72,
+  "TimelessDiziChannel.ro@SD": 44,
+  "TinyHouseNation.us@SD": 63,
+  "TlnovelasLatinAmerica.mx@SD": 73,
+  "Tokusato.us@Brazil": 51,
+  "ToonGoggles.us@SD": 97,
   "TopGear.uk@SD": 31,
-  "TraceSportStars.fr@HD": 83,
-  "TraceToca.fr@SD": 22,
-  "TravelBoxBrazil.br@SD": 122,
+  "TraceSportStars.fr@HD": 84,
+  "TraceToca.fr@SD": 23,
   "TravelChannelEMEA.uk@SD": 35,
-  "Trece.co@SD": 71,
-  "TribecaChannel.us@SD": 16,
-  "TrueCrime.uk@SD": 35,
-  "TrueCrimeNow.us@SD": 1,
-  "TrueCrimebyPlutoTV.de@FR": 30,
-  "TurmadaMonica.us@Brazil": 32,
-  "UCVTV.cl@SD": 53,
-  "Unbeaten.us@SD": 27,
-  "Unidentified.us@SD": 32,
+  "Trece.co@SD": 73,
+  "TribecaChannel.us@SD": 14,
+  "TrueCrime.uk@SD": 29,
+  "TrueCrimeNow.us@SD": 2,
+  "TrueCrimebyPlutoTV.de@FR": 32,
+  "TurmadaMonica.us@Brazil": 29,
+  "UCVTV.cl@SD": 57,
+  "Unbeaten.us@SD": 32,
+  "Unidentified.us@SD": 33,
   "UniversalCinema.us@SD": 24,
-  "UniversalCrime.us@East": 69,
+  "UniversalCrime.us@East": 71,
   "Univision.us@East": 49,
   "UnsolvedMysteries.us@UK": 66,
-  "VH1.us@East": 58,
+  "VH1.us@East": 48,
   "VICETV.us@SD": 2,
-  "VPlusTVI.pt@SD": 26,
+  "VPlusTVI.pt@SD": 23,
   "VePlus.ve@Panregional": 42,
   "Vevo2K.us@SD": 19,
-  "Vevo70s.us@SD": 16,
-  "Vevo80s.us@SD": 20,
+  "Vevo70s.us@SD": 15,
+  "Vevo80s.us@SD": 18,
   "Vevo90s.us@SD": 20,
-  "VevoCountry.us@SD": 18,
-  "VevoPop.us@SD": 18,
-  "VevoRB.us@SD": 21,
-  "ViaX.cl@SD": 43,
-  "Volver.ar@SD": 32,
-  "WIPRTV61.pr@HD": 45,
-  "WKAQTV22.pr@HD": 44,
-  "WSport.za@SD": 27,
-  "WarnerChannel.us@Brazil": 58,
+  "VevoCountry.us@SD": 20,
+  "VevoPop.us@SD": 20,
+  "VevoRB.us@SD": 17,
+  "ViaX.cl@SD": 44,
+  "Volver.ar@SD": 31,
+  "WIPRTV61.pr@HD": 43,
+  "WKAQTV22.pr@HD": 52,
+  "WSport.za@SD": 26,
+  "WarnerChannel.us@Brazil": 53,
   "WatchitKID.us@SD": 2,
-  "WaypointTV.us@SD": 85,
-  "WeTV.us@East": 38,
-  "WeedsNurseJackie.us@SD": 73,
+  "WaypointTV.us@SD": 79,
+  "WeTV.us@East": 49,
+  "WeedsNurseJackie.us@SD": 75,
   "WildNOut.us@SD": 38,
-  "WildatHeart.us@UK": 29,
-  "WillaxTV.pe@SD": 63,
-  "WinSports.co@SD": 21,
-  "WipeoutXtra.us@SD": 32,
-  "WomensSportsNetwork.us@SD": 18,
-  "Wonder.uk@SD": 38,
-  "WooHoo.br@SD": 126,
+  "WildatHeart.us@UK": 28,
+  "WillaxTV.pe@SD": 57,
+  "WinSports.co@SD": 25,
+  "WipeoutXtra.us@SD": 30,
+  "WomensSportsNetwork.us@SD": 16,
+  "Wonder.uk@SD": 39,
+  "WooHoo.br@SD": 445,
   "WorldPokerTour.us@Germany": 16,
   "XFCTV.us@SD": 2,
-  "YuGiOh.us@SD": 70,
+  "YuGiOh.us@SD": 72,
   "ZDFneo.de@SD": 9,
   "ZNation.us@SD": 41,
-  "ZonaLatina.cl@SD": 54,
-  "ZooMoo.sg@SD": 539,
+  "ZonaLatina.cl@SD": 59,
+  "ZooMoo.sg@SD": 541,
   "Zoom.co@SD": 76,
-  "arte.fr@SD": 44,
-  "beINSPORTSXTRA.us@SD": 39,
-  "beINSPORTSXTRAenEspanol.us@SD": 36,
+  "arte.fr@SD": 42,
+  "beINSPORTSXTRA.us@SD": 40,
+  "beINSPORTSXTRAenEspanol.us@SD": 27,
   "i24NEWSEnglishWorld.il@SD": 8,
   "i24NEWSFrench.il@SD": 8,
-  "truTV.us@East": 48
+  "truTV.us@East": 44
  }
 }
