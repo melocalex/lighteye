@@ -791,9 +791,6 @@ http://flussonic.linkintel.ru/amedia-hit/index.m3u8
 #EXTINF:-1 tvg-id="AXNAsia.sg@Indonesia" tvg-name="AXN Asia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-language="ind" tvg-country="SG" group-title="🏳️ Other Countries • Filmes",AXN Asia
 #EXTGRP:🏳️ Other Countries • Filmes
 http://antm.dynu.net:14285/rtp/232.84.1.14:8058
-#EXTINF:-1 tvg-id="AXNWhite.pl@SD" tvg-name="AXN White" tvg-logo="https://i.imgur.com/DaAyLE7.png" tvg-language="pol" tvg-country="PL" group-title="🏳️ Other Countries • Filmes",AXN White
-#EXTGRP:🏳️ Other Countries • Filmes
-http://92.114.85.87:8014/play/a004/index.m3u8
 #EXTINF:-1 tvg-id="FilmUADrama.ua@SD" tvg-name="FilmUADrama" tvg-logo="https://i.imgur.com/Hnwsh5d.png" tvg-language="rus;ukr" tvg-country="UA" group-title="🏳️ Other Countries • Filmes",FilmUADrama
 #EXTGRP:🏳️ Other Countries • Filmes
 https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
@@ -878,7 +875,7 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
 https://webtvstream.bhtelecom.ba/sci-fi.m3u8
 #EXTINF:-1 tvg-id="Scorpion.se@DK" tvg-name="Scorpion" tvg-logo="https://images.pluto.tv/channels/63a1caefc8d285000799e8af/colorLogoPNG.png" tvg-language="eng;dan" tvg-country="SE" group-title="🏳️ Other Countries • Séries",Scorpion
 #EXTGRP:🏳️ Other Countries • Séries
-https://jmp2.uk/plu-63a1c959d9dd51000825d659.m3u8
+https://jmp2.uk/plu-63a1caefc8d285000799e8af.m3u8
 #EXTINF:-1 tvg-id="SkjonnhetsfellenDanmark.se@NO" tvg-name="Skjonnhetsfellen Danmark" tvg-logo="https://images.pluto.tv/channels/643810f2e8a4aa0008ccf575/colorLogoPNG.png" tvg-language="eng;nor" tvg-country="SE" group-title="🏳️ Other Countries • Séries",Skjonnhetsfellen Danmark
 #EXTGRP:🏳️ Other Countries • Séries
 https://jmp2.uk/plu-643810f2e8a4aa0008ccf575.m3u8
@@ -903,9 +900,6 @@ http://58.147.140.106:8000/play/a0jj/index.m3u8
 #EXTINF:-1 tvg-id="AVASeries.ir@SD" tvg-name="AVA Series" tvg-logo="https://i.imgur.com/8AfAfZE.png" tvg-language="fas" tvg-country="IR" group-title="🏳️ Other Countries • Séries",AVA Series
 #EXTGRP:🏳️ Other Countries • Séries
 https://avaserieshls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="AXNBlack.pl@SD" tvg-name="AXN Black" tvg-logo="https://i.imgur.com/Nqvx6nz.png" tvg-language="pol" tvg-country="PL" group-title="🏳️ Other Countries • Séries",AXN Black
-#EXTGRP:🏳️ Other Countries • Séries
-http://92.114.85.87:8014/play/a00h/index.m3u8
 #EXTINF:-1 tvg-id="AXNWhite.de@HD" tvg-name="AXN White" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/68/AXN_White_logo_%282015%29.svg" tvg-language="deu" tvg-country="DE" group-title="🏳️ Other Countries • Séries",AXN White
 #EXTGRP:🏳️ Other Countries • Séries
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -967,6 +961,9 @@ https://stream1.antenaplay.ro/live/MireasaExtra/playlist.m3u8
 #EXTINF:-1 tvg-id="Nevskiy.ru@SD" tvg-name="Nevskiy" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/nevski_llive.jpg" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Séries",Nevskiy
 #EXTGRP:🏳️ Other Countries • Séries
 https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8
+#EXTINF:-1 tvg-id="NovelasTV.fr@SD" tvg-name="Novelas TV" tvg-logo="https://i.imgur.com/HZw19jM.png" tvg-language="fra" tvg-country="FR" group-title="🏳️ Other Countries • Séries",Novelas TV
+#EXTGRP:🏳️ Other Countries • Séries
+http://edge01.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8
 #EXTINF:-1 tvg-id="NTVSeries.ru@SD" tvg-name="NTV Series" tvg-logo="https://i.imgur.com/QdVa8tl.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Séries",NTV Series
 #EXTGRP:🏳️ Other Countries • Séries
 https://cdn.ntv.ru/th_serial/playlist.m3u8
@@ -982,6 +979,9 @@ https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8
 #EXTINF:-1 tvg-id="Pes.ru@SD" tvg-name="Pes" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/pes_llive.jpg" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Séries",Pes
 #EXTGRP:🏳️ Other Countries • Séries
 https://cdn-dvr.ntv.ru/Pes/index.m3u8
+#EXTINF:-1 tvg-id="PlanetePlusCrime.fr@SD" tvg-name="Planete+ Crime" tvg-logo="https://i.imgur.com/xGGBbun.png" tvg-language="fra" tvg-country="FR" group-title="🏳️ Other Countries • Séries",Planete+ Crime
+#EXTGRP:🏳️ Other Countries • Séries
+http://edge01.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8
 #EXTINF:-1 tvg-id="PlutoTVBrigadeCriminelle.de@FR" tvg-name="Pluto TV Brigade Criminelle" tvg-logo="https://images.pluto.tv/channels/684bf01df7d8b74b625b7dd1/colorLogoPNG_1753890939606.png" tvg-language="fra" tvg-country="DE" group-title="🏳️ Other Countries • Séries",Pluto TV Brigade Criminelle
 #EXTGRP:🏳️ Other Countries • Séries
 https://jmp2.uk/plu-684bf01df7d8b74b625b7dd1.m3u8
@@ -1003,9 +1003,6 @@ https://jmp2.uk/plu-625ec7a1c853fd00073b38fd.m3u8
 #EXTINF:-1 tvg-id="SavriMaranan.il@SD" tvg-name="Savri Maranan" tvg-logo="https://antifriz.tv/storage/images/channel_logos/bc02989685ba135777c0821ef835e4bb.png" tvg-language="heb" tvg-country="IL" group-title="🏳️ Other Countries • Séries",Savri Maranan
 #EXTGRP:🏳️ Other Countries • Séries
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/savri/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="SerieMax.ci@SD" tvg-name="Serie Max" tvg-logo="https://i.imgur.com/GaRQXHT.png" tvg-language="fra" tvg-country="CI" group-title="🏳️ Other Countries • Séries",Serie Max
-#EXTGRP:🏳️ Other Countries • Séries
-https://video1.getstreamhosting.com:1936/8330/8330/playlist.m3u8
 #EXTINF:-1 tvg-id="SeriesbyPlutoTV.de@FR" tvg-name="Series by Pluto TV" tvg-logo="https://images.pluto.tv/channels/5f8ed2d1c34c2300073bf02c/colorLogoPNG_1775048963457.png" tvg-language="fra" tvg-country="DE" group-title="🏳️ Other Countries • Séries",Series by Pluto TV
 #EXTGRP:🏳️ Other Countries • Séries
 https://jmp2.uk/plu-5f8ed2d1c34c2300073bf02c.m3u8
@@ -1050,6 +1047,9 @@ https://jmp2.uk/plu-67b4b4a21a5ca760802d25fd.m3u8
 #EXTINF:-1 tvg-id="TrueCrimebyPlutoTV.de@FR" tvg-name="True Crime by Pluto TV" tvg-logo="https://images.pluto.tv/channels/5f914f4b36d67d0007a91a04/colorLogoPNG.png" tvg-language="fra" tvg-country="DE" group-title="🏳️ Other Countries • Séries",True Crime by Pluto TV
 #EXTGRP:🏳️ Other Countries • Séries
 https://jmp2.uk/plu-5f914f4b36d67d0007a91a04.m3u8
+#EXTINF:-1 tvg-id="VSeries.se@SD" tvg-name="V Series" tvg-logo="https://i.imgur.com/IXWuXB0.png" tvg-language="swe" tvg-country="SE" group-title="🏳️ Other Countries • Séries",V Series
+#EXTGRP:🏳️ Other Countries • Séries
+http://edge02.cdn.omxx.net/live/se/se/unit/v_series/index.m3u8
 #EXTINF:-1 tvg-id="VivaTelenovelas.il@SD" tvg-name="Viva Telenovelas" tvg-logo="https://static.g-cdn.app/streams/viva-il.png" tvg-language="heb" tvg-country="IL" group-title="🏳️ Other Countries • Séries",Viva Telenovelas
 #EXTGRP:🏳️ Other Countries • Séries
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8

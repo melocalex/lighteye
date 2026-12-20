@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T12:06:45.840Z",
+ "generatedAt": "2026-12-20T12:13:28.588Z",
  "repo": {
   "owner": "melocalex",
   "name": "lighteye",
@@ -19,15 +19,15 @@
   "metadata": "https://raw.githubusercontent.com/melocalex/lighteye/main/data/channels.json"
  },
  "discovery": {
-  "channelsDiscovered": 12848,
-  "streamsDiscovered": 19019,
-  "duplicateStreamUrlsCollapsed": 11543,
-  "unclassifiedChannels": 2301,
+  "channelsDiscovered": 12824,
+  "streamsDiscovered": 18969,
+  "duplicateStreamUrlsCollapsed": 11517,
+  "unclassifiedChannels": 2299,
   "sourcesFetched": [
    {
     "id": "iptv-org-index",
     "url": "https://iptv-org.github.io/iptv/index.m3u",
-    "entries": 11543
+    "entries": 11517
    }
   ],
   "sourcesSkippedRedundant": [
@@ -100,104 +100,104 @@
  "validation": {
   "lastRunByVantage": {},
   "channelsByStatus": {
-   "UNKNOWN": 3749,
-   "WORKING": 8408,
-   "UNSTABLE": 388,
-   "TIMEOUT": 243
+   "UNKNOWN": 3701,
+   "WORKING": 8429,
+   "UNSTABLE": 394,
+   "TIMEOUT": 240
   },
   "streamsByStatus": {
-   "WORKING": 12078,
-   "UNSTABLE": 611,
+   "WORKING": 12094,
+   "UNSTABLE": 622,
    "OFFLINE": 0,
    "TIMEOUT": 425,
    "GEO_BLOCKED": 0,
    "AUTH_REQUIRED": 0,
    "UNSUPPORTED": 0,
-   "UNKNOWN": 5826
+   "UNKNOWN": 5749
   },
   "streamsByVantageAndStatus": {
    "local-br": {
-    "OFFLINE": 1002,
+    "OFFLINE": 993,
     "UNSUPPORTED": 140,
-    "WORKING": 2181,
+    "WORKING": 2173,
     "UNSTABLE": 79,
     "TIMEOUT": 196,
     "AUTH_REQUIRED": 20
    },
    "github-us": {
-    "WORKING": 11098,
-    "UNSUPPORTED": 729,
-    "OFFLINE": 3899,
+    "WORKING": 11110,
+    "UNSUPPORTED": 726,
+    "OFFLINE": 3837,
     "TIMEOUT": 384,
-    "UNSTABLE": 627,
-    "AUTH_REQUIRED": 39,
+    "UNSTABLE": 631,
+    "AUTH_REQUIRED": 40,
     "GEO_BLOCKED": 19
    }
   },
-  "channelsNeverChecked": 3749
+  "channelsNeverChecked": 3701
  },
  "catalog": {
-  "publishableChannels": 7820,
+  "publishableChannels": 7847,
   "eligibleButUnclassified": 976,
-  "validatedWorkingChannels": 7450,
-  "brazilianChannels": 305,
-  "internationalChannels": 7515,
+  "validatedWorkingChannels": 7471,
+  "brazilianChannels": 303,
+  "internationalChannels": 7544,
   "byCountryGroup": {
-   "US": 1266,
-   "OTHER": 4300,
+   "US": 1269,
+   "OTHER": 4322,
    "ES": 237,
    "INT": 152,
-   "UK": 179,
-   "LATAM": 1342,
+   "UK": 176,
+   "LATAM": 1349,
    "PT": 39,
-   "BR": 305
+   "BR": 303
   },
   "byCategory": {
-   "Filmes": 492,
-   "Geral": 2828,
-   "Música": 593,
-   "Infantil": 307,
-   "Entretenimento": 717,
-   "Cultura": 698,
-   "Notícias": 836,
-   "Séries": 307,
-   "Esportes": 326,
-   "Variedades": 376,
+   "Filmes": 497,
+   "Geral": 2831,
+   "Música": 588,
+   "Infantil": 312,
+   "Entretenimento": 724,
+   "Cultura": 700,
+   "Notícias": 837,
+   "Séries": 308,
+   "Esportes": 329,
+   "Variedades": 377,
    "Animação": 65,
-   "Documentários": 161,
-   "Educação": 114
+   "Documentários": 164,
+   "Educação": 115
   },
-  "withEpgCoverage": 931,
+  "withEpgCoverage": 937,
   "withVerifiedPortugueseAudio": 58,
-  "withVerifiedSubtitles": 1211,
-  "withSubtitleDetectionUnreliable": 7681,
+  "withVerifiedSubtitles": 1207,
+  "withSubtitleDetectionUnreliable": 7709,
   "offlineChannels": 0,
-  "unstableChannels": 370,
-  "channelsWithAlternativeStreams": 2302
+  "unstableChannels": 376,
+  "channelsWithAlternativeStreams": 2298
  },
  "epg": {
-  "channelsRequested": 7820,
-  "channelsWithGuide": 931,
-  "coveragePercent": 11.91,
-  "programmes": 39792,
+  "channelsRequested": 7847,
+  "channelsWithGuide": 937,
+  "coveragePercent": 11.94,
+  "programmes": 40901,
   "horizonHours": 72,
   "sources": [
    {
     "id": "mi.tv",
     "kind": "grabber",
     "ok": true,
-    "requestedChannels": 213,
-    "channelsWithProgrammes": 197,
-    "programmes": 9717,
+    "requestedChannels": 214,
+    "channelsWithProgrammes": 198,
+    "programmes": 10321,
     "note": null
    },
    {
     "id": "meuguia.tv",
     "kind": "grabber",
     "ok": true,
-    "requestedChannels": 37,
-    "channelsWithProgrammes": 24,
-    "programmes": 714,
+    "requestedChannels": 36,
+    "channelsWithProgrammes": 23,
+    "programmes": 576,
     "note": null
    },
    {
@@ -206,7 +206,7 @@
     "ok": true,
     "requestedChannels": 52,
     "channelsWithProgrammes": 50,
-    "programmes": 1859,
+    "programmes": 1868,
     "note": null
    },
    {
@@ -214,17 +214,17 @@
     "kind": "grabber",
     "ok": true,
     "requestedChannels": 39,
-    "channelsWithProgrammes": 26,
-    "programmes": 566,
+    "channelsWithProgrammes": 28,
+    "programmes": 657,
     "note": null
    },
    {
     "id": "gatotv.com",
     "kind": "grabber",
     "ok": true,
-    "requestedChannels": 124,
-    "channelsWithProgrammes": 123,
-    "programmes": 4639,
+    "requestedChannels": 127,
+    "channelsWithProgrammes": 126,
+    "programmes": 4531,
     "note": null
    },
    {
@@ -233,7 +233,7 @@
     "ok": true,
     "requestedChannels": 400,
     "channelsWithProgrammes": 388,
-    "programmes": 12150,
+    "programmes": 12436,
     "note": null
    },
    {
@@ -241,8 +241,8 @@
     "kind": "published",
     "ok": true,
     "requestedChannels": -1,
-    "channelsWithProgrammes": 331,
-    "programmes": 10147,
+    "channelsWithProgrammes": 334,
+    "programmes": 10512,
     "note": null
    },
    {
@@ -256,19 +256,19 @@
    }
   ],
   "dropped": {
-   "duplicates": 12040,
-   "outOfHorizon": 8588,
+   "duplicates": 12686,
+   "outOfHorizon": 8569,
    "invalidTimestamp": 0,
-   "unknownChannel": 55709,
+   "unknownChannel": 55802,
    "malformed": 0
   },
-  "missingChannelsCount": 6889,
+  "missingChannelsCount": 6910,
   "slices": {
-   "files": 931,
-   "programmes": 29578,
+   "files": 937,
+   "programmes": 29614,
    "horizonHours": 24,
-   "totalKB": 6674.1,
-   "largestKB": 69.2,
+   "totalKB": 6776.2,
+   "largestKB": 72.3,
    "indexUrl": "https://raw.githubusercontent.com/melocalex/lighteye/main/docs/epg/index.json"
   }
  },
@@ -276,29 +276,29 @@
   {
    "file": "playlist.m3u",
    "title": "Main (all sections, validated)",
-   "channels": 7820,
-   "entries": 7820,
+   "channels": 7847,
+   "entries": 7847,
    "sections": 100
   },
   {
    "file": "playlist-br.m3u",
    "title": "Brazil",
-   "channels": 305,
-   "entries": 305,
+   "channels": 303,
+   "entries": 303,
    "sections": 13
   },
   {
    "file": "playlist-pt.m3u",
    "title": "Portuguese (PT + Portuguese-speaking)",
-   "channels": 360,
-   "entries": 360,
+   "channels": 358,
+   "entries": 358,
    "sections": 33
   },
   {
    "file": "playlist-movies.m3u",
    "title": "Movies",
-   "channels": 494,
-   "entries": 494,
+   "channels": 499,
+   "entries": 499,
    "sections": 10
   },
   {
@@ -311,32 +311,32 @@
   {
    "file": "playlist-sports.m3u",
    "title": "Sports",
-   "channels": 328,
-   "entries": 328,
+   "channels": 331,
+   "entries": 331,
    "sections": 9
   },
   {
    "file": "playlist-international.m3u",
    "title": "International (everything outside Brazil)",
-   "channels": 7515,
-   "entries": 7515,
+   "channels": 7544,
+   "entries": 7544,
    "sections": 87
   },
   {
    "file": "playlist-all.m3u",
    "title": "Everything, including unverified and unavailable",
-   "channels": 12788,
-   "entries": 18940,
+   "channels": 12764,
+   "entries": 18890,
    "sections": 101
   }
  ],
  "limitations": [
   "Results from 2 observation points (local-br, github-us) are reported separately and **do not add up**: the same stream can be WORKING at one and GEO_BLOCKED at another.",
-  "3749 channels have never been checked. The per-run cap is `validation.maxChecksPerRun` = 1200; coverage grows each round.",
-  "Measured guide coverage: 931 of 7820 channels in the main playlist (6889 without a guide). Measured, with no rounding up.",
-  "9221 channels are served over HLS. ffprobe does not open the subtitle variant playlist, so **absence of a subtitle track does not prove absence of subtitles** on those channels.",
+  "3701 channels have never been checked. The per-run cap is `validation.maxChecksPerRun` = 1200; coverage grows each round.",
+  "Measured guide coverage: 937 of 7847 channels in the main playlist (6910 without a guide). Measured, with no rounding up.",
+  "9239 channels are served over HLS. ffprobe does not open the subtitle variant playlist, so **absence of a subtitle track does not prove absence of subtitles** on those channels.",
   "No playlist performs automatic failover. Alternative streams are kept in `data/channels.json`, but switching streams is up to the player: the project neither implements nor has tested failover, so it does not claim one exists.",
   "Nothing here circumvents DRM, authentication, paywalls or geoblocking. `GEO_BLOCKED` is only a diagnostic label, based on HTTP 451 or explicit text in the response.",
-  "2301 streams have no channel metadata in the source. They stay out of the validated playlists and appear only in `playlist-all.m3u`, because classifying by channel name would be guessing."
+  "2299 streams have no channel metadata in the source. They stay out of the validated playlists and appear only in `playlist-all.m3u`, because classifying by channel name would be guessing."
  ]
 }
