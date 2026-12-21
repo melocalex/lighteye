@@ -280,9 +280,6 @@ http://181.78.61.202:8000/play/a02a
 #EXTGRP:🇺🇸 United States • Filmes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/hbomas/index.m3u8
-#EXTINF:-1 tvg-id="LifetimeMovies.us@East" tvg-name="Lifetime Movies" tvg-logo="https://i.imgur.com/BWmqYTO.png" tvg-language="eng;spa" tvg-country="US" group-title="🇺🇸 United States • Filmes",Lifetime Movies
-#EXTGRP:🇺🇸 United States • Filmes
-https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODkiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zXzYzXzEzMzkiLCJ0cyI6MTc5NjkzMzY5NTk4MX0
 #EXTINF:-1 tvg-id="Maxcine.us@HD" tvg-name="Maxcine" tvg-logo="https://gia.tv/streams/pptv/208138.png" tvg-language="spa" tvg-country="US" group-title="🇺🇸 United States • Filmes",Maxcine
 #EXTGRP:🇺🇸 United States • Filmes
 https://183.giatvcdn.com/giatvplayout7/giatv-208138/playlist.m3u8
@@ -336,9 +333,15 @@ https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us@SD" tvg-name="Sony Movies Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" tvg-language="spa" tvg-country="US" group-title="🇺🇸 United States • Filmes",Sony Movies Latin America
 #EXTGRP:🇺🇸 United States • Filmes
 https://cdn-6.nxplay.com.br/SONY_MOVIES/index.m3u8
-#EXTINF:-1 tvg-id="Starz.us@West" tvg-name="Starz" tvg-logo="https://i.imgur.com/N7oSm4d.png" tvg-language="eng;spa" tvg-country="US" group-title="🇺🇸 United States • Filmes",Starz
+#EXTINF:-1 tvg-id="Starz.us@East" tvg-name="Starz" tvg-logo="https://i.imgur.com/N7oSm4d.png" tvg-language="eng;spa" tvg-country="US" group-title="🇺🇸 United States • Filmes",Starz
 #EXTGRP:🇺🇸 United States • Filmes
-http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
+http://23.237.104.27:8080/USA_STARZ/index.m3u8
+#EXTINF:-1 tvg-id="StarzEdge.us@East" tvg-name="Starz Edge" tvg-logo="https://i.imgur.com/MvH3Cz2.png" tvg-language="eng;spa" tvg-country="US" group-title="🇺🇸 United States • Filmes",Starz Edge
+#EXTGRP:🇺🇸 United States • Filmes
+http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8
+#EXTINF:-1 tvg-id="StarzEncore.us@East" tvg-name="Starz Encore" tvg-logo="https://i.imgur.com/5ieoKO1.png" tvg-language="eng;spa" tvg-country="US" group-title="🇺🇸 United States • Filmes",Starz Encore
+#EXTGRP:🇺🇸 United States • Filmes
+http://edge02.cdn.omxx.net/live/en/us/unit/starz_encore/index.m3u8
 #EXTINF:-1 tvg-id="00sReplay.us@SD" tvg-name="00s Replay" tvg-logo="https://images.pluto.tv/channels/62ba60f059624e000781c436/colorLogoPNG.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",00s Replay
 #EXTGRP:🇺🇸 United States • Filmes
 https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8
@@ -557,6 +560,12 @@ https://jmp2.uk/plu-62c5d32e2c48f9000715b6e9.m3u8
 #EXTINF:-1 tvg-id="ScaresbyShudder.us@SD" tvg-name="Scares by Shudder" tvg-logo="https://www.bgr.com/bgr/entertainment/freevee-added-5-spooky-new-live-channels-just-in-time-for-halloween/Scares-by-Shudder.jpg" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",Scares by Shudder
 #EXTGRP:🇺🇸 United States • Filmes
 https://d3pxo1qcgzxtxs.cloudfront.net/10005/99951349/hls/playlist.m3u8?ads.xumo_channelId=99951349
+#EXTINF:-1 tvg-id="Showtime2.us@East" tvg-name="Showtime 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Showtime_2.svg/960px-Showtime_2.svg.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",Showtime 2
+#EXTGRP:🇺🇸 United States • Filmes
+http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8
+#EXTINF:-1 tvg-id="ShowtimeShowcase.us@East" tvg-name="Showtime Showcase" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Showtime_Showcase.svg/960px-Showtime_Showcase.svg.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",Showtime Showcase
+#EXTGRP:🇺🇸 United States • Filmes
+http://edge02.cdn.omxx.net/live/en/us/unit/showtime_showcase/index.m3u8
 #EXTINF:-1 tvg-id="SonyMovies.us@SD" tvg-name="Sony Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",Sony Movies
 #EXTGRP:🇺🇸 United States • Filmes
 https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8
@@ -572,6 +581,9 @@ https://jmp2.uk/plu-695c32e61ca20bb8ca802eb9.m3u8
 #EXTINF:-1 tvg-id="StarTrekVoyager.us@SD" tvg-name="Star Trek: Voyager" tvg-logo="https://images.pluto.tv/channels/634dacf51d90320007fcd5fa/colorLogoPNG_1758310287876.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",Star Trek: Voyager
 #EXTGRP:🇺🇸 United States • Filmes
 https://jmp2.uk/plu-634dacf51d90320007fcd5fa.m3u8
+#EXTINF:-1 tvg-id="SundanceTV.us@East" tvg-name="Sundance TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Sundance_TV_Logo.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",Sundance TV
+#EXTGRP:🇺🇸 United States • Filmes
+http://edge02.cdn.omxx.net/live/en/us/unit/sundance_hd/index.m3u8
 #EXTINF:-1 tvg-id="SYFY.us@East" tvg-name="SYFY" tvg-logo="https://i.imgur.com/4fMWhUE.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",SYFY
 #EXTGRP:🇺🇸 United States • Filmes
 http://23.237.104.106:8080/USA_SYFY/index.m3u8
@@ -581,6 +593,9 @@ https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5
 #EXTINF:-1 tvg-id="TCMMiddleEast.us@SD" tvg-name="TCM Middle East" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",TCM Middle East
 #EXTGRP:🇺🇸 United States • Filmes
 http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
+#EXTINF:-1 tvg-id="TheMovieChannel.us@East" tvg-name="The Movie Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/The_Movie_Channel.svg/960px-The_Movie_Channel.svg.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",The Movie Channel
+#EXTGRP:🇺🇸 United States • Filmes
+http://edge02.cdn.omxx.net/live/en/us/unit/the_movie_channel/index.m3u8
 #EXTINF:-1 tvg-id="TheWildWildWest.us@SD" tvg-name="The Wild Wild West" tvg-logo="https://images.pluto.tv/channels/664e640a0120f40008be4582/colorLogoPNG.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",The Wild Wild West
 #EXTGRP:🇺🇸 United States • Filmes
 https://jmp2.uk/plu-664e640a0120f40008be4582.m3u8
@@ -711,9 +726,6 @@ https://jmp2.uk/plu-6152ee71bf99590007893a11.m3u8
 #EXTINF:-1 tvg-id="PlutoTVWestern.de@DACH" tvg-name="Pluto TV Western" tvg-logo="https://images.pluto.tv/channels/630dd3b2605f140007e002f5/colorLogoPNG_1732030684562.png" tvg-language="deu" group-title="🌐 International • Filmes",Pluto TV Western
 #EXTGRP:🌐 International • Filmes
 https://jmp2.uk/plu-630dd3b2605f140007e002f5.m3u8
-#EXTINF:-1 tvg-id="StarTrekTheOriginalSeries.de@DACH" tvg-name="Star Trek: The Original Series" tvg-logo="https://images.pluto.tv/channels/69776b58036e883f39e5ab8a/colorLogoPNG_1769434091096.png" tvg-language="deu" group-title="🌐 International • Filmes",Star Trek: The Original Series
-#EXTGRP:🌐 International • Filmes
-https://jmp2.uk/plu-69776b58036e883f39e5ab8a.m3u8
 #EXTINF:-1 tvg-id="IndywoodTV.in@SD" tvg-name="Indywood TV" tvg-logo="https://i.ibb.co/jT3NCPp/logo-tv.png" tvg-language="eng" tvg-country="IN" group-title="🏳️ Other Countries • Notícias",Indywood TV
 #EXTGRP:🏳️ Other Countries • Notícias
 https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8
@@ -723,6 +735,9 @@ https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTINF:-1 tvg-id="BoxHits.vn@SD" tvg-name="Box Hits" tvg-logo="https://i.imgur.com/kL9ubfw.png" tvg-language="vie;eng" tvg-country="VN" group-title="🏳️ Other Countries • Filmes",Box Hits
 #EXTGRP:🏳️ Other Countries • Filmes
 http://antm.dynu.net:14285/rtp/232.84.1.10:8034
+#EXTINF:-1 tvg-id="CinemaOne.ph@SD" tvg-name="Cinema One" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/6d/Cinema_One_2013_logo.svg/960px-Cinema_One_2013_logo.svg.png" tvg-language="tgl;eng" tvg-country="PH" group-title="🏳️ Other Countries • Filmes",Cinema One
+#EXTGRP:🏳️ Other Countries • Filmes
+http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8
 #EXTINF:-1 tvg-id="CinemaxAsia.sg@HD" tvg-name="Cinemax Asia" tvg-logo="https://i.imgur.com/c8crJfA.png" tvg-language="eng" tvg-country="SG" group-title="🏳️ Other Countries • Filmes",Cinemax Asia
 #EXTGRP:🏳️ Other Countries • Filmes
 https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd
@@ -753,6 +768,9 @@ https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd
 #EXTINF:-1 tvg-id="iFilmEnglish.ir@SD" tvg-name="iFilm English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png" tvg-language="eng" tvg-country="IR" group-title="🏳️ Other Countries • Filmes",iFilm English
 #EXTGRP:🏳️ Other Countries • Filmes
 https://live.presstv.co.uk/hls/ifilmen.m3u8
+#EXTINF:-1 tvg-id="MBC2.ae@SD" tvg-name="MBC 2" tvg-logo="https://i.imgur.com/n9mSHuP.png" tvg-language="ara;eng" tvg-country="AE" group-title="🏳️ Other Countries • Filmes",MBC 2
+#EXTGRP:🏳️ Other Countries • Filmes
+http://185.9.2.18/chid_375/index.m3u8
 #EXTINF:-1 tvg-id="MBCBollywood.ae@SD" tvg-name="MBC Bollywood" tvg-logo="https://i.imgur.com/TTAGFHG.png" tvg-language="eng;hin;ara" tvg-country="AE" group-title="🏳️ Other Countries • Filmes",MBC Bollywood
 #EXTGRP:🏳️ Other Countries • Filmes
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
@@ -810,7 +828,7 @@ https://jmp2.uk/plu-68c01732b3900870ec74766f.m3u8
 http://213.91.179.28:8000/play/a0c9
 #EXTINF:-1 tvg-id="StarTrekMovies.se@DK" tvg-name="Star Trek Movies" tvg-logo="https://images.pluto.tv/channels/6400c281dff38e00083f59da/colorLogoPNG.png" tvg-language="eng;dan" tvg-country="SE" group-title="🏳️ Other Countries • Filmes",Star Trek Movies
 #EXTGRP:🏳️ Other Countries • Filmes
-https://jmp2.uk/plu-6400c281dff38e00083f59da.m3u8
+https://jmp2.uk/plu-6400c2a6cb41a40008dbe5bc.m3u8
 #EXTINF:-1 tvg-id="StarTrekTheOriginalSeries.se@DK" tvg-name="Star Trek: The Original Series" tvg-logo="https://images.pluto.tv/channels/693add137e308621c051e733/colorLogoPNG_1765465486347.png" tvg-language="eng;dan" tvg-country="SE" group-title="🏳️ Other Countries • Filmes",Star Trek: The Original Series
 #EXTGRP:🏳️ Other Countries • Filmes
 https://jmp2.uk/plu-693add137e308621c051e733.m3u8
@@ -848,6 +866,9 @@ http://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8
 #EXTINF:-1 tvg-id="Aflam.sa@SD" tvg-name="Aflam" tvg-logo="https://i.imgur.com/cTLj7Yt.png" tvg-language="arz;ara" tvg-country="SA" group-title="🏳️ Other Countries • Filmes",Aflam
 #EXTGRP:🏳️ Other Countries • Filmes
 https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
+#EXTINF:-1 tvg-id="AflamTV.ma@SD" tvg-name="Aflam TV" tvg-logo="https://i.imgur.com/XqQxO9J.png" tvg-language="ara;fra" tvg-country="MA" group-title="🏳️ Other Countries • Filmes",Aflam TV
+#EXTGRP:🏳️ Other Countries • Filmes
+http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8
 #EXTINF:-1 tvg-id="AfraFilm.ir@SD" tvg-name="Afra Film" tvg-language="fas" tvg-country="IR" group-title="🏳️ Other Countries • Filmes",Afra Film
 #EXTGRP:🏳️ Other Countries • Filmes
 https://afrafhls.wns.live/hls/stream.m3u8
@@ -1480,9 +1501,6 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b262
 #EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae@SD" tvg-name="Star Movies Middle East" tvg-logo="https://i.imgur.com/JhT3k6R.png" tvg-language="ara" tvg-country="AE" group-title="🏳️ Other Countries • Filmes",Star Movies Middle East
 #EXTGRP:🏳️ Other Countries • Filmes
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
-#EXTINF:-1 tvg-id="STARTAir.ru@SD" tvg-name="START Air" tvg-logo="https://images.iptv.rt.ru/images/d60qp8omife4gis72tk0.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Filmes",START Air
-#EXTGRP:🏳️ Other Countries • Filmes
-http://176.118.197.101/START_AIR/index.m3u8
 #EXTINF:-1 tvg-id="StudioOnePlus.in@SD" tvg-name="Studio One +" tvg-logo="https://i.imgur.com/yOPB7JB.png" tvg-language="tel" tvg-country="IN" group-title="🏳️ Other Countries • Filmes",Studio One +
 #EXTGRP:🏳️ Other Countries • Filmes
 https://mumt04.tangotv.in/m18aqlK4STUDIOONEPLUS/index.m3u8
@@ -1540,6 +1558,9 @@ http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
 #EXTINF:-1 tvg-id="WarnerTV.cz@SD" tvg-name="Warner TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c7/WarnerTV_2021.svg/revision/latest/scale-to-width-down/1000?cb=20230818123400" tvg-language="ces" tvg-country="CZ" group-title="🏳️ Other Countries • Filmes",Warner TV
 #EXTGRP:🏳️ Other Countries • Filmes
 http://88.212.15.50/live/warner_tv/index.m3u8
+#EXTINF:-1 tvg-id="WarnerTV.fr@SD" tvg-name="Warner TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" tvg-language="fra" tvg-country="FR" group-title="🏳️ Other Countries • Filmes",Warner TV
+#EXTGRP:🏳️ Other Countries • Filmes
+http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
 #EXTINF:-1 tvg-id="ZeeAction.in@SD" tvg-name="Zee Action" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022K5ZV.png?lock=720x540" tvg-language="hin" tvg-country="IN" group-title="🏳️ Other Countries • Filmes",Zee Action
 #EXTGRP:🏳️ Other Countries • Filmes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
