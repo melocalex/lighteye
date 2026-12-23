@@ -77,18 +77,21 @@ https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 #EXTINF:-1 tvg-id="BandSports.br@SD" tvg-name="Band Sports" tvg-logo="https://i.imgur.com/EuPvzJe.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Esportes",Band Sports
 #EXTGRP:🇧🇷 Brasil • Esportes
 http://170.83.16.50/BAND_SPORTS/index.m3u8
-#EXTINF:-1 tvg-id="ESPN.br@HD" tvg-name="ESPN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Esportes",ESPN
+#EXTINF:-1 tvg-id="ESPN.br@SD" tvg-name="ESPN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Esportes",ESPN
 #EXTGRP:🇧🇷 Brasil • Esportes
 http://181.78.197.59:8000/play/a07z/index.m3u8
-#EXTINF:-1 tvg-id="ESPN3.br@HD" tvg-name="ESPN 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Esportes",ESPN 3
+#EXTINF:-1 tvg-id="ESPN3.br@SD" tvg-name="ESPN 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Esportes",ESPN 3
 #EXTGRP:🇧🇷 Brasil • Esportes
 http://181.78.197.59:8000/play/a081/index.m3u8
-#EXTINF:-1 tvg-id="ESPN4.br@HD" tvg-name="ESPN 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Esportes",ESPN 4
+#EXTINF:-1 tvg-id="ESPN4.br@SD" tvg-name="ESPN 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Esportes",ESPN 4
 #EXTGRP:🇧🇷 Brasil • Esportes
 http://181.78.197.59:8000/play/a07n/index.m3u8
 #EXTINF:-1 tvg-id="PlutoTVEsportes.us@BR" tvg-name="Pluto TV Esportes" tvg-logo="https://images.pluto.tv/channels/5f32d2db0af67400077f29c4/colorLogoSVG_1780355759776.svg" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Esportes",Pluto TV Esportes
 #EXTGRP:🇧🇷 Brasil • Esportes
 https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8
+#EXTINF:-1 tvg-id="Xsports.br@SD" tvg-name="Xsports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3f/Xsports_logo.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Esportes",Xsports
+#EXTGRP:🇧🇷 Brasil • Esportes
+http://186.219.52.187/zoomoo/index.m3u8
 #EXTINF:-1 tvg-id="PlusMaisUm.br@HD" tvg-name="+MaisUm" tvg-logo="https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Filmes",+MaisUm
 #EXTGRP:🇧🇷 Brasil • Filmes
 https://stream.ichibansys.com:3230/hybrid/play.m3u8
@@ -170,9 +173,6 @@ http://170.83.16.50/SONY_MOVIES/index.m3u8
 #EXTINF:-1 tvg-id="TelecineAction.br@SD" tvg-name="Telecine Action" tvg-logo="https://i.imgur.com/BHYWG0h.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Filmes",Telecine Action
 #EXTGRP:🇧🇷 Brasil • Filmes
 http://46.151.196.223:14326
-#EXTINF:-1 tvg-id="WarnerChannel.us@Brazil" tvg-name="Warner Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Filmes",Warner Channel
-#EXTGRP:🇧🇷 Brasil • Filmes
-http://38.134.250.110:8000/play/a029/index.m3u8
 #EXTINF:-1 tvg-id="AWTV.br@HD" tvg-name="AWTV" tvg-logo="https://i.imgur.com/2tdMyef.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Séries",AWTV
 #EXTGRP:🇧🇷 Brasil • Séries
 #EXTVLCOPT:http-referrer=https://awtv.com.br
@@ -243,12 +243,6 @@ https://jmp2.uk/plu-63d2ba2f60bc8f0008981a0e.m3u8
 #EXTINF:-1 tvg-id="StarTrek.us@BR" tvg-name="Star Trek" tvg-logo="https://images.pluto.tv/channels/5efbd39f8c4ce900075d7698/colorLogoPNG.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Séries",Star Trek
 #EXTGRP:🇧🇷 Brasil • Séries
 https://jmp2.uk/plu-5ec5761aabe4690007f6e047.m3u8
-#EXTINF:-1 tvg-id="TNTNovelas.us@Brazil" tvg-name="TNT Novelas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/1920px-TNT_Novelas_2025.svg.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Séries",TNT Novelas
-#EXTGRP:🇧🇷 Brasil • Séries
-http://181.78.79.131:8000/play/a0na
-#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us@Brazil" tvg-name="TNT Series Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Séries",TNT Series Latin America
-#EXTGRP:🇧🇷 Brasil • Séries
-https://cdnbarinas.tvzamora.com/tntseries/index.m3u8
 #EXTINF:-1 tvg-id="TVSeries.br@SD" tvg-name="TV Series" tvg-logo="https://i.imgur.com/Ff5mj0o.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Séries",TV Series
 #EXTGRP:🇧🇷 Brasil • Séries
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
@@ -293,10 +287,7 @@ https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8
 https://streaming.onnethn.com/CARTOONITO/playlist.m3u8
 #EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Brazil" tvg-name="Discovery Kids Latin America" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Infantil",Discovery Kids Latin America
 #EXTGRP:🇧🇷 Brasil • Infantil
-https://cdnbarinas.tvzamora.com/discoverykids/index.m3u8
-#EXTINF:-1 tvg-id="DumDum.br@SD" tvg-name="DumDum" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Infantil",DumDum
-#EXTGRP:🇧🇷 Brasil • Infantil
-http://186.219.52.187/zoomoo/index.m3u8
+https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8
 #EXTINF:-1 tvg-id="NickJrClub.us@BR" tvg-name="Nick Jr. Club" tvg-logo="https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Infantil",Nick Jr. Club
 #EXTGRP:🇧🇷 Brasil • Infantil
 https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8
@@ -387,9 +378,6 @@ https://jmp2.uk/plu-5f357e91b18f0b00073583d2.m3u8
 #EXTINF:-1 tvg-id="ConectaMaisTV.br@SD" tvg-name="Conecta Mais TV" tvg-logo="https://i.imgur.com/qHwTWlz.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Entretenimento",Conecta Mais TV
 #EXTGRP:🇧🇷 Brasil • Entretenimento
 https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us@Brazil" tvg-name="Discovery Channel Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Entretenimento",Discovery Channel Latin America
-#EXTGRP:🇧🇷 Brasil • Entretenimento
-https://cdnbarinas.tvzamora.com/discoverychannel/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryWorld.us@Brazil" tvg-name="Discovery World" tvg-logo="https://i.imgur.com/yNFmUkE.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Entretenimento",Discovery World
 #EXTGRP:🇧🇷 Brasil • Entretenimento
 http://168.196.127.137:6001/play/a097/index.m3u8
@@ -573,9 +561,6 @@ https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
 #EXTINF:-1 tvg-id="CanalFutura.br@SD" tvg-name="Canal Futura" tvg-logo="https://i.imgur.com/LgynEBC.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Educação",Canal Futura
 #EXTGRP:🇧🇷 Brasil • Educação
 http://170.83.16.50/FUTURA/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryScienceLatinAmerica.us@Brazil" tvg-name="Discovery Science Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Educação",Discovery Science Latin America
-#EXTGRP:🇧🇷 Brasil • Educação
-https://cdnbarinas.tvzamora.com/dscience/index.m3u8
 #EXTINF:-1 tvg-id="ISTV.br@SD" tvg-name="ISTV" tvg-logo="https://i.imgur.com/RUKVrOH.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Educação",ISTV
 #EXTGRP:🇧🇷 Brasil • Educação
 https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
@@ -603,18 +588,12 @@ https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalRural.br@SD" tvg-name="Canal Rural" tvg-logo="https://i.imgur.com/w9R9IIX.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Variedades",Canal Rural
 #EXTGRP:🇧🇷 Brasil • Variedades
 http://186.219.52.187/canal_rural/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryTurboLatinAmerica.us@Brazil" tvg-name="Discovery Turbo Latin America" tvg-logo="https://i.imgur.com/1pQPxu3.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Variedades",Discovery Turbo Latin America
-#EXTGRP:🇧🇷 Brasil • Variedades
-http://38.134.250.110:8000/play/a01y/index.m3u8
 #EXTINF:-1 tvg-id="FishTV.br@SD" tvg-name="Fish TV" tvg-logo="https://www.fishtv.com/public/site/images/logos/fishtv.svg" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Variedades",Fish TV
 #EXTGRP:🇧🇷 Brasil • Variedades
 http://170.83.16.50/FISH_TV/index.m3u8
 #EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us@Brazil" tvg-name="Food Network Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Variedades",Food Network Latin America
 #EXTGRP:🇧🇷 Brasil • Variedades
 https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="HGTVLatinAmerica.us@Brazil" tvg-name="HGTV Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Variedades",HGTV Latin America
-#EXTGRP:🇧🇷 Brasil • Variedades
-https://cdnbarinas.tvzamora.com/hgtv/index.m3u8
 #EXTINF:-1 tvg-id="MacGyver.us@BR" tvg-name="MacGyver" tvg-logo="https://images.pluto.tv/channels/63eb9dc84e83e70008abea92/colorLogoPNG.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Variedades",MacGyver
 #EXTGRP:🇧🇷 Brasil • Variedades
 https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8
@@ -654,9 +633,6 @@ https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 #EXTINF:-1 tvg-id="ArarunaTV.br@SD" tvg-name="Araruna TV" tvg-logo="https://i.imgur.com/jl39ula.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Geral",Araruna TV
 #EXTGRP:🇧🇷 Brasil • Geral
 https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
-#EXTINF:-1 tvg-id="BoasNovas.br@SD" tvg-name="Boas Novas" tvg-logo="https://i.imgur.com/ZqhizdP.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Geral",Boas Novas
-#EXTGRP:🇧🇷 Brasil • Geral
-https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal25Jundiai.br@SD" tvg-name="Canal 25 Jundiai" tvg-logo="https://i.imgur.com/7igGMwH.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Geral",Canal 25 Jundiai
 #EXTGRP:🇧🇷 Brasil • Geral
 https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
@@ -753,7 +729,7 @@ https://maystreaming.cloudecast.com/redemeio/index.m3u8
 #EXTINF:-1 tvg-id="RedeSPTV.br@SD" tvg-name="Rede SPTV" tvg-logo="https://i.imgur.com/kh3LGAP.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Geral",Rede SPTV
 #EXTGRP:🇧🇷 Brasil • Geral
 https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
-#EXTINF:-1 tvg-id="RedeTV.br@HD" tvg-name="Rede TV!" tvg-logo="https://i.imgur.com/ZJgD38F.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Geral",Rede TV!
+#EXTINF:-1 tvg-id="RedeTV.br@SD" tvg-name="Rede TV!" tvg-logo="https://i.imgur.com/ZJgD38F.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Geral",Rede TV!
 #EXTGRP:🇧🇷 Brasil • Geral
 http://186.219.52.187/rede_tv/index.m3u8
 #EXTINF:-1 tvg-id="RedeTVMais.br@SD" tvg-name="Rede TV! Mais" tvg-logo="https://i.ibb.co/F0Tm2WP/2103f4c07b851d64b4c96955765a9a95.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Geral",Rede TV! Mais
@@ -789,9 +765,6 @@ https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Brazil" tvg-name="Studio Universal Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Geral",Studio Universal Latin America
 #EXTGRP:🇧🇷 Brasil • Geral
 http://187.102.210.46/universo/index.m3u8
-#EXTINF:-1 tvg-id="TCMLatinAmerica.us@Brazil" tvg-name="TCM Latin America" tvg-logo="https://i.imgur.com/QpDkrmT.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Geral",TCM Latin America
-#EXTGRP:🇧🇷 Brasil • Geral
-https://streaming.onnethn.com/TCM_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="TVACritica.br@SD" tvg-name="TV A Critica" tvg-logo="https://i.imgur.com/j51rBro.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Geral",TV A Critica
 #EXTGRP:🇧🇷 Brasil • Geral
 https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
@@ -895,6 +868,9 @@ https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSenado.br@SD" tvg-name="TV Senado" tvg-logo="https://i.imgur.com/duy6waL.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Geral",TV Senado
 #EXTGRP:🇧🇷 Brasil • Geral
 http://170.83.16.50/TV_SENADO/index.m3u8
+#EXTINF:-1 tvg-id="TVSulBahia.br@SD" tvg-name="TV Sul Bahia" tvg-logo="https://i.imgur.com/qM6nMWm.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Geral",TV Sul Bahia
+#EXTGRP:🇧🇷 Brasil • Geral
+https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TVVilaReal.br@SD" tvg-name="TV Vila Real" tvg-logo="https://i.imgur.com/Z1uWe7g.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Geral",TV Vila Real
 #EXTGRP:🇧🇷 Brasil • Geral
 https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8

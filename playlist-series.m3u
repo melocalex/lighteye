@@ -69,12 +69,6 @@ https://jmp2.uk/plu-63d2ba2f60bc8f0008981a0e.m3u8
 #EXTINF:-1 tvg-id="StarTrek.us@BR" tvg-name="Star Trek" tvg-logo="https://images.pluto.tv/channels/5efbd39f8c4ce900075d7698/colorLogoPNG.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Séries",Star Trek
 #EXTGRP:🇧🇷 Brasil • Séries
 https://jmp2.uk/plu-5ec5761aabe4690007f6e047.m3u8
-#EXTINF:-1 tvg-id="TNTNovelas.us@Brazil" tvg-name="TNT Novelas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/1920px-TNT_Novelas_2025.svg.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Séries",TNT Novelas
-#EXTGRP:🇧🇷 Brasil • Séries
-http://181.78.79.131:8000/play/a0na
-#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us@Brazil" tvg-name="TNT Series Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Séries",TNT Series Latin America
-#EXTGRP:🇧🇷 Brasil • Séries
-https://cdnbarinas.tvzamora.com/tntseries/index.m3u8
 #EXTINF:-1 tvg-id="TVSeries.br@SD" tvg-name="TV Series" tvg-logo="https://i.imgur.com/Ff5mj0o.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Séries",TV Series
 #EXTGRP:🇧🇷 Brasil • Séries
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
@@ -114,6 +108,9 @@ https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts
 #EXTINF:-1 tvg-id="TlnovelasLatinAmerica.mx@SD" tvg-name="Tlnovelas Latin America" tvg-logo="https://i.imgur.com/Rvm38Mu.png" tvg-language="spa" tvg-country="MX" group-title="🌎 América Latina • Séries",Tlnovelas Latin America
 #EXTGRP:🌎 América Latina • Séries
 http://138.121.15.230:9002/TELENOVELAS/index.m3u8
+#EXTINF:-1 tvg-id="TNTNovelas.us@ColombiaHD" tvg-name="TNT Novelas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/1920px-TNT_Novelas_2025.svg.png" tvg-language="spa" tvg-country="AR" group-title="🌎 América Latina • Séries",TNT Novelas
+#EXTGRP:🌎 América Latina • Séries
+http://181.78.79.131:8000/play/a0na
 #EXTINF:-1 tvg-id="Medium.de@ES" tvg-name="Medium" tvg-logo="https://images.pluto.tv/channels/6578808014fbe400086e21bc/colorLogoPNG.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Filmes",Medium
 #EXTGRP:🇪🇸 España • Filmes
 https://jmp2.uk/plu-6578808014fbe400086e21bc.m3u8
@@ -182,8 +179,7 @@ https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
 https://freecast-lukentvlive.vgcdn.net/out/v1/a4f31f297fc5440f814bd2cffd77e689/index.m3u8
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-name="HBO 2 Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" tvg-language="spa" tvg-country="US" group-title="🇺🇸 United States • Filmes",HBO 2 Latin America
 #EXTGRP:🇺🇸 United States • Filmes
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://cdnbarinas.tvzamora.com/hbo2/index.m3u8
+http://45.171.64.30:6060/play/a00i/index.m3u8
 #EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="HBO Xtreme Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png" tvg-language="spa" tvg-country="US" group-title="🇺🇸 United States • Filmes",HBO Xtreme Latin America
 #EXTGRP:🇺🇸 United States • Filmes
 http://181.78.61.202:8000/play/a02a
@@ -370,7 +366,7 @@ https://linear-11.frequency.stream/dist/glewedtv/11/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="ColdCaseFiles.us@SD" tvg-name="Cold Case Files" tvg-logo="https://i.imgur.com/mowSfj6.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Séries",Cold Case Files
 #EXTGRP:🇺🇸 United States • Séries
 https://pb-ab2qxzv3xf291.akamaized.net/Cold_Case_Files.m3u8
-#EXTINF:-1 tvg-id="Cops.us@Poland" tvg-name="Cops" tvg-logo="https://i.imgur.com/J3XO6V2.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Séries",Cops
+#EXTINF:-1 tvg-id="Cops.us@SD" tvg-name="Cops" tvg-logo="https://i.imgur.com/J3XO6V2.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Séries",Cops
 #EXTGRP:🇺🇸 United States • Séries
 https://jmp2.uk/plu-6554bd45aa9ffb00088e5589.m3u8
 #EXTINF:-1 tvg-id="CSI.us@SD" tvg-name="CSI" tvg-logo="https://i.imgur.com/xLLNEfA.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Séries",CSI
@@ -799,7 +795,7 @@ http://185.227.34.179:8080/hbo-2-hd/index.m3u8
 http://195.184.91.188:8080/play/14/index.m3u8
 #EXTINF:-1 tvg-id="ParamountNetwork.pl@SD" tvg-name="Paramount Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png" tvg-language="pol" tvg-country="PL" group-title="🏳️ Other Countries • Filmes",Paramount Network
 #EXTGRP:🏳️ Other Countries • Filmes
-http://edge01.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8
 #EXTINF:-1 tvg-id="PlutoTV90sClassics.de@FR" tvg-name="Pluto TV 90's Classics" tvg-logo="https://images.pluto.tv/channels/66b4990746762a00084c2f78/colorLogoPNG.png" tvg-language="fra" tvg-country="DE" group-title="🏳️ Other Countries • Filmes",Pluto TV 90's Classics
 #EXTGRP:🏳️ Other Countries • Filmes
 https://jmp2.uk/plu-66b4990746762a00084c2f78.m3u8
@@ -865,7 +861,7 @@ https://jmp2.uk/plu-68921b2f4fa995eff24df6c8.m3u8
 https://jmp2.uk/plu-64eca23c9c1e390008524ae6.m3u8
 #EXTINF:-1 tvg-id="OSNSeriesPrime.ae@SD" tvg-name="OSN Series Prime" tvg-logo="https://i.imgur.com/5UO3QHi.png" tvg-language="eng" tvg-country="AE" group-title="🏳️ Other Countries • Séries",OSN Series Prime
 #EXTGRP:🏳️ Other Countries • Séries
-http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
 #EXTINF:-1 tvg-id="SciFi.rs@SD" tvg-name="Sci Fi" tvg-logo="https://i.imgur.com/FPumwfg.png" tvg-language="srp;eng" tvg-country="RS" group-title="🏳️ Other Countries • Séries",Sci Fi
 #EXTGRP:🏳️ Other Countries • Séries
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
@@ -905,13 +901,13 @@ https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
 https://cdn-dvr.ntv.ru/Balabol/index.m3u8
 #EXTINF:-1 tvg-id="beINDrama1.qa@SD" tvg-name="beIN Drama 1" tvg-logo="https://i.imgur.com/d6AGFro.png" tvg-language="ara" tvg-country="QA" group-title="🏳️ Other Countries • Séries",beIN Drama 1
 #EXTGRP:🏳️ Other Countries • Séries
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8
 #EXTINF:-1 tvg-id="beINSeries1.qa@SD" tvg-name="beIN Series 1" tvg-logo="https://i.imgur.com/nCkbPOD.png" tvg-language="ara" tvg-country="QA" group-title="🏳️ Other Countries • Séries",beIN Series 1
 #EXTGRP:🏳️ Other Countries • Séries
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8
 #EXTINF:-1 tvg-id="beINSeries2.qa@SD" tvg-name="beIN Series 2" tvg-logo="https://i.imgur.com/c0B8bmf.png" tvg-language="ara" tvg-country="QA" group-title="🏳️ Other Countries • Séries",beIN Series 2
 #EXTGRP:🏳️ Other Countries • Séries
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8
 #EXTINF:-1 tvg-id="CBCDrama.eg@SD" tvg-name="CBC Drama" tvg-logo="https://i.imgur.com/I8YdakH.png" tvg-language="ara" tvg-country="EG" group-title="🏳️ Other Countries • Séries",CBC Drama
 #EXTGRP:🏳️ Other Countries • Séries
 http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
@@ -1007,10 +1003,10 @@ https://cdn-dvr.ntv.ru/Shef/index.m3u8
 https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8
 #EXTINF:-1 tvg-id="SkyCrime.it@HD" tvg-name="Sky Crime" tvg-logo="https://i.imgur.com/GtzBChY.png" tvg-language="ita" tvg-country="IT" group-title="🏳️ Other Countries • Séries",Sky Crime
 #EXTGRP:🏳️ Other Countries • Séries
-http://edge01.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8
 #EXTINF:-1 tvg-id="SkySerie.it@SD" tvg-name="Sky Serie" tvg-logo="https://i.imgur.com/ofaaIKf.png" tvg-language="ita" tvg-country="IT" group-title="🏳️ Other Countries • Séries",Sky Serie
 #EXTGRP:🏳️ Other Countries • Séries
-http://edge01.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Lyubov.ru@SD" tvg-name="Smotrim 100% Lyubov" tvg-logo="https://i.imgur.com/4EFh0nu.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Séries",Smotrim 100% Lyubov
 #EXTGRP:🏳️ Other Countries • Séries
 https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8

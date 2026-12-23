@@ -1,15 +1,15 @@
 # Status dashboard
 
-Generated at **2026-12-22T14:04:30.493Z**.
+Generated at **2026-12-23T13:47:23.955Z**.
 
 ## Discovery
 
 | Metric | Value |
 | --- | --- |
-| Channels discovered | 12885 |
-| Streams discovered (unique URLs) | 19075 |
-| Duplicate URLs collapsed | 11597 |
-| Channels with no metadata in the source | 2300 |
+| Channels discovered | 12758 |
+| Streams discovered (unique URLs) | 18730 |
+| Duplicate URLs collapsed | 11451 |
+| Channels with no metadata in the source | 2282 |
 
 ## Validation
 
@@ -17,13 +17,13 @@ A validation result depends on where the probe runs. The GitHub Actions runner s
 
 | Status | github-us | local-br |
 | --- | --- | --- |
-| WORKING | 11158 | 2173 |
-| UNSTABLE | 662 | 79 |
-| OFFLINE | 3864 | 991 |
-| TIMEOUT | 386 | 196 |
+| WORKING | 11075 | 2170 |
+| UNSTABLE | 667 | 79 |
+| OFFLINE | 3612 | 963 |
+| TIMEOUT | 385 | 196 |
 | GEO_BLOCKED | 19 | 0 |
-| AUTH_REQUIRED | 36 | 20 |
-| UNSUPPORTED | 728 | 140 |
+| AUTH_REQUIRED | 35 | 20 |
+| UNSUPPORTED | 737 | 138 |
 | UNKNOWN | 0 | 0 |
 
 | Observation point | Last run | Checked | Eligible | Fresh (skipped) |
@@ -35,73 +35,73 @@ A channel's status is the best among its streams. `UNKNOWN` dominates because ea
 
 | Status | Channels |
 | --- | --- |
-| WORKING | 8462 |
-| UNSTABLE | 413 |
+| WORKING | 8449 |
+| UNSTABLE | 415 |
 | OFFLINE | 0 |
-| TIMEOUT | 234 |
+| TIMEOUT | 235 |
 | GEO_BLOCKED | 0 |
 | AUTH_REQUIRED | 0 |
 | UNSUPPORTED | 0 |
-| UNKNOWN | 3717 |
+| UNKNOWN | 3600 |
 
 ## Published channels
 
-These are the channels that enter the validated playlists: eligible **and** carrying metadata in the source. A stream with no channel metadata is never published, so it is not counted here — there were 976 such streams in this run, and they appear only in `playlist-all.m3u`.
+These are the channels that enter the validated playlists: eligible **and** carrying metadata in the source. A stream with no channel metadata is never published, so it is not counted here — there were 978 such streams in this run, and they appear only in `playlist-all.m3u`.
 
 | Metric | Value |
 | --- | --- |
-| Channels published in the main playlist | 7899 |
-| Of those, status WORKING | 7504 |
-| Of those, unstable | 395 |
-| Brazilian channels | 305 |
-| International channels | 7594 |
-| With an alternative stream kept | 2325 |
-| With guide coverage | 967 |
-| With **verified** Portuguese audio | 59 |
+| Channels published in the main playlist | 7886 |
+| Of those, status WORKING | 7489 |
+| Of those, unstable | 397 |
+| Brazilian channels | 297 |
+| International channels | 7589 |
+| With an alternative stream kept | 2282 |
+| With guide coverage | 966 |
+| With **verified** Portuguese audio | 48 |
 | With **verified** subtitles | 1203 |
-| With unreliable subtitle detection (HLS) | 7769 |
+| With unreliable subtitle detection (HLS) | 7756 |
 
 ### By country group
 
 | Group | Published channels |
 | --- | --- |
-| OTHER | 4335 |
-| LATAM | 1351 |
-| US | 1285 |
-| BR | 305 |
-| ES | 252 |
-| UK | 179 |
-| INT | 153 |
+| OTHER | 4327 |
+| LATAM | 1346 |
+| US | 1292 |
+| BR | 297 |
+| ES | 254 |
+| UK | 177 |
+| INT | 154 |
 | PT | 39 |
 
 ### By category
 
 | Category | Published channels |
 | --- | --- |
-| Geral | 2843 |
-| Notícias | 838 |
-| Entretenimento | 728 |
-| Cultura | 705 |
-| Música | 588 |
-| Filmes | 501 |
-| Variedades | 379 |
-| Esportes | 341 |
-| Infantil | 324 |
-| Séries | 306 |
+| Geral | 2831 |
+| Notícias | 835 |
+| Entretenimento | 730 |
+| Cultura | 704 |
+| Música | 587 |
+| Filmes | 500 |
+| Variedades | 378 |
+| Esportes | 346 |
+| Infantil | 323 |
+| Séries | 305 |
 | Documentários | 165 |
-| Educação | 116 |
-| Animação | 65 |
+| Educação | 118 |
+| Animação | 64 |
 
 ## Programme guide
 
 | Metric | Value |
 | --- | --- |
-| Channels requested from the guide | 7899 |
-| Channels with a guide | 967 |
-| Measured coverage | 12.24% |
-| Programmes in the guide | 40127 |
+| Channels requested from the guide | 7886 |
+| Channels with a guide | 966 |
+| Measured coverage | 12.25% |
+| Programmes in the guide | 40985 |
 | Horizon | 72 h |
-| Channels without a guide | 6932 |
+| Channels without a guide | 6920 |
 
 ### Per-channel slices
 
@@ -109,11 +109,11 @@ A short guide in JSON, one file per channel, for consumers that do not parse XML
 
 | Metric | Value |
 | --- | --- |
-| Files | 967 |
-| Programmes | 30389 |
+| Files | 966 |
+| Programmes | 31071 |
 | Window | 24 h |
-| Total size | 6973 KB |
-| Largest file | 89.6 KB |
+| Total size | 7021 KB |
+| Largest file | 81.9 KB |
 | Index | `https://raw.githubusercontent.com/melocalex/lighteye/main/docs/epg/index.json` |
 
 iptv-org's guide coverage is partial by nature. The number above is the **measured** one, with no rounding up. The full list of channels without a guide is in `data/epg-coverage.json`.
@@ -122,34 +122,34 @@ iptv-org's guide coverage is partial by nature. The number above is the **measur
 
 | Source | Kind | OK | Channels requested | Channels with a guide | Programmes | Note |
 | --- | --- | --- | --- | --- | --- | --- |
-| mi.tv | grabber | yes | 218 | 201 | 10503 | - |
-| meuguia.tv | grabber | yes | 36 | 20 | 424 | - |
-| meo.pt | grabber | yes | 53 | 51 | 1785 | - |
-| nostv.pt | grabber | yes | 40 | 23 | 471 | - |
-| gatotv.com | grabber | yes | 135 | 120 | 3912 | - |
-| pluto.tv | grabber | yes | 400 | 388 | 12371 | - |
-| kanya-us | published | yes | n/a | 353 | 10661 | - |
+| mi.tv | grabber | yes | 218 | 201 | 10438 | - |
+| meuguia.tv | grabber | yes | 32 | 17 | 243 | - |
+| meo.pt | grabber | yes | 52 | 50 | 1739 | - |
+| nostv.pt | grabber | yes | 39 | 25 | 407 | - |
+| gatotv.com | grabber | yes | 143 | 139 | 5076 | - |
+| pluto.tv | grabber | yes | 400 | 387 | 12449 | - |
+| kanya-us | published | yes | n/a | 353 | 10633 | - |
 | kanya-ke | published | yes | n/a | 0 | 0 | - |
 
 ## Playlists
 
 | File | Contents | Channels | Entries | Sections |
 | --- | --- | --- | --- | --- |
-| `playlist.m3u` | Main (all sections, validated) | 7899 | 7899 | 100 |
-| `playlist-br.m3u` | Brazil | 305 | 305 | 13 |
-| `playlist-pt.m3u` | Portuguese (PT + Portuguese-speaking) | 360 | 360 | 33 |
-| `playlist-movies.m3u` | Movies | 503 | 503 | 10 |
-| `playlist-series.m3u` | Series (TV shows) | 347 | 347 | 14 |
-| `playlist-sports.m3u` | Sports | 343 | 343 | 9 |
-| `playlist-international.m3u` | International (everything outside Brazil) | 7594 | 7594 | 87 |
-| `playlist-all.m3u` | Everything, including unverified and unavailable | 12826 | 18997 | 101 |
+| `playlist.m3u` | Main (all sections, validated) | 7886 | 7886 | 100 |
+| `playlist-br.m3u` | Brazil | 297 | 297 | 13 |
+| `playlist-pt.m3u` | Portuguese (PT + Portuguese-speaking) | 352 | 352 | 33 |
+| `playlist-movies.m3u` | Movies | 502 | 502 | 10 |
+| `playlist-series.m3u` | Series (TV shows) | 346 | 346 | 14 |
+| `playlist-sports.m3u` | Sports | 348 | 348 | 9 |
+| `playlist-international.m3u` | International (everything outside Brazil) | 7589 | 7589 | 87 |
+| `playlist-all.m3u` | Everything, including unverified and unavailable | 12699 | 18654 | 101 |
 
 ## Known limitations
 
 - Results from 2 observation points (local-br, github-us) are reported separately and **do not add up**: the same stream can be WORKING at one and GEO_BLOCKED at another.
-- 3717 channels have never been checked. The per-run cap is `validation.maxChecksPerRun` = 1200; coverage grows each round.
-- Measured guide coverage: 967 of 7899 channels in the main playlist (6932 without a guide). Measured, with no rounding up.
-- 9302 channels are served over HLS. ffprobe does not open the subtitle variant playlist, so **absence of a subtitle track does not prove absence of subtitles** on those channels.
+- 3600 channels have never been checked. The per-run cap is `validation.maxChecksPerRun` = 1200; coverage grows each round.
+- Measured guide coverage: 966 of 7886 channels in the main playlist (6920 without a guide). Measured, with no rounding up.
+- 9269 channels are served over HLS. ffprobe does not open the subtitle variant playlist, so **absence of a subtitle track does not prove absence of subtitles** on those channels.
 - No playlist performs automatic failover. Alternative streams are kept in `data/channels.json`, but switching streams is up to the player: the project neither implements nor has tested failover, so it does not claim one exists.
 - Nothing here circumvents DRM, authentication, paywalls or geoblocking. `GEO_BLOCKED` is only a diagnostic label, based on HTTP 451 or explicit text in the response.
-- 2300 streams have no channel metadata in the source. They stay out of the validated playlists and appear only in `playlist-all.m3u`, because classifying by channel name would be guessing.
+- 2282 streams have no channel metadata in the source. They stay out of the validated playlists and appear only in `playlist-all.m3u`, because classifying by channel name would be guessing.
