@@ -68,9 +68,6 @@ https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
 #EXTINF:-1 tvg-id="ElCanaldelFutbol.ec@SD" tvg-name="El Canal del Futbol" tvg-logo="https://i.imgur.com/Wj5ZaJw.png" tvg-language="spa" tvg-country="EC" group-title="🌎 América Latina • Esportes",El Canal del Futbol
 #EXTGRP:🌎 América Latina • Esportes
 http://186.33.57.100:8000/play/a2bk/index.m3u8
-#EXTINF:-1 tvg-id="EntelGolPlus.bo@SD" tvg-name="Entel Gol+" tvg-logo="https://www.entel.bo/activos/assets/images/icons/icoENTGOL.png" tvg-language="spa" tvg-country="BO" group-title="🌎 América Latina • Esportes",Entel Gol+
-#EXTGRP:🌎 América Latina • Esportes
-http://186.33.57.100:8000/play/a2il/index.m3u8
 #EXTINF:-1 tvg-id="ESPN2LatinAmerica.us@Argentina" tvg-name="ESPN 2 Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" tvg-language="spa" tvg-country="AR" group-title="🌎 América Latina • Esportes",ESPN 2 Latin America
 #EXTGRP:🌎 América Latina • Esportes
 http://38.211.118.56:50002/play/a0fa/index.m3u8
@@ -165,6 +162,9 @@ https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1
 #EXTINF:-1 tvg-id="GolfChannelLatinAmerica.us@SD" tvg-name="Golf Channel Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Golf_Channel_Logo_2018.png/960px-Golf_Channel_Logo_2018.png" tvg-language="spa" tvg-country="US" group-title="🇺🇸 United States • Esportes",Golf Channel Latin America
 #EXTGRP:🇺🇸 United States • Esportes
 http://15.204.246.24:8080/GolfChannelHD/index.m3u8
+#EXTINF:-1 tvg-id="MLBNetwork.us@SD" tvg-name="MLB Network" tvg-logo="https://i.imgur.com/sA5V39D.png" tvg-language="eng;spa" tvg-country="US" group-title="🇺🇸 United States • Esportes",MLB Network
+#EXTGRP:🇺🇸 United States • Esportes
+http://edge02.cdn.omxx.net/live/en/us/unit/mlb_network/index.m3u8
 #EXTINF:-1 tvg-id="PlutoTVDeportes.us@LatAm" tvg-name="Pluto TV Deportes" tvg-logo="https://images.pluto.tv/channels/5dcde07af1c85b0009b18651/colorLogoPNG_1766080575034.png" tvg-language="spa" tvg-country="US" group-title="🇺🇸 United States • Esportes",Pluto TV Deportes
 #EXTGRP:🇺🇸 United States • Esportes
 https://jmp2.uk/plu-5dcde07af1c85b0009b18651.m3u8
@@ -192,6 +192,9 @@ https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
 #EXTINF:-1 tvg-id="AmericanNinjaWarrior.us@SD" tvg-name="American Ninja Warrior" tvg-logo="https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792421696158.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",American Ninja Warrior
 #EXTGRP:🇺🇸 United States • Esportes
 https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
+#EXTINF:-1 tvg-id="beINSportsUSA.us@SD" tvg-name="beIN Sports USA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg/500px-BeIN_Sports_logo_%28vertical_version%29.svg.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",beIN Sports USA
+#EXTGRP:🇺🇸 United States • Esportes
+http://edge02.cdn.omxx.net/live/en/us/unit/bein_sports/index.m3u8
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" tvg-name="beIN SPORTS XTRA" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",beIN SPORTS XTRA
 #EXTGRP:🇺🇸 United States • Esportes
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
@@ -213,6 +216,9 @@ https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
 #EXTINF:-1 tvg-id="CBSSportsHQ.us@SD" tvg-name="CBS Sports HQ" tvg-logo="https://i.imgur.com/q8BENJg.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",CBS Sports HQ
 #EXTGRP:🇺🇸 United States • Esportes
 https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
+#EXTINF:-1 tvg-id="CBSSportsNetworkUSA.us@HD" tvg-name="CBS Sports Network USA" tvg-logo="https://i.imgur.com/A8CnA8g.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",CBS Sports Network USA
+#EXTGRP:🇺🇸 United States • Esportes
+http://edge02.cdn.omxx.net/live/en/us/unit/cbs_sports_network/index.m3u8
 #EXTINF:-1 tvg-id="DraftKingsNetwork.us@SD" tvg-name="DraftKings Network" tvg-logo="https://i.imgur.com/SFYhgrt.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",DraftKings Network
 #EXTGRP:🇺🇸 United States • Esportes
 https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8
@@ -258,6 +264,9 @@ https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 #EXTINF:-1 tvg-id="GolazoNetwork.us@SD" tvg-name="Golazo Network" tvg-logo="https://images.pluto.tv/channels/63a0e33a45264d000850ed7e/colorLogoPNG_1731835813404.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",Golazo Network
 #EXTGRP:🇺🇸 United States • Esportes
 https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
+#EXTINF:-1 tvg-id="GolfChannel.us@SD" tvg-name="Golf Channel" tvg-logo="https://i.imgur.com/Lgux6Ik.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",Golf Channel
+#EXTGRP:🇺🇸 United States • Esportes
+http://edge02.cdn.omxx.net/live/en/us/unit/golf_channel/index.m3u8
 #EXTINF:-1 tvg-id="HBCUGOSports.us@SD" tvg-name="HBCU-GO Sports" tvg-logo="https://i.imgur.com/TY6sx5W.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",HBCU-GO Sports
 #EXTGRP:🇺🇸 United States • Esportes
 https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
@@ -273,6 +282,12 @@ https://jmp2.uk/plu-65bcc9c8d77d450008b34c6b.m3u8
 #EXTINF:-1 tvg-id="NBATV.us@SD" tvg-name="NBA TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",NBA TV
 #EXTGRP:🇺🇸 United States • Esportes
 http://23.237.104.106:8080/USA_NBA/index.m3u8
+#EXTINF:-1 tvg-id="NBCSportsBoston.us@SD" tvg-name="NBC Sports Boston" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/NBC_Sports_Boston.png/960px-NBC_Sports_Boston.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",NBC Sports Boston
+#EXTGRP:🇺🇸 United States • Esportes
+http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_boston/index.m3u8
+#EXTINF:-1 tvg-id="NBCSportsCaliforniaPlus.us@HD" tvg-name="NBC Sports California Plus" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",NBC Sports California Plus
+#EXTGRP:🇺🇸 United States • Esportes
+http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_california/index.m3u8
 #EXTINF:-1 tvg-id="NBCSportsNOW.us@SD" tvg-name="NBC Sports NOW" tvg-logo="https://i.imgur.com/EzNf2Yx.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",NBC Sports NOW
 #EXTGRP:🇺🇸 United States • Esportes
 https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
@@ -285,6 +300,9 @@ https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8
 #EXTINF:-1 tvg-id="NFLNetwork.us@SD" tvg-name="NFL Network" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",NFL Network
 #EXTGRP:🇺🇸 United States • Esportes
 http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
+#EXTINF:-1 tvg-id="NFLRedZone.us@SD" tvg-name="NFL RedZone" tvg-logo="https://i.imgur.com/5lPqQj5.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",NFL RedZone
+#EXTGRP:🇺🇸 United States • Esportes
+http://edge02.cdn.omxx.net/live/en/us/unit/nfl_redzone/index.m3u8
 #EXTINF:-1 tvg-id="NHLNetwork.us@SD" tvg-name="NHL Network" tvg-logo="https://i.imgur.com/UNZ8bef.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",NHL Network
 #EXTGRP:🇺🇸 United States • Esportes
 https://nhl-firetv.amagi.tv/playlist.m3u8
@@ -378,12 +396,15 @@ https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8
 #EXTINF:-1 tvg-id="Unbeaten.us@SD" tvg-name="Unbeaten" tvg-logo="https://i.imgur.com/LmkNt3v.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",Unbeaten
 #EXTGRP:🇺🇸 United States • Esportes
 https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
-#EXTINF:-1 tvg-id="Willow.us@SD" tvg-name="Willow" tvg-logo="https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",Willow
+#EXTINF:-1 tvg-id="USANetwork.us@East" tvg-name="USA Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",USA Network
 #EXTGRP:🇺🇸 United States • Esportes
-https://tvsen5.aynaott.com/willowhd/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8
 #EXTINF:-1 tvg-id="WillowSports.us@SD" tvg-name="Willow Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",Willow Sports
 #EXTGRP:🇺🇸 United States • Esportes
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
+#EXTINF:-1 tvg-id="WWENetwork.us@SD" tvg-name="WWE Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/WWE_Network_logo.svg/500px-WWE_Network_logo.svg.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",WWE Network
+#EXTGRP:🇺🇸 United States • Esportes
+http://edge02.cdn.omxx.net/live/en/us/unit/wwe_network/index.m3u8
 #EXTINF:-1 tvg-id="XFCTV.us@SD" tvg-name="XFC TV" tvg-logo="https://i.imgur.com/LcfzmG0.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Esportes",XFC TV
 #EXTGRP:🇺🇸 United States • Esportes
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2247
@@ -420,9 +441,6 @@ http://45.186.254.75:8000/play/a0en/index.m3u8
 #EXTINF:-1 tvg-id="ESPN4LatinAmerica.us@South" tvg-name="ESPN 4 Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" tvg-language="spa" group-title="🌐 International • Esportes",ESPN 4 Latin America
 #EXTGRP:🌐 International • Esportes
 http://38.250.174.39:8199/play/a03i/index.m3u8
-#EXTINF:-1 tvg-id="ESPN5LatinAmerica.us@South" tvg-name="ESPN 5 Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png" tvg-language="spa" group-title="🌐 International • Esportes",ESPN 5 Latin America
-#EXTGRP:🌐 International • Esportes
-http://181.78.12.119:16123/play/ch19/index.m3u8
 #EXTINF:-1 tvg-id="ESPN6LatinAmerica.us@SD" tvg-name="ESPN 6 Latin America" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png" tvg-language="spa" group-title="🌐 International • Esportes",ESPN 6 Latin America
 #EXTGRP:🌐 International • Esportes
 http://38.250.174.39:8199/play/a01a/index.m3u8
@@ -540,6 +558,9 @@ https://mumbai-edge.smartplaytv.in/TraceSport/index.m3u8
 #EXTINF:-1 tvg-id="TSNTheOcho.ca@SD" tvg-name="TSN The Ocho" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png" tvg-language="eng" tvg-country="CA" group-title="🏳️ Other Countries • Esportes",TSN The Ocho
 #EXTGRP:🏳️ Other Countries • Esportes
 https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
+#EXTINF:-1 tvg-id="VideolandSports.tw@SD" tvg-name="Videoland Sports" tvg-logo="https://i.imgur.com/9FCjq5E.png" tvg-language="zho;eng" tvg-country="TW" group-title="🏳️ Other Countries • Esportes",Videoland Sports
+#EXTGRP:🏳️ Other Countries • Esportes
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport
 #EXTINF:-1 tvg-id="WSport.za@SD" tvg-name="W-Sport" tvg-logo="https://i.imgur.com/K4GDwMp.png" tvg-language="eng" tvg-country="ZA" group-title="🏳️ Other Countries • Esportes",W-Sport
 #EXTGRP:🏳️ Other Countries • Esportes
 http://88.212.7.14/live/wsport_atk/index.m3u8
@@ -706,7 +727,7 @@ http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8
 #EXTINF:-1 tvg-id="beINSportsXtra9.qa@SD" tvg-name="beIN Sports Xtra 9" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_Digital_09_Bein.com_.png" tvg-language="ara" tvg-country="QA" group-title="🏳️ Other Countries • Esportes",beIN Sports Xtra 9
 #EXTGRP:🏳️ Other Countries • Esportes
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8
-#EXTINF:-1 tvg-id="Belarus5.by@HD" tvg-name="Belarus-5" tvg-logo="https://i.imgur.com/NJsRFud.png" tvg-language="rus" tvg-country="BY" group-title="🏳️ Other Countries • Esportes",Belarus-5
+#EXTINF:-1 tvg-id="Belarus5.by@Internet" tvg-name="Belarus-5" tvg-logo="https://i.imgur.com/NJsRFud.png" tvg-language="rus" tvg-country="BY" group-title="🏳️ Other Countries • Esportes",Belarus-5
 #EXTGRP:🏳️ Other Countries • Esportes
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTVBilliards.cn@HD" tvg-name="CCTV-Billiards" tvg-logo="https://i.imgur.com/WK3keM9.png" tvg-language="zho" tvg-country="CN" group-title="🏳️ Other Countries • Esportes",CCTV-Billiards
@@ -727,16 +748,16 @@ https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8
 http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="DigiSport1.ro@HD" tvg-name="Digi Sport 1" tvg-logo="https://i.imgur.com/5zMxDYq.png" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Esportes",Digi Sport 1
 #EXTGRP:🏳️ Other Countries • Esportes
-http://92.83.151.161:8808/play/a041/index.m3u8
-#EXTINF:-1 tvg-id="DigiSport2.ro@SD" tvg-name="Digi Sport 2" tvg-logo="https://i.imgur.com/KWDUi3v.png" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Esportes",Digi Sport 2
+http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_1_hd/index.m3u8
+#EXTINF:-1 tvg-id="DigiSport2.ro@HD" tvg-name="Digi Sport 2" tvg-logo="https://i.imgur.com/KWDUi3v.png" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Esportes",Digi Sport 2
 #EXTGRP:🏳️ Other Countries • Esportes
-http://92.83.151.161:8808/play/a046/index.m3u8
-#EXTINF:-1 tvg-id="DigiSport3.ro@HD" tvg-name="Digi Sport 3" tvg-logo="https://i.imgur.com/T1ci5UK.png" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Esportes",Digi Sport 3
+http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_2_hd/index.m3u8
+#EXTINF:-1 tvg-id="DigiSport3.ro@SD" tvg-name="Digi Sport 3" tvg-logo="https://i.imgur.com/T1ci5UK.png" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Esportes",Digi Sport 3
 #EXTGRP:🏳️ Other Countries • Esportes
-http://92.83.151.161:8808/play/a048/index.m3u8
+http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_3/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport4.ro@SD" tvg-name="Digi Sport 4" tvg-logo="https://i.imgur.com/Knj9I6f.png" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Esportes",Digi Sport 4
 #EXTGRP:🏳️ Other Countries • Esportes
-http://92.83.151.161:8808/play/a04d/index.m3u8
+http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_4/index.m3u8
 #EXTINF:-1 tvg-id="DongNaiTV2.vn@SD" tvg-name="Dong Nai TV 2" tvg-logo="https://i.imgur.com/tNKPSkO.png" tvg-language="vie" tvg-country="VN" group-title="🏳️ Other Countries • Esportes",Dong Nai TV 2
 #EXTGRP:🏳️ Other Countries • Esportes
 https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8
