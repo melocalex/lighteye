@@ -74,6 +74,9 @@ https://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8
 #EXTINF:-1 tvg-id="PlutoTVTerrorTrash.us@BR" tvg-name="Pluto TV Terror Trash" tvg-logo="https://images.pluto.tv/channels/66aa67493a4ad2000806d91b/colorLogoPNG.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Filmes",Pluto TV Terror Trash
 #EXTGRP:🇧🇷 Brasil • Filmes
 https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8
+#EXTINF:-1 tvg-id="REDESBC.br@HD" tvg-name="REDE SBC" tvg-logo="https://i.ibb.co/wFN65L6s/IMG-20261221-WA0000.jpg" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Filmes",REDE SBC
+#EXTGRP:🇧🇷 Brasil • Filmes
+https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
 #EXTINF:-1 tvg-id="SonyMovies.br@SD" tvg-name="Sony Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Filmes",Sony Movies
 #EXTGRP:🇧🇷 Brasil • Filmes
 http://170.83.16.50/SONY_MOVIES/index.m3u8
@@ -581,7 +584,7 @@ https://jmp2.uk/plu-634dacf51d90320007fcd5fa.m3u8
 http://edge02.cdn.omxx.net/live/en/us/unit/sundance_hd/index.m3u8
 #EXTINF:-1 tvg-id="SYFY.us@East" tvg-name="SYFY" tvg-logo="https://i.imgur.com/4fMWhUE.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",SYFY
 #EXTGRP:🇺🇸 United States • Filmes
-http://23.237.104.106:8080/USA_SYFY/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/syfy/index.m3u8
 #EXTINF:-1 tvg-id="TCM.us@East" tvg-name="TCM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",TCM
 #EXTGRP:🇺🇸 United States • Filmes
 http://edge02.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
@@ -647,10 +650,10 @@ http://88.212.7.14/live/test_amc_25p/playlist.m3u8
 http://138.121.15.230:9002/AMC/index.m3u8
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us@Andes" tvg-name="AXN Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-language="spa" group-title="🌐 International • Filmes",AXN Latin America
 #EXTGRP:🌐 International • Filmes
-http://181.78.8.199:8000/play/a0cu/index.m3u8
+http://38.250.174.39:8199/play/a03e/index.m3u8
 #EXTINF:-1 tvg-id="Cinecanal.us@Pacific" tvg-name="Cinecanal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" tvg-language="spa" group-title="🌐 International • Filmes",Cinecanal
 #EXTGRP:🌐 International • Filmes
-http://138.121.15.230:9002/CINECANAL/index.m3u8
+http://38.250.174.39:8199/play/a03c/index.m3u8
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@Panregional" tvg-name="Star Channel Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" tvg-language="spa" group-title="🌐 International • Filmes",Star Channel Latin America
 #EXTGRP:🌐 International • Filmes
 http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
@@ -951,9 +954,6 @@ http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTVTheFirstTheater.cn@HD" tvg-name="CCTV-The First Theater" tvg-logo="https://i.imgur.com/eFxD3hq.png" tvg-language="zho" tvg-country="CN" group-title="🏳️ Other Countries • Filmes",CCTV-The First Theater
 #EXTGRP:🏳️ Other Countries • Filmes
 http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CelestialClassicMovies.hk@SD" tvg-name="Celestial Classic Movies" tvg-logo="https://i.imgur.com/1VhXilw.png" tvg-language="zho;ind" tvg-country="HK" group-title="🏳️ Other Countries • Filmes",Celestial Classic Movies
-#EXTGRP:🏳️ Other Countries • Filmes
-http://70.39.201.210/gatt/?id=gat%3A%3Acccm
 #EXTINF:-1 tvg-id="Cine666byPlutoTV.de@FR" tvg-name="Cine 666 by Pluto TV" tvg-logo="https://images.pluto.tv/channels/6823648580b2665220d9e69a/colorLogoPNG-1757404141.png" tvg-language="fra" tvg-country="DE" group-title="🏳️ Other Countries • Filmes",Cine 666 by Pluto TV
 #EXTGRP:🏳️ Other Countries • Filmes
 https://jmp2.uk/plu-6823648580b2665220d9e69a.m3u8
@@ -1166,7 +1166,7 @@ https://live.presstv.co.uk/hls/ifilmar.m3u8
 https://live.presstv.co.uk/hls/ifilmfa.m3u8
 #EXTINF:-1 tvg-id="IndiyskoyeKino.ru@SD" tvg-name="Indiyskoye Kino" tvg-logo="https://i.imgur.com/LL8GyCh.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Filmes",Indiyskoye Kino
 #EXTGRP:🏳️ Other Countries • Filmes
-http://188.113.190.12/329/index.m3u8
+http://185.121.1.163:8083/IndiyskoeKino/index.m3u8
 #EXTINF:-1 tvg-id="ItageTV.ng@SD" tvg-name="Itage TV" tvg-logo="https://i.imgur.com/FP1aUPw.jpg" tvg-language="yor" tvg-country="NG" group-title="🏳️ Other Countries • Filmes",Itage TV
 #EXTGRP:🏳️ Other Countries • Filmes
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_011/Stream/playlist.m3u8
@@ -1189,7 +1189,7 @@ http://88.212.15.50/live/test_kino_barrandov_sd_hevc50/playlist.m3u8
 http://213.91.179.28:8000/play/a041
 #EXTINF:-1 tvg-id="KinoTV.ru@HD" tvg-name="Kino TV" tvg-logo="https://i.imgur.com/sMpamNO.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Filmes",Kino TV
 #EXTGRP:🏳️ Other Countries • Filmes
-https://vod.tuva.ru/kinotv/index.m3u8
+http://185.121.1.163:8083/KinoTV/index.m3u8
 #EXTINF:-1 tvg-id="Kinoman.ru@SD" tvg-name="Kinoman" tvg-logo="https://i.imgur.com/38yMv7L.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Filmes",Kinoman
 #EXTGRP:🏳️ Other Countries • Filmes
 http://185.121.1.163:8083/Kinoman/index.m3u8
@@ -1530,9 +1530,6 @@ http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8
 #EXTINF:-1 tvg-id="VFilmPremiere.se@SD" tvg-name="V Film Premiere" tvg-logo="https://i.imgur.com/QdFKe21.png" tvg-language="swe" tvg-country="SE" group-title="🏳️ Other Countries • Filmes",V Film Premiere
 #EXTGRP:🏳️ Other Countries • Filmes
 http://edge02.cdn.omxx.net/live/se/se/unit/v_film_premiere/index.m3u8
-#EXTINF:-1 tvg-id="VideolandMovie.tw@SD" tvg-name="Videoland Movie" tvg-logo="https://i.imgur.com/nrurO3e.png" tvg-language="zho" tvg-country="TW" group-title="🏳️ Other Countries • Filmes",Videoland Movie
-#EXTGRP:🏳️ Other Countries • Filmes
-http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie
 #EXTINF:-1 tvg-id="vijuTV1000.ru@SD" tvg-name="viju TV1000" tvg-logo="https://i.imgur.com/ZMsyjSr.png" tvg-language="rus" tvg-country="RU" group-title="🏳️ Other Countries • Filmes",viju TV1000
 #EXTGRP:🏳️ Other Countries • Filmes
 http://185.121.1.163:8083/TV1000/index.m3u8
@@ -1552,6 +1549,9 @@ http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
 #EXTGRP:🏳️ Other Countries • Filmes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://103.175.73.12:8080/live/270/270_0.m3u8
+#EXTINF:-1 tvg-id="ZeeAflam.ae@SD" tvg-name="Zee Aflam" tvg-logo="https://i.imgur.com/ZxknutA.png" tvg-language="ara" tvg-country="AE" group-title="🏳️ Other Countries • Filmes",Zee Aflam
+#EXTGRP:🏳️ Other Countries • Filmes
+http://edge02.cdn.omxx.net/live/in/in/zee/zee_aflam/index.m3u8
 #EXTINF:-1 tvg-id="ZeeCinema.in@HD" tvg-name="Zee Cinema" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png" tvg-language="hin" tvg-country="IN" group-title="🏳️ Other Countries • Filmes",Zee Cinema
 #EXTGRP:🏳️ Other Countries • Filmes
 https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8

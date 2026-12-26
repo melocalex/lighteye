@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-25T13:48:59.755Z",
+ "generatedAt": "2026-12-26T13:05:51.693Z",
  "horizonHours": 72,
- "channelsRequested": 7913,
+ "channelsRequested": 7909,
  "channelsWithGuide": 974,
- "coveragePercent": 12.31,
- "programmes": 39806,
+ "coveragePercent": 12.32,
+ "programmes": 40624,
  "sources": [
   {
    "id": "mi.tv",
@@ -12,7 +12,7 @@
    "ok": true,
    "requestedChannels": 218,
    "channelsWithProgrammes": 201,
-   "programmes": 9852,
+   "programmes": 9762,
    "note": null
   },
   {
@@ -20,8 +20,8 @@
    "kind": "grabber",
    "ok": true,
    "requestedChannels": 32,
-   "channelsWithProgrammes": 16,
-   "programmes": 232,
+   "channelsWithProgrammes": 15,
+   "programmes": 367,
    "note": null
   },
   {
@@ -30,7 +30,7 @@
    "ok": true,
    "requestedChannels": 52,
    "channelsWithProgrammes": 50,
-   "programmes": 1695,
+   "programmes": 1725,
    "note": null
   },
   {
@@ -38,8 +38,8 @@
    "kind": "grabber",
    "ok": true,
    "requestedChannels": 39,
-   "channelsWithProgrammes": 23,
-   "programmes": 431,
+   "channelsWithProgrammes": 24,
+   "programmes": 403,
    "note": null
   },
   {
@@ -48,7 +48,7 @@
    "ok": true,
    "requestedChannels": 148,
    "channelsWithProgrammes": 144,
-   "programmes": 4913,
+   "programmes": 5156,
    "note": null
   },
   {
@@ -57,7 +57,7 @@
    "ok": true,
    "requestedChannels": 400,
    "channelsWithProgrammes": 387,
-   "programmes": 12342,
+   "programmes": 12649,
    "note": null
   },
   {
@@ -66,7 +66,7 @@
    "ok": true,
    "requestedChannels": -1,
    "channelsWithProgrammes": 356,
-   "programmes": 10341,
+   "programmes": 10562,
    "note": null
   },
   {
@@ -80,10 +80,10 @@
   }
  ],
  "dropped": {
-  "duplicates": 13495,
-  "outOfHorizon": 10191,
+  "duplicates": 13469,
+  "outOfHorizon": 9479,
   "invalidTimestamp": 0,
-  "unknownChannel": 54100,
+  "unknownChannel": 53730,
   "malformed": 0
  },
  "missingChannels": [
@@ -670,11 +670,18 @@
    "guideSites": []
   },
   {
+   "tvgId": "REDESBC.br@HD",
+   "name": "REDE SBC",
+   "countryGroup": "BR",
+   "guideSites": []
+  },
+  {
    "tvgId": "RedeSeculo21.br@SD",
    "name": "Rede Seculo 21",
    "countryGroup": "BR",
    "guideSites": [
-    "mi.tv"
+    "mi.tv",
+    "redeseculo21.com.br"
    ]
   },
   {
@@ -818,12 +825,6 @@
   {
    "tvgId": "TVAlternativa.br@SD",
    "name": "TV Alternativa",
-   "countryGroup": "BR",
-   "guideSites": []
-  },
-  {
-   "tvgId": "TVArapuan.br@SD",
-   "name": "TV Arapuan",
    "countryGroup": "BR",
    "guideSites": []
   },
@@ -1110,6 +1111,12 @@
   {
    "tvgId": "3CatPlatsbruts.es@SD",
    "name": "3Cat Plats bruts",
+   "countryGroup": "ES",
+   "guideSites": []
+  },
+  {
+   "tvgId": "3CatInfo.es@SD",
+   "name": "3CatInfo",
    "countryGroup": "ES",
    "guideSites": []
   },
@@ -3038,16 +3045,6 @@
    ]
   },
   {
-   "tvgId": "NicktoonsScandinavia.nl@SD",
-   "name": "Nicktoons Scandinavia",
-   "countryGroup": "INT",
-   "guideSites": [
-    "teliatv.ee",
-    "tv.nu",
-    "tv24.se"
-   ]
-  },
-  {
    "tvgId": "NowMediaTelevision.us@HD",
    "name": "NowMedia Television",
    "countryGroup": "INT",
@@ -3383,12 +3380,6 @@
   {
    "tvgId": "A7TV.do@HD",
    "name": "A7 TV",
-   "countryGroup": "LATAM",
-   "guideSites": []
-  },
-  {
-   "tvgId": "ABCTeleshow.pe@SD",
-   "name": "ABC Teleshow",
    "countryGroup": "LATAM",
    "guideSites": []
   },
@@ -6984,12 +6975,6 @@
   {
    "tvgId": "MontonesTV.do@HD",
    "name": "Montones TV",
-   "countryGroup": "LATAM",
-   "guideSites": []
-  },
-  {
-   "tvgId": "MonumentalTV.py@SD",
-   "name": "Monumental TV",
    "countryGroup": "LATAM",
    "guideSites": []
   },
@@ -11574,6 +11559,12 @@
    "guideSites": []
   },
   {
+   "tvgId": "AdinkraTV.gh@SD",
+   "name": "Adinkra TV",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
    "tvgId": "ADNTVPlus.fr@SD",
    "name": "ADN TV+",
    "countryGroup": "OTHER",
@@ -11647,12 +11638,6 @@
     "vidio.com",
     "watch.whaletvplus.com"
    ]
-  },
-  {
-   "tvgId": "AfricanewsFrench.fr@SD",
-   "name": "Africanews French",
-   "countryGroup": "OTHER",
-   "guideSites": []
   },
   {
    "tvgId": "AfrikInfoTV.gn@SD",
@@ -11813,6 +11798,12 @@
   {
    "tvgId": "AksuTV.tr@SD",
    "name": "Aksu TV",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
+   "tvgId": "AKTV.id@SD",
+   "name": "AKTV",
    "countryGroup": "OTHER",
    "guideSites": []
   },
@@ -13089,17 +13080,12 @@
    "guideSites": []
   },
   {
-   "tvgId": "ARDalpha.de@SD",
+   "tvgId": "ARDalpha.de@HD",
    "name": "ARD-alpha",
    "countryGroup": "OTHER",
    "guideSites": [
-    "m.tv.sms.cz",
-    "programtv.onet.pl",
-    "teleboy.ch",
-    "tv.blue.ch",
-    "tv.lv",
-    "tv.post.lu",
-    "web.magentatv.de"
+    "sky.com",
+    "tv.magenta.at"
    ]
   },
   {
@@ -15960,12 +15946,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "CelestialClassicMovies.hk@SD",
-   "name": "Celestial Classic Movies",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
    "tvgId": "CenterTV.gr@SD",
    "name": "Center TV",
    "countryGroup": "OTHER",
@@ -16692,6 +16672,12 @@
    "guideSites": []
   },
   {
+   "tvgId": "ClubTV.it@SD",
+   "name": "Club TV",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
    "tvgId": "CMCTV.hr@SD",
    "name": "CMC TV",
    "countryGroup": "OTHER",
@@ -17201,12 +17187,6 @@
     "mujtvprogram.cz",
     "tv.blue.ch"
    ]
-  },
-  {
-   "tvgId": "CTiEntertainment.tw@SD",
-   "name": "CTi Entertainment",
-   "countryGroup": "OTHER",
-   "guideSites": []
   },
   {
    "tvgId": "CTN.kh@SD",
@@ -21805,24 +21785,6 @@
   {
    "tvgId": "HouseofLies.se@DK",
    "name": "House of Lies",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
-   "tvgId": "HOY76.hk@SD",
-   "name": "HOY 76",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
-   "tvgId": "HOY77.hk@SD",
-   "name": "HOY 77",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
-   "tvgId": "HOY78.hk@SD",
-   "name": "HOY 78",
    "countryGroup": "OTHER",
    "guideSites": []
   },
@@ -28296,12 +28258,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "NipponTV.jp@JOAXDTV",
-   "name": "Nippon TV",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
    "tvgId": "NireekshanaTV.in@SD",
    "name": "Nireekshana TV",
    "countryGroup": "OTHER",
@@ -28600,14 +28556,6 @@
    "countryGroup": "OTHER",
    "guideSites": [
     "freetv.tv"
-   ]
-  },
-  {
-   "tvgId": "nowChineseDramaChannel.hk@SD",
-   "name": "now Chinese Drama Channel",
-   "countryGroup": "OTHER",
-   "guideSites": [
-    "nowplayer.now.com"
    ]
   },
   {
@@ -31738,6 +31686,12 @@
     "epg.iptvx.one",
     "tv.mail.ru"
    ]
+  },
+  {
+   "tvgId": "RadyoGunes.tr@SD",
+   "name": "Radyo Gunes",
+   "countryGroup": "OTHER",
+   "guideSites": []
   },
   {
    "tvgId": "RaftaarMedia.in@SD",
@@ -35355,14 +35309,11 @@
    "guideSites": []
   },
   {
-   "tvgId": "SRFernsehen.de@SD",
+   "tvgId": "SRFernsehen.de@HD",
    "name": "SR Fernsehen",
    "countryGroup": "OTHER",
    "guideSites": [
-    "teleboy.ch",
-    "tv.blue.ch",
-    "tv.post.lu",
-    "web.magentatv.de"
+    "sky.com"
    ]
   },
   {
@@ -40122,6 +40073,14 @@
    ]
   },
   {
+   "tvgId": "UTV.ro@SD",
+   "name": "UTV",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "programetv.ro"
+   ]
+  },
+  {
    "tvgId": "UTVHD24x7.in@SD",
    "name": "UTV HD 24x7",
    "countryGroup": "OTHER",
@@ -40538,18 +40497,6 @@
   {
    "tvgId": "VideoMediterraneo.it@SD",
    "name": "Video Mediterraneo",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
-   "tvgId": "VideolandMovie.tw@SD",
-   "name": "Videoland Movie",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
-   "tvgId": "VideolandSports.tw@SD",
-   "name": "Videoland Sports",
    "countryGroup": "OTHER",
    "guideSites": []
   },
@@ -41264,12 +41211,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "XinjiangTV5.cn@SD",
-   "name": "Xinjiang TV 5",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
    "tvgId": "XinjiangTV8.cn@SD",
    "name": "Xinjiang TV 8",
    "countryGroup": "OTHER",
@@ -41503,6 +41444,12 @@
    "guideSites": []
   },
   {
+   "tvgId": "ZBCartoon.in@HD",
+   "name": "ZB Cartoon",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
    "tvgId": "ZDF.de@HD",
    "name": "ZDF",
    "countryGroup": "OTHER",
@@ -41576,6 +41523,14 @@
   {
    "tvgId": "ZeeAction.in@SD",
    "name": "Zee Action",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "zee5.com"
+   ]
+  },
+  {
+   "tvgId": "ZeeAflam.ae@SD",
+   "name": "Zee Aflam",
    "countryGroup": "OTHER",
    "guideSites": [
     "zee5.com"
@@ -43619,6 +43574,12 @@
    "guideSites": []
   },
   {
+   "tvgId": "AccessTuolumne.us@SD",
+   "name": "Access Tuolumne",
+   "countryGroup": "US",
+   "guideSites": []
+  },
+  {
    "tvgId": "AccessVisionChannel16.us@SD",
    "name": "AccessVision Channel 16",
    "countryGroup": "US",
@@ -44416,25 +44377,33 @@
    "tvgId": "BotflixKids.us@HD",
    "name": "Botflix Kids",
    "countryGroup": "US",
-   "guideSites": []
+   "guideSites": [
+    "botflix.tv"
+   ]
   },
   {
    "tvgId": "BotflixNewsNetwork.us@HD",
    "name": "Botflix News Network",
    "countryGroup": "US",
-   "guideSites": []
+   "guideSites": [
+    "botflix.tv"
+   ]
   },
   {
    "tvgId": "BotflixRadioo.us@HD",
    "name": "Botflix Radioo",
    "countryGroup": "US",
-   "guideSites": []
+   "guideSites": [
+    "botflix.tv"
+   ]
   },
   {
    "tvgId": "BotflixTV.us@HD",
    "name": "Botflix TV",
    "countryGroup": "US",
-   "guideSites": []
+   "guideSites": [
+    "botflix.tv"
+   ]
   },
   {
    "tvgId": "Bounce.us@SD",
@@ -47183,6 +47152,14 @@
    "guideSites": []
   },
   {
+   "tvgId": "PleasantProgrammingTheRobotMeditationChannel.us@HD",
+   "name": "Pleasant Programming – The Robot Meditation Channel",
+   "countryGroup": "US",
+   "guideSites": [
+    "botflix.tv"
+   ]
+  },
+  {
    "tvgId": "PlutoClassicMovieWesterns.us@CA",
    "name": "Pluto Classic Movie Westerns",
    "countryGroup": "US",
@@ -48695,7 +48672,9 @@
    "tvgId": "VH010RobotMusicTelevision.us@HD",
    "name": "VH010 Robot Music Television",
    "countryGroup": "US",
-   "guideSites": []
+   "guideSites": [
+    "botflix.tv"
+   ]
   },
   {
    "tvgId": "VH1QueensofReality.us@SD",
