@@ -26,9 +26,6 @@ http://200.50.155.180:8010/play/a0h0d/index.m3u8
 #EXTINF:-1 tvg-id="AS3SportTV.ve@SD" tvg-name="AS3 Sport TV" tvg-logo="https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg" tvg-language="spa" tvg-country="VE" group-title="🌎 América Latina • Esportes",AS3 Sport TV
 #EXTGRP:🌎 América Latina • Esportes
 https://streamtv.as3sport.online:3394/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="AyMSports.mx@SD" tvg-name="AyM Sports" tvg-logo="https://i.imgur.com/yu3Bpbd.png" tvg-language="spa" tvg-country="MX" group-title="🌎 América Latina • Esportes",AyM Sports
-#EXTGRP:🌎 América Latina • Esportes
-http://168.196.127.137:6001/play/a06v/index.m3u8
 #EXTINF:-1 tvg-id="AztecaDeportesNetwork.mx@SD" tvg-name="Azteca Deportes Network" tvg-logo="https://match-images.icdb.tv/5913207f2494844101287828e87625eb.jpg" tvg-language="spa" tvg-country="MX" group-title="🌎 América Latina • Esportes",Azteca Deportes Network
 #EXTGRP:🌎 América Latina • Esportes
 http://186.33.57.100:8000/play/a1x4/index.m3u8
@@ -966,6 +963,9 @@ http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8
 #EXTGRP:🏳️ Other Countries • Esportes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/sport1_hun/index.m3u8
+#EXTINF:-1 tvg-id="Sport1.ua@SD" tvg-name="Sport 1" tvg-logo="https://i.imgur.com/Zjb8awW.png" tvg-language="ukr" tvg-country="UA" group-title="🏳️ Other Countries • Esportes",Sport 1
+#EXTGRP:🏳️ Other Countries • Esportes
+http://edge02.cdn.omxx.net/live/ua/ua/unit/sport_1/index.m3u8
 #EXTINF:-1 tvg-id="Sport2.hu@SD" tvg-name="Sport 2" tvg-logo="https://i.imgur.com/UxflVoU.png" tvg-language="hun" tvg-country="HU" group-title="🏳️ Other Countries • Esportes",Sport 2
 #EXTGRP:🏳️ Other Countries • Esportes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -1039,6 +1039,12 @@ http://91.226.96.110:5555/tvpsport/index.m3u8
 #EXTINF:-1 tvg-id="TVRSport.ro@SD" tvg-name="TVR Sport" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Esportes",TVR Sport
 #EXTGRP:🏳️ Other Countries • Esportes
 https://hls01ns.antenaplay.ro/hls/tvr-sport-hd/index.m3u8
+#EXTINF:-1 tvg-id="VSportExtra.se@SD" tvg-name="V Sport Extra" tvg-logo="https://i.imgur.com/xwdHxtk.png" tvg-language="swe" tvg-country="SE" group-title="🏳️ Other Countries • Esportes",V Sport Extra
+#EXTGRP:🏳️ Other Countries • Esportes
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_extra/index.m3u8
+#EXTINF:-1 tvg-id="VSportFootball.se@SD" tvg-name="V Sport Football" tvg-logo="https://i.imgur.com/8zupSOw.png" tvg-language="swe" tvg-country="SE" group-title="🏳️ Other Countries • Esportes",V Sport Football
+#EXTGRP:🏳️ Other Countries • Esportes
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_football/index.m3u8
 #EXTINF:-1 tvg-id="VSportGolf.se@SD" tvg-name="V Sport Golf" tvg-logo="https://i.imgur.com/wCw8Pmz.png" tvg-language="swe" tvg-country="SE" group-title="🏳️ Other Countries • Esportes",V Sport Golf
 #EXTGRP:🏳️ Other Countries • Esportes
 http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8

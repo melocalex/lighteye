@@ -114,6 +114,9 @@ http://138.121.15.230:9002/TELENOVELAS/index.m3u8
 #EXTINF:-1 tvg-id="TNTNovelas.us@ColombiaHD" tvg-name="TNT Novelas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/1920px-TNT_Novelas_2025.svg.png" tvg-language="spa" tvg-country="AR" group-title="🌎 América Latina • Séries",TNT Novelas
 #EXTGRP:🌎 América Latina • Séries
 http://181.78.79.131:8000/play/a0na
+#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us@Mexico" tvg-name="TNT Series Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png" tvg-language="eng;spa" tvg-country="MX" group-title="🌎 América Latina • Séries",TNT Series Latin America
+#EXTGRP:🌎 América Latina • Séries
+https://streaming.onnethn.com/TNT_SERIES/index.m3u8
 #EXTINF:-1 tvg-id="Medium.de@ES" tvg-name="Medium" tvg-logo="https://images.pluto.tv/channels/6578808014fbe400086e21bc/colorLogoPNG.png" tvg-language="spa" tvg-country="ES" group-title="🇪🇸 España • Filmes",Medium
 #EXTGRP:🇪🇸 España • Filmes
 https://jmp2.uk/plu-6578808014fbe400086e21bc.m3u8
@@ -188,7 +191,7 @@ https://freecast-lukentvlive.vgcdn.net/out/v1/a4f31f297fc5440f814bd2cffd77e689/i
 http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-name="HBO 2 Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" tvg-language="spa" tvg-country="US" group-title="🇺🇸 United States • Filmes",HBO 2 Latin America
 #EXTGRP:🇺🇸 United States • Filmes
-http://45.171.64.30:6060/play/a00i/index.m3u8
+https://streaming.onnethn.com/HBO2/playlist.m3u8
 #EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="HBO Xtreme Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png" tvg-language="spa" tvg-country="US" group-title="🇺🇸 United States • Filmes",HBO Xtreme Latin America
 #EXTGRP:🇺🇸 United States • Filmes
 http://181.78.61.202:8000/play/a02a
@@ -332,7 +335,7 @@ https://adultswim-vodlive.cdn.turner.com/live/eric-andre/stream.m3u8
 https://adultswim-vodlive.cdn.turner.com/live/ypf/stream.m3u8
 #EXTINF:-1 tvg-id="AllRealitybyWEtv.us@SD" tvg-name="All Reality by WE tv" tvg-logo="https://i.imgur.com/HZTz5HJ.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Séries",All Reality by WE tv
 #EXTGRP:🇺🇸 United States • Séries
-https://jmp2.uk/plu-5e82530945600e0007ca076c.m3u8
+https://amc-absolutereality-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AllWeddingsWEtv.us@SD" tvg-name="All Weddings WE tv" tvg-logo="https://i.imgur.com/OjLCew5.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Séries",All Weddings WE tv
 #EXTGRP:🇺🇸 United States • Séries
 https://amc-allweddings-1-us.xumo.wurl.tv/playlist.m3u8
@@ -341,7 +344,7 @@ https://amc-allweddings-1-us.xumo.wurl.tv/playlist.m3u8
 https://linear-12.frequency.stream/mt/vizio/12/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="AngerManagementChannel.us@SD" tvg-name="Anger Management Channel" tvg-logo="https://i.imgur.com/VXZgrNy.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Séries",Anger Management Channel
 #EXTGRP:🇺🇸 United States • Séries
-https://jmp2.uk/plu-65cf8bdaa25d5e00081e1e5d.m3u8
+https://jmp2.uk/plu-6964b77dff4f2148e520fa9b.m3u8
 #EXTINF:-1 tvg-id="AntiquesRoadshowUK.us@SD" tvg-name="Antiques Roadshow UK" tvg-logo="https://i.imgur.com/rKWLv48.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Séries",Antiques Roadshow UK
 #EXTGRP:🇺🇸 United States • Séries
 https://jmp2.uk/plu-5ce44810b421747ae467b7cd.m3u8
@@ -1051,3 +1054,6 @@ http://edge02.cdn.omxx.net/live/se/se/unit/v_series/index.m3u8
 #EXTINF:-1 tvg-id="VivaTelenovelas.il@SD" tvg-name="Viva Telenovelas" tvg-logo="https://static.g-cdn.app/streams/viva-il.png" tvg-language="heb" tvg-country="IL" group-title="🏳️ Other Countries • Séries",Viva Telenovelas
 #EXTGRP:🏳️ Other Countries • Séries
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="ZeeAlwan.ae@Egypt" tvg-name="Zee Alwan" tvg-logo="https://i.imgur.com/OLuCox7.png" tvg-language="ara" tvg-country="AE" group-title="🏳️ Other Countries • Séries",Zee Alwan
+#EXTGRP:🏳️ Other Countries • Séries
+http://edge02.cdn.omxx.net/live/ar/ae/xx/zee_alwan/index.m3u8

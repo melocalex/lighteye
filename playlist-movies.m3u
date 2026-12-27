@@ -122,7 +122,7 @@ http://15.204.196.147:22880/RECEPCION-DPELICULA-LATAM-FHD/video.m3u8
 http://200.115.120.1:8000/play/ca030/index.m3u8
 #EXTINF:-1 tvg-id="FilmArts.ar@Panregional" tvg-name="Film & Arts" tvg-logo="https://i.imgur.com/ukdmEKD.png" tvg-language="spa" tvg-country="AR" group-title="🌎 América Latina • Filmes",Film & Arts
 #EXTGRP:🌎 América Latina • Filmes
-http://200.115.120.1:8000/play/ca131/index.m3u8
+https://streaming.onnethn.com/FILM_ARTS/playlist.m3u8
 #EXTINF:-1 tvg-id="Filmex.mx@SD" tvg-name="Filmex" tvg-logo="https://i.imgur.com/Hiz2OyC.png" tvg-language="spa" tvg-country="MX" group-title="🌎 América Latina • Filmes",Filmex
 #EXTGRP:🌎 América Latina • Filmes
 https://filmex-filmex-xumo.amagi.tv/playlist.m3u8
@@ -138,9 +138,6 @@ https://cnn.hostlagarto.com/megacinetv/playlist.m3u8
 #EXTINF:-1 tvg-id="MemoriasTVFilm.co@SD" tvg-name="Memorias TV Film" tvg-logo="https://i.imgur.com/vNfjW6Y.png" tvg-language="spa" tvg-country="CO" group-title="🌎 América Latina • Filmes",Memorias TV Film
 #EXTGRP:🌎 América Latina • Filmes
 http://190.60.41.52:25000/play/a052/index.m3u8
-#EXTINF:-1 tvg-id="MultiPremier.mx@SD" tvg-name="MultiPremier" tvg-logo="https://i.imgur.com/H3PzGZW.png" tvg-language="spa" tvg-country="MX" group-title="🌎 América Latina • Filmes",MultiPremier
-#EXTGRP:🌎 América Latina • Filmes
-http://168.196.127.137:6001/play/a08n/index.m3u8
 #EXTINF:-1 tvg-id="MyTimeMovieNetwork.mx@SD" tvg-name="MyTime Movie Network" tvg-logo="https://i.imgur.com/pw4NZK1.png" tvg-language="spa" tvg-country="MX" group-title="🌎 América Latina • Filmes",MyTime Movie Network
 #EXTGRP:🌎 América Latina • Filmes
 https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
@@ -275,7 +272,7 @@ http://138.121.15.230:9002/DEPELICULA/index.m3u8
 http://45.186.254.75:8000/play/a07j/index.m3u8
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-name="HBO 2 Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" tvg-language="spa" tvg-country="US" group-title="🇺🇸 United States • Filmes",HBO 2 Latin America
 #EXTGRP:🇺🇸 United States • Filmes
-http://45.171.64.30:6060/play/a00i/index.m3u8
+https://streaming.onnethn.com/HBO2/playlist.m3u8
 #EXTINF:-1 tvg-id="HBOLatinAmerica.us@SD" tvg-name="HBO Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" tvg-language="spa" tvg-country="US" group-title="🇺🇸 United States • Filmes",HBO Latin America
 #EXTGRP:🇺🇸 United States • Filmes
 http://15.204.246.24:8080/HBOHD/index.m3u8
@@ -374,6 +371,9 @@ https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
 #EXTINF:-1 tvg-id="AMCThrillers.us@SD" tvg-name="AMC Thrillers" tvg-logo="https://i.imgur.com/EVD0aIt.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",AMC Thrillers
 #EXTGRP:🇺🇸 United States • Filmes
 https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="AmericanHorrors.us@SD" tvg-name="American Horrors" tvg-logo="https://image.roku.com/developer_channels/prod/16f5571a82819e8992a748c70b256cbe63105f4b546b73d129668dc2cb701d91.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",American Horrors
+#EXTGRP:🇺🇸 United States • Filmes
+http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
 #EXTINF:-1 tvg-id="ARTFLIXMovieClassics.us@SD" tvg-name="ARTFLIX Movie Classics" tvg-logo="https://i.imgur.com/5pOZQB4.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",ARTFLIX Movie Classics
 #EXTGRP:🇺🇸 United States • Filmes
 https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
@@ -954,6 +954,9 @@ http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTVTheFirstTheater.cn@HD" tvg-name="CCTV-The First Theater" tvg-logo="https://i.imgur.com/eFxD3hq.png" tvg-language="zho" tvg-country="CN" group-title="🏳️ Other Countries • Filmes",CCTV-The First Theater
 #EXTGRP:🏳️ Other Countries • Filmes
 http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="ChristmasMagic.ro@SD" tvg-name="Christmas Magic" tvg-logo="https://assets.antenaplay.ro/2026/11/26/oefLYSiJ1WU7E06MZBin.png" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Filmes",Christmas Magic
+#EXTGRP:🏳️ Other Countries • Filmes
+https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03.m3u8
 #EXTINF:-1 tvg-id="Cine666byPlutoTV.de@FR" tvg-name="Cine 666 by Pluto TV" tvg-logo="https://images.pluto.tv/channels/6823648580b2665220d9e69a/colorLogoPNG-1757404141.png" tvg-language="fra" tvg-country="DE" group-title="🏳️ Other Countries • Filmes",Cine 666 by Pluto TV
 #EXTGRP:🏳️ Other Countries • Filmes
 https://jmp2.uk/plu-6823648580b2665220d9e69a.m3u8
@@ -1295,9 +1298,6 @@ http://185.9.2.18/chid_352/index.m3u8
 #EXTINF:-1 tvg-id="NostalgiaTV.ro@HD" tvg-name="Nostalgia TV" tvg-logo="https://assets.antenaplay.ro/2026/03/10/fX5tvuPLymvvR8lQmwO7.png" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Filmes",Nostalgia TV
 #EXTGRP:🏳️ Other Countries • Filmes
 https://hls02ns.antenaplay.ro/hls/nostalgia-hd/index.m3u8
-#EXTINF:-1 tvg-id="NovosilkyTV.ua@SD" tvg-name="Novosilky TV" tvg-logo="https://i.postimg.cc/13kpSHfR/91d432dd-b9c5-40de-a711-7e8c7349abae.jpg" tvg-language="rus" tvg-country="UA" group-title="🏳️ Other Countries • Filmes",Novosilky TV
-#EXTGRP:🏳️ Other Countries • Filmes
-https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
 #EXTINF:-1 tvg-id="OscarMoviesBhojpuri.in@SD" tvg-name="Oscar Movies Bhojpuri" tvg-logo="https://dtil.tmsimg.com/assets/s143638_ld_h9_ab.png?lock=720x540" tvg-language="bho" tvg-country="IN" group-title="🏳️ Other Countries • Filmes",Oscar Movies Bhojpuri
 #EXTGRP:🏳️ Other Countries • Filmes
 https://mumt05.tangotv.in/87NeALx2OSCARMOVIESBHOJPURI/index.m3u8
@@ -1552,6 +1552,9 @@ http://103.175.73.12:8080/live/270/270_0.m3u8
 #EXTINF:-1 tvg-id="ZeeAflam.ae@SD" tvg-name="Zee Aflam" tvg-logo="https://i.imgur.com/ZxknutA.png" tvg-language="ara" tvg-country="AE" group-title="🏳️ Other Countries • Filmes",Zee Aflam
 #EXTGRP:🏳️ Other Countries • Filmes
 http://edge02.cdn.omxx.net/live/in/in/zee/zee_aflam/index.m3u8
+#EXTINF:-1 tvg-id="ZeeBollywood.in@SD" tvg-name="Zee Bollywood" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022T6DM.png?lock=720x540" tvg-language="hin" tvg-country="IN" group-title="🏳️ Other Countries • Filmes",Zee Bollywood
+#EXTGRP:🏳️ Other Countries • Filmes
+http://edge02.cdn.omxx.net/live/in/in/zee/zee_bollywood/index.m3u8
 #EXTINF:-1 tvg-id="ZeeCinema.in@HD" tvg-name="Zee Cinema" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png" tvg-language="hin" tvg-country="IN" group-title="🏳️ Other Countries • Filmes",Zee Cinema
 #EXTGRP:🏳️ Other Countries • Filmes
 https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
