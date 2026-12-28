@@ -164,9 +164,6 @@ https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
 #EXTINF:-1 tvg-id="SonyMovies.br@SD" tvg-name="Sony Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Filmes",Sony Movies
 #EXTGRP:🇧🇷 Brasil • Filmes
 http://170.83.16.50/SONY_MOVIES/index.m3u8
-#EXTINF:-1 tvg-id="TelecineAction.br@SD" tvg-name="Telecine Action" tvg-logo="https://i.imgur.com/BHYWG0h.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Filmes",Telecine Action
-#EXTGRP:🇧🇷 Brasil • Filmes
-http://46.151.196.223:14326
 #EXTINF:-1 tvg-id="AWTV.br@HD" tvg-name="AWTV" tvg-logo="https://i.imgur.com/2tdMyef.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Séries",AWTV
 #EXTGRP:🇧🇷 Brasil • Séries
 #EXTVLCOPT:http-referrer=https://awtv.com.br
@@ -350,7 +347,7 @@ https://jmp2.uk/plu-65df70b0f7f0af0008c3b316.m3u8
 https://jmp2.uk/plu-5ff609de50ab210008025c1b.m3u8
 #EXTINF:-1 tvg-id="AELatinAmerica.us@Brazil" tvg-name="A&E Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Entretenimento",A&E Latin America
 #EXTGRP:🇧🇷 Brasil • Entretenimento
-http://79.127.238.228:14551
+http://170.83.16.50/AeE/index.m3u8
 #EXTINF:-1 tvg-id="BETPlutoTV.us@BR" tvg-name="BET Pluto TV" tvg-logo="https://images.pluto.tv/channels/5ff768b6a4c8b80008498610/colorLogoPNG_1756804608228.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Entretenimento",BET Pluto TV
 #EXTGRP:🇧🇷 Brasil • Entretenimento
 https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8
@@ -986,15 +983,9 @@ https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3
 #EXTINF:-1 tvg-id="TVShowFortaleza.br@SD" tvg-name="TV Show Fortaleza" tvg-logo="https://static.wixstatic.com/media/9af6b8_e963e864c8fb40d3954f5c1c8cab1b40~mv2.png" tvg-language="por" tvg-country="CL" group-title="🌎 América Latina • Geral",TV Show Fortaleza
 #EXTGRP:🌎 América Latina • Geral
 https://stmv8.samcast.com.br/raimundoanselmolimamororo1908/raimundoanselmolimamororo1908/playlist.m3u8
-#EXTINF:-1 tvg-id="InvestigationDiscoveryEurope.us@SD" tvg-name="Investigation Discovery Europe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" tvg-language="eng;tur;bul;hun;ces;rus;ara;por" tvg-country="US" group-title="🇺🇸 United States • Documentários",Investigation Discovery Europe
-#EXTGRP:🇺🇸 United States • Documentários
-http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
 #EXTINF:-1 tvg-id="SBNTVGlobal.us@SD" tvg-name="SBN TV Global" tvg-logo="https://i.imgur.com/NJu6oYB.png" tvg-language="eng;por;spa" tvg-country="US" group-title="🇺🇸 United States • Cultura",SBN TV Global
 #EXTGRP:🇺🇸 United States • Cultura
 https://watch.sardius.media/channels/Ea867F3e1F56B06/site_8D363D13Eb/live.m3u8
-#EXTINF:-1 tvg-id="FoodNetworkEMEA.us@SD" tvg-name="Food Network EMEA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-language="eng;ces;bul;por;hun;rus" tvg-country="US" group-title="🇺🇸 United States • Variedades",Food Network EMEA
-#EXTGRP:🇺🇸 United States • Variedades
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
 #EXTINF:-1 tvg-id="JimJamEurope.uk@SD" tvg-name="JimJam Europe" tvg-logo="https://i.imgur.com/ODhkYyx.png" tvg-language="eng;por;ces;slk;heb" tvg-country="UK" group-title="🇬🇧 United Kingdom • Infantil",JimJam Europe
 #EXTGRP:🇬🇧 United Kingdom • Infantil
 http://212.5.144.156:8080/jimjam/index.m3u8
