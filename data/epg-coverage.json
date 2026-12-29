@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-28T16:37:41.280Z",
+ "generatedAt": "2026-12-29T15:05:54.844Z",
  "horizonHours": 72,
- "channelsRequested": 7584,
- "channelsWithGuide": 930,
- "coveragePercent": 12.26,
- "programmes": 36720,
+ "channelsRequested": 7581,
+ "channelsWithGuide": 924,
+ "coveragePercent": 12.19,
+ "programmes": 38997,
  "sources": [
   {
    "id": "mi.tv",
    "kind": "grabber",
    "ok": true,
-   "requestedChannels": 211,
-   "channelsWithProgrammes": 195,
-   "programmes": 9361,
+   "requestedChannels": 213,
+   "channelsWithProgrammes": 197,
+   "programmes": 9811,
    "note": null
   },
   {
@@ -21,7 +21,7 @@
    "ok": true,
    "requestedChannels": 30,
    "channelsWithProgrammes": 19,
-   "programmes": 354,
+   "programmes": 313,
    "note": null
   },
   {
@@ -30,7 +30,7 @@
    "ok": true,
    "requestedChannels": 49,
    "channelsWithProgrammes": 47,
-   "programmes": 1541,
+   "programmes": 1602,
    "note": null
   },
   {
@@ -38,17 +38,17 @@
    "kind": "grabber",
    "ok": true,
    "requestedChannels": 34,
-   "channelsWithProgrammes": 21,
-   "programmes": 369,
+   "channelsWithProgrammes": 22,
+   "programmes": 410,
    "note": null
   },
   {
    "id": "gatotv.com",
    "kind": "grabber",
    "ok": true,
-   "requestedChannels": 132,
-   "channelsWithProgrammes": 112,
-   "programmes": 3462,
+   "requestedChannels": 134,
+   "channelsWithProgrammes": 130,
+   "programmes": 4748,
    "note": null
   },
   {
@@ -56,8 +56,8 @@
    "kind": "grabber",
    "ok": true,
    "requestedChannels": 400,
-   "channelsWithProgrammes": 387,
-   "programmes": 12429,
+   "channelsWithProgrammes": 388,
+   "programmes": 12692,
    "note": null
   },
   {
@@ -65,8 +65,8 @@
    "kind": "published",
    "ok": true,
    "requestedChannels": -1,
-   "channelsWithProgrammes": 338,
-   "programmes": 9204,
+   "channelsWithProgrammes": 330,
+   "programmes": 9421,
    "note": null
   },
   {
@@ -80,10 +80,10 @@
   }
  ],
  "dropped": {
-  "duplicates": 15104,
-  "outOfHorizon": 12176,
+  "duplicates": 13712,
+  "outOfHorizon": 10824,
   "invalidTimestamp": 0,
-  "unknownChannel": 55727,
+  "unknownChannel": 56955,
   "malformed": 0
  },
  "missingChannels": [
@@ -817,6 +817,12 @@
    "guideSites": []
   },
   {
+   "tvgId": "TVArapuan.br@SD",
+   "name": "TV Arapuan",
+   "countryGroup": "BR",
+   "guideSites": []
+  },
+  {
    "tvgId": "TVBrasilOeste.br@SD",
    "name": "TV Brasil Oeste",
    "countryGroup": "BR",
@@ -1274,12 +1280,6 @@
   {
    "tvgId": "CadenaEliteGranada.es@SD",
    "name": "Cadena Elite Granada",
-   "countryGroup": "ES",
-   "guideSites": []
-  },
-  {
-   "tvgId": "Canal10Emporda.es@SD",
-   "name": "Canal 10 Emporda",
    "countryGroup": "ES",
    "guideSites": []
   },
@@ -2359,6 +2359,12 @@
    "guideSites": []
   },
   {
+   "tvgId": "AlZahraTVTurkish.tr@SD",
+   "name": "Al Zahra TV Turkish",
+   "countryGroup": "INT",
+   "guideSites": []
+  },
+  {
    "tvgId": "AllehassenChris.de@DACH",
    "name": "Alle hassen Chris",
    "countryGroup": "INT",
@@ -2794,6 +2800,30 @@
   {
    "tvgId": "iHypnosisTV.uk@SD",
    "name": "iHypnosis TV",
+   "countryGroup": "INT",
+   "guideSites": []
+  },
+  {
+   "tvgId": "ImamHusseinTV1Farsi.ir@HD",
+   "name": "Imam Hussein TV1 Farsi",
+   "countryGroup": "INT",
+   "guideSites": []
+  },
+  {
+   "tvgId": "ImamHusseinTV2Arabic.iq@SD",
+   "name": "Imam Hussein TV2 Arabic",
+   "countryGroup": "INT",
+   "guideSites": []
+  },
+  {
+   "tvgId": "ImamHusseinTV3English.iq@SD",
+   "name": "Imam Hussein TV3 English",
+   "countryGroup": "INT",
+   "guideSites": []
+  },
+  {
+   "tvgId": "ImamHusseinTV4Urdu.iq@SD",
+   "name": "Imam Hussein TV4 Urdu",
    "countryGroup": "INT",
    "guideSites": []
   },
@@ -3873,12 +3903,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "BrunoMasiTV.py@SD",
-   "name": "Bruno Masi TV",
-   "countryGroup": "LATAM",
-   "guideSites": []
-  },
-  {
    "tvgId": "BTATV.ve@SD",
    "name": "BTA TV",
    "countryGroup": "LATAM",
@@ -3975,12 +3999,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "CanaTVDigital.do@SD",
-   "name": "Cana TV Digital",
-   "countryGroup": "LATAM",
-   "guideSites": []
-  },
-  {
    "tvgId": "Canal1.cr@SD",
    "name": "Canal 1",
    "countryGroup": "LATAM",
@@ -4047,20 +4065,8 @@
    "guideSites": []
   },
   {
-   "tvgId": "Canal12VenadoTuerto.ar@SD",
-   "name": "Canal 12 Venado Tuerto",
-   "countryGroup": "LATAM",
-   "guideSites": []
-  },
-  {
    "tvgId": "Canal12Web.ar@SD",
    "name": "Canal 12 Web",
-   "countryGroup": "LATAM",
-   "guideSites": []
-  },
-  {
-   "tvgId": "Canal13.gt@SD",
-   "name": "Canal 13",
    "countryGroup": "LATAM",
    "guideSites": []
   },
@@ -4089,14 +4095,14 @@
    "guideSites": []
   },
   {
-   "tvgId": "Canal2MardelPlata.ar@SD",
-   "name": "Canal 2 Mar del Plata",
+   "tvgId": "Canal2Gualeguay.ar@SD",
+   "name": "Canal 2 Gualeguay",
    "countryGroup": "LATAM",
    "guideSites": []
   },
   {
-   "tvgId": "Canal2Misiones.ar@SD",
-   "name": "Canal 2 Misiones",
+   "tvgId": "Canal2MardelPlata.ar@SD",
+   "name": "Canal 2 Mar del Plata",
    "countryGroup": "LATAM",
    "guideSites": []
   },
@@ -4115,18 +4121,6 @@
   {
    "tvgId": "Canal21Huancayo.pe@HD",
    "name": "Canal 21 Huancayo",
-   "countryGroup": "LATAM",
-   "guideSites": []
-  },
-  {
-   "tvgId": "Canal21Tachira.ve@SD",
-   "name": "Canal 21 Tachira",
-   "countryGroup": "LATAM",
-   "guideSites": []
-  },
-  {
-   "tvgId": "Canal21TV.ar@SD",
-   "name": "Canal 21 TV",
    "countryGroup": "LATAM",
    "guideSites": []
   },
@@ -4263,12 +4257,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "Canal5DelPueblo.ar@SD",
-   "name": "Canal 5 Del Pueblo",
-   "countryGroup": "LATAM",
-   "guideSites": []
-  },
-  {
    "tvgId": "Canal5PuertoMontt.cl@SD",
    "name": "Canal 5 Puerto Montt",
    "countryGroup": "LATAM",
@@ -4277,6 +4265,12 @@
   {
    "tvgId": "Canal5SantaFe.ar@SD",
    "name": "Canal 5 Santa Fe",
+   "countryGroup": "LATAM",
+   "guideSites": []
+  },
+  {
+   "tvgId": "Canal5TVChepes.ar@SD",
+   "name": "Canal 5 TV Chepes",
    "countryGroup": "LATAM",
    "guideSites": []
   },
@@ -4407,12 +4401,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "Canal8VisionTV.py@SD",
-   "name": "Canal 8 Vision TV",
-   "countryGroup": "LATAM",
-   "guideSites": []
-  },
-  {
    "tvgId": "Canal9CongresodelaRepublica.gt@SD",
    "name": "Canal 9 Congreso de la Republica",
    "countryGroup": "LATAM",
@@ -4451,12 +4439,6 @@
   {
    "tvgId": "CanalCdelZulia.ve@HD",
    "name": "Canal C del Zulia",
-   "countryGroup": "LATAM",
-   "guideSites": []
-  },
-  {
-   "tvgId": "CanalCalimaTV.co@SD",
-   "name": "Canal Calima TV",
    "countryGroup": "LATAM",
    "guideSites": []
   },
@@ -4671,12 +4653,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "CanalTelesantiago.co@SD",
-   "name": "Canal Telesantiago",
-   "countryGroup": "LATAM",
-   "guideSites": []
-  },
-  {
    "tvgId": "CanalTRV.sv@SD",
    "name": "Canal TRV",
    "countryGroup": "LATAM",
@@ -4739,18 +4715,6 @@
   {
    "tvgId": "CaracolHD2.co@SD",
    "name": "Caracol HD2",
-   "countryGroup": "LATAM",
-   "guideSites": []
-  },
-  {
-   "tvgId": "CarasTV.ar@SD",
-   "name": "Caras TV",
-   "countryGroup": "LATAM",
-   "guideSites": []
-  },
-  {
-   "tvgId": "CaritasTV.py@SD",
-   "name": "Caritas TV",
    "countryGroup": "LATAM",
    "guideSites": []
   },
@@ -5879,6 +5843,12 @@
   {
    "tvgId": "GuatusoTV.cr@SD",
    "name": "Guatuso TV",
+   "countryGroup": "LATAM",
+   "guideSites": []
+  },
+  {
+   "tvgId": "GuaymateTV.do@SD",
+   "name": "Guaymate TV",
    "countryGroup": "LATAM",
    "guideSites": []
   },
@@ -8525,12 +8495,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "StudioPlusTV.ec@HD",
-   "name": "Studio + TV",
-   "countryGroup": "LATAM",
-   "guideSites": []
-  },
-  {
    "tvgId": "StudioPascoTV.pe@SD",
    "name": "Studio Pasco TV",
    "countryGroup": "LATAM",
@@ -8901,12 +8865,6 @@
   {
    "tvgId": "Telelima.pe@SD",
    "name": "Telelima",
-   "countryGroup": "LATAM",
-   "guideSites": []
-  },
-  {
-   "tvgId": "Telemar.ec@SD",
-   "name": "Telemar",
    "countryGroup": "LATAM",
    "guideSites": []
   },
@@ -11375,12 +11333,6 @@
    ]
   },
   {
-   "tvgId": "ACNTV.cm@SD",
-   "name": "ACN TV",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
    "tvgId": "ACNN.ng@SD",
    "name": "ACNN",
    "countryGroup": "OTHER",
@@ -12762,15 +12714,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "ArenaSport1.sk@SD",
-   "name": "Arena Sport 1",
-   "countryGroup": "OTHER",
-   "guideSites": [
-    "m.tv.sms.cz",
-    "mujtvprogram.cz"
-   ]
-  },
-  {
    "tvgId": "ArenaSport1Premium.si@SD",
    "name": "Arena Sport 1 Premium",
    "countryGroup": "OTHER",
@@ -13332,18 +13275,13 @@
    "guideSites": []
   },
   {
-   "tvgId": "AXNAsia.sg@Vietnam",
+   "tvgId": "AXNAsia.sg@Singapore",
    "name": "AXN Asia",
    "countryGroup": "OTHER",
    "guideSites": [
-    "sctv.com.vn"
+    "singtel.com",
+    "starhubtvplus.com"
    ]
-  },
-  {
-   "tvgId": "AXNSpin.hu@Poland",
-   "name": "AXN Spin",
-   "countryGroup": "OTHER",
-   "guideSites": []
   },
   {
    "tvgId": "AyazTV.az@SD",
@@ -14235,12 +14173,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "BOKTV.za@SD",
-   "name": "BOKTV",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
    "tvgId": "BolEntertainment.pk@HD",
    "name": "Bol Entertainment",
    "countryGroup": "OTHER",
@@ -14379,12 +14311,6 @@
    ]
   },
   {
-   "tvgId": "BreadTV.cn@SD",
-   "name": "Bread TV",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
    "tvgId": "BrianTV.la@SD",
    "name": "Brian TV",
    "countryGroup": "OTHER",
@@ -14440,18 +14366,6 @@
    ]
   },
   {
-   "tvgId": "BroadCity.se@DK",
-   "name": "Broad City",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
-   "tvgId": "BrondbyTV.se@DK",
-   "name": "Brondby TV",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
    "tvgId": "BRT1.cy@SD",
    "name": "BRT 1",
    "countryGroup": "OTHER",
@@ -14503,12 +14417,6 @@
   {
    "tvgId": "BTB2.pl@SD",
    "name": "BTB 2",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
-   "tvgId": "BTBInfo.pl@SD",
-   "name": "BTB Info",
    "countryGroup": "OTHER",
    "guideSites": []
   },
@@ -14633,6 +14541,12 @@
   {
    "tvgId": "Bull.se@DK",
    "name": "Bull",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
+   "tvgId": "BungoTV.id@SD",
+   "name": "Bungo TV",
    "countryGroup": "OTHER",
    "guideSites": []
   },
@@ -14787,6 +14701,12 @@
    "guideSites": []
   },
   {
+   "tvgId": "CanThoTV3.vn@SD",
+   "name": "Can Tho TV 3",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
    "tvgId": "CanadaOne.ca@SD",
    "name": "Canada One",
    "countryGroup": "OTHER",
@@ -14858,10 +14778,12 @@
    ]
   },
   {
-   "tvgId": "CaoBangTV.vn@SD",
-   "name": "Cao Bang TV",
+   "tvgId": "CapeTownTV.za@SD",
+   "name": "Cape Town TV",
    "countryGroup": "OTHER",
-   "guideSites": []
+   "guideSites": [
+    "dstv.com"
+   ]
   },
   {
    "tvgId": "CapitalTV.pk@SD",
@@ -14870,8 +14792,14 @@
    "guideSites": []
   },
   {
-   "tvgId": "CarCityAdventures.pl@SD",
-   "name": "Car City Adventures",
+   "tvgId": "CapitalTVHD.np@HD",
+   "name": "Capital TV HD",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
+   "tvgId": "CapuchinTV.ke@SD",
+   "name": "Capuchin TV",
    "countryGroup": "OTHER",
    "guideSites": []
   },
@@ -14922,6 +14850,12 @@
   {
    "tvgId": "CaribbeanGospelTV.jm@SD",
    "name": "Caribbean Gospel TV",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
+   "tvgId": "CaribbeanHot7TV.lc@SD",
+   "name": "Caribbean Hot 7 TV",
    "countryGroup": "OTHER",
    "guideSites": []
   },
@@ -15237,12 +15171,6 @@
    ]
   },
   {
-   "tvgId": "CCTVPlus1.cn@SD",
-   "name": "CCTV+ 1",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
    "tvgId": "CCTVPlus2.cn@SD",
    "name": "CCTV+ 2",
    "countryGroup": "OTHER",
@@ -15260,14 +15188,6 @@
    "countryGroup": "OTHER",
    "guideSites": [
     "zuragt.mn"
-   ]
-  },
-  {
-   "tvgId": "CETV3.cn@SD",
-   "name": "CETV-3",
-   "countryGroup": "OTHER",
-   "guideSites": [
-    "tv.cctv.com"
    ]
   },
   {
@@ -15336,12 +15256,6 @@
    ]
   },
   {
-   "tvgId": "Ch4TeenDocumentary.kw@SD",
-   "name": "Ch4Teen Documentary",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
    "tvgId": "ChadaTV.ma@SD",
    "name": "Chada TV",
    "countryGroup": "OTHER",
@@ -15350,6 +15264,12 @@
     "sat.tv",
     "tv.sfr.fr"
    ]
+  },
+  {
+   "tvgId": "ChandelTV.tg@SD",
+   "name": "Chandel TV",
+   "countryGroup": "OTHER",
+   "guideSites": []
   },
   {
    "tvgId": "ChangshaNewsChannel.cn@SD",
@@ -15445,12 +15365,6 @@
    "guideSites": [
     "tv.trueid.net"
    ]
-  },
-  {
-   "tvgId": "Channel7Ukraine.ua@SD",
-   "name": "Channel 7 Ukraine",
-   "countryGroup": "OTHER",
-   "guideSites": []
   },
   {
    "tvgId": "Channel8.gr@HD",
@@ -18029,12 +17943,6 @@
   {
    "tvgId": "EBCGeneralEducation.kh@SD",
    "name": "EBC General Education",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
-   "tvgId": "EBCLifelongLearning.kh@SD",
-   "name": "EBC Lifelong Learning",
    "countryGroup": "OTHER",
    "guideSites": []
   },
@@ -20839,12 +20747,6 @@
     "dsmart.com.tr",
     "tvplus.com.tr"
    ]
-  },
-  {
-   "tvgId": "HTV2.vn@HD",
-   "name": "HTV2",
-   "countryGroup": "OTHER",
-   "guideSites": []
   },
   {
    "tvgId": "HudaTV.eg@SD",
@@ -23832,6 +23734,14 @@
    "guideSites": []
   },
   {
+   "tvgId": "MPlus.sa@SD",
+   "name": "M+",
+   "countryGroup": "OTHER",
+   "guideSites": [
+    "tv.sfr.fr"
+   ]
+  },
+  {
    "tvgId": "M1.hu@HD",
    "name": "M1",
    "countryGroup": "OTHER",
@@ -24308,6 +24218,12 @@
   {
    "tvgId": "MarkizaPlus1.sk@SD",
    "name": "Markiza +1",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
+   "tvgId": "MarosvasarhelyiRadioRomania.ro@SD",
+   "name": "Marosvasarhelyi Radio Romania",
    "countryGroup": "OTHER",
    "guideSites": []
   },
@@ -27994,12 +27910,6 @@
    "guideSites": []
   },
   {
-   "tvgId": "ONVFamily.vn@SD",
-   "name": "ON VFamily",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
    "tvgId": "On4TV.tr@SD",
    "name": "On4 TV",
    "countryGroup": "OTHER",
@@ -28452,15 +28362,6 @@
    "name": "Paradise Hotel: Under lagnerne",
    "countryGroup": "OTHER",
    "guideSites": []
-  },
-  {
-   "tvgId": "ParamountNetwork.nl@SD",
-   "name": "Paramount Network",
-   "countryGroup": "OTHER",
-   "guideSites": [
-    "webtv.delta.nl",
-    "ziggogo.tv"
-   ]
   },
   {
    "tvgId": "ParasGold.in@SD",
@@ -30186,12 +30087,6 @@
   {
    "tvgId": "RadioTVBasseTerre.gp@SD",
    "name": "Radio TV Basse-Terre",
-   "countryGroup": "OTHER",
-   "guideSites": []
-  },
-  {
-   "tvgId": "RadioTVSerieA.it@SD",
-   "name": "Radio TV Serie A",
    "countryGroup": "OTHER",
    "guideSites": []
   },
@@ -34225,6 +34120,12 @@
   {
    "tvgId": "SuperTV.ro@SD",
    "name": "Super TV",
+   "countryGroup": "OTHER",
+   "guideSites": []
+  },
+  {
+   "tvgId": "SuperTVSmederevo.rs@SD",
+   "name": "Super TV Smederevo",
    "countryGroup": "OTHER",
    "guideSites": []
   },
@@ -39849,6 +39750,65 @@
    "guideSites": []
   },
   {
+   "tvgId": "4seven.uk@SD",
+   "name": "4seven",
+   "countryGroup": "UK",
+   "guideSites": [
+    "freeview.co.uk",
+    "mytelly.co.uk",
+    "sky.com",
+    "teleboy.ch",
+    "tv.blue.ch",
+    "tv24.co.uk",
+    "whattowatch.com"
+   ]
+  },
+  {
+   "tvgId": "5Action.uk@SD",
+   "name": "5Action",
+   "countryGroup": "UK",
+   "guideSites": [
+    "freeview.co.uk",
+    "mytelly.co.uk",
+    "player.ee.co.uk",
+    "sky.com",
+    "teleboy.ch",
+    "tv.blue.ch",
+    "whattowatch.com"
+   ]
+  },
+  {
+   "tvgId": "5STAR.uk@SD",
+   "name": "5STAR",
+   "countryGroup": "UK",
+   "guideSites": [
+    "freeview.co.uk",
+    "mytelly.co.uk",
+    "player.ee.co.uk",
+    "sky.com",
+    "teleboy.ch",
+    "tv.blue.ch",
+    "virgintvgo.virginmedia.com",
+    "whattowatch.com"
+   ]
+  },
+  {
+   "tvgId": "5USA.uk@SD",
+   "name": "5USA",
+   "countryGroup": "UK",
+   "guideSites": [
+    "freeview.co.uk",
+    "mytelly.co.uk",
+    "player.ee.co.uk",
+    "sky.com",
+    "teleboy.ch",
+    "tv.blue.ch",
+    "tv24.co.uk",
+    "virgintvgo.virginmedia.com",
+    "whattowatch.com"
+   ]
+  },
+  {
    "tvgId": "AasthaInternational.in@SD",
    "name": "Aastha International",
    "countryGroup": "UK",
@@ -40123,6 +40083,24 @@
    "guideSites": []
   },
   {
+   "tvgId": "Challenge.uk@SD",
+   "name": "Challenge",
+   "countryGroup": "UK",
+   "guideSites": [
+    "entertainment.ie",
+    "freeview.co.uk",
+    "mytelly.co.uk",
+    "player.ee.co.uk",
+    "sky.com",
+    "teleboy.ch",
+    "tv.blue.ch",
+    "tv24.co.uk",
+    "tvireland.ie",
+    "virgintvgo.virginmedia.com",
+    "whattowatch.com"
+   ]
+  },
+  {
    "tvgId": "Channel4.uk@UK",
    "name": "Channel 4",
    "countryGroup": "UK",
@@ -40135,6 +40113,22 @@
     "tv.blue.ch",
     "tv24.co.uk",
     "tvireland.ie",
+    "whattowatch.com"
+   ]
+  },
+  {
+   "tvgId": "Channel5.uk@SD",
+   "name": "Channel 5",
+   "countryGroup": "UK",
+   "guideSites": [
+    "entertainment.ie",
+    "freeview.co.uk",
+    "m.tv.sms.cz",
+    "mytelly.co.uk",
+    "player.ee.co.uk",
+    "teleboy.ch",
+    "tv.blue.ch",
+    "tv24.co.uk",
     "whattowatch.com"
    ]
   },
@@ -40227,6 +40221,24 @@
    ]
   },
   {
+   "tvgId": "E4.uk@SD",
+   "name": "E4",
+   "countryGroup": "UK",
+   "guideSites": [
+    "entertainment.ie",
+    "freeview.co.uk",
+    "m.tv.sms.cz",
+    "mytelly.co.uk",
+    "player.ee.co.uk",
+    "sky.com",
+    "teleboy.ch",
+    "tv.blue.ch",
+    "tv24.co.uk",
+    "tvireland.ie",
+    "whattowatch.com"
+   ]
+  },
+  {
    "tvgId": "EnglishClubTV.uk@SD",
    "name": "English Club TV",
    "countryGroup": "UK",
@@ -40315,6 +40327,21 @@
    "name": "GOD TV",
    "countryGroup": "UK",
    "guideSites": []
+  },
+  {
+   "tvgId": "GREATtv.uk@SD",
+   "name": "GREAT! tv",
+   "countryGroup": "UK",
+   "guideSites": [
+    "entertainment.ie",
+    "freeview.co.uk",
+    "mytelly.co.uk",
+    "player.ee.co.uk",
+    "sky.com",
+    "tvireland.ie",
+    "virgintvgo.virginmedia.com",
+    "whattowatch.com"
+   ]
   },
   {
    "tvgId": "HellenicTV.uk@SD",
@@ -40457,6 +40484,14 @@
    "guideSites": []
   },
   {
+   "tvgId": "KMTV.uk@SD",
+   "name": "KMTV",
+   "countryGroup": "UK",
+   "guideSites": [
+    "freeview.co.uk"
+   ]
+  },
+  {
    "tvgId": "LatestTV.uk@SD",
    "name": "Latest TV",
    "countryGroup": "UK",
@@ -40501,8 +40536,38 @@
    "guideSites": []
   },
   {
+   "tvgId": "More4.uk@SD",
+   "name": "More4",
+   "countryGroup": "UK",
+   "guideSites": [
+    "entertainment.ie",
+    "freeview.co.uk",
+    "m.tv.sms.cz",
+    "mytelly.co.uk",
+    "player.ee.co.uk",
+    "sky.com",
+    "teleboy.ch",
+    "tv.blue.ch",
+    "tv24.co.uk",
+    "tvireland.ie",
+    "whattowatch.com"
+   ]
+  },
+  {
    "tvgId": "MrBeanLiveAction.uk@English",
    "name": "Mr Bean Live Action",
+   "countryGroup": "UK",
+   "guideSites": []
+  },
+  {
+   "tvgId": "MTA1World.uk@SD",
+   "name": "MTA1 World",
+   "countryGroup": "UK",
+   "guideSites": []
+  },
+  {
+   "tvgId": "MTA2Europe.uk@SD",
+   "name": "MTA2 Europe",
    "countryGroup": "UK",
    "guideSites": []
   },
@@ -40521,6 +40586,18 @@
   {
    "tvgId": "MTA5Africa.uk@SD",
    "name": "MTA5 Africa",
+   "countryGroup": "UK",
+   "guideSites": []
+  },
+  {
+   "tvgId": "MTA6Asia.uk@SD",
+   "name": "MTA6 Asia",
+   "countryGroup": "UK",
+   "guideSites": []
+  },
+  {
+   "tvgId": "MTA7Asia.uk@SD",
+   "name": "MTA7 Asia",
    "countryGroup": "UK",
    "guideSites": []
   },
@@ -40796,6 +40873,22 @@
    ]
   },
   {
+   "tvgId": "Really.uk@SD",
+   "name": "Really",
+   "countryGroup": "UK",
+   "guideSites": [
+    "entertainment.ie",
+    "freeview.co.uk",
+    "mytelly.co.uk",
+    "player.ee.co.uk",
+    "sky.com",
+    "tv24.co.uk",
+    "tvireland.ie",
+    "virgintvgo.virginmedia.com",
+    "whattowatch.com"
+   ]
+  },
+  {
    "tvgId": "RevelationTV.uk@SD",
    "name": "Revelation TV",
    "countryGroup": "UK",
@@ -40839,6 +40932,38 @@
    "name": "Setareh TV",
    "countryGroup": "UK",
    "guideSites": []
+  },
+  {
+   "tvgId": "SkyArts.uk@SD",
+   "name": "Sky Arts",
+   "countryGroup": "UK",
+   "guideSites": [
+    "entertainment.ie",
+    "freeview.co.uk",
+    "m.tv.sms.cz",
+    "mytelly.co.uk",
+    "player.ee.co.uk",
+    "sky.com",
+    "tv24.co.uk",
+    "tvireland.ie",
+    "whattowatch.com"
+   ]
+  },
+  {
+   "tvgId": "SkyMix.uk@SD",
+   "name": "Sky Mix",
+   "countryGroup": "UK",
+   "guideSites": [
+    "entertainment.ie",
+    "freeview.co.uk",
+    "m.tv.sms.cz",
+    "mytelly.co.uk",
+    "player.ee.co.uk",
+    "teleboy.ch",
+    "tv.blue.ch",
+    "tvireland.ie",
+    "whattowatch.com"
+   ]
   },
   {
    "tvgId": "SoReal.us@UK",
@@ -41023,12 +41148,43 @@
    ]
   },
   {
+   "tvgId": "UDrama.uk@SD",
+   "name": "U&Drama",
+   "countryGroup": "UK",
+   "guideSites": [
+    "freeview.co.uk",
+    "sky.com",
+    "teleboy.ch",
+    "tv.blue.ch"
+   ]
+  },
+  {
    "tvgId": "UEden.uk@SD",
    "name": "U&Eden",
    "countryGroup": "UK",
    "guideSites": [
     "freeview.co.uk",
     "sky.com"
+   ]
+  },
+  {
+   "tvgId": "UW.uk@SD",
+   "name": "U&W",
+   "countryGroup": "UK",
+   "guideSites": [
+    "freeview.co.uk",
+    "sky.com"
+   ]
+  },
+  {
+   "tvgId": "UYesterday.uk@SD",
+   "name": "U&Yesterday",
+   "countryGroup": "UK",
+   "guideSites": [
+    "freeview.co.uk",
+    "sky.com",
+    "teleboy.ch",
+    "tv.blue.ch"
    ]
   },
   {
@@ -41767,17 +41923,10 @@
    "guideSites": []
   },
   {
-   "tvgId": "AXNBlack.us@Bulgary",
+   "tvgId": "AXNBlack.us@CzechRepublic",
    "name": "AXN Black",
    "countryGroup": "US",
-   "guideSites": [
-    "m.tv.sms.cz",
-    "mujtvprogram.cz",
-    "programetv.ro",
-    "programtv.onet.pl",
-    "tv.dir.bg",
-    "tvprofil.com"
-   ]
+   "guideSites": []
   },
   {
    "tvgId": "AXNCrime.us@SD",
@@ -41786,7 +41935,7 @@
    "guideSites": []
   },
   {
-   "tvgId": "AXNWhite.us@Bulgaria",
+   "tvgId": "AXNWhite.us@CzechRepublic",
    "name": "AXN White",
    "countryGroup": "US",
    "guideSites": []
@@ -42266,12 +42415,6 @@
   {
    "tvgId": "CBS.us@KBZK",
    "name": "CBS",
-   "countryGroup": "US",
-   "guideSites": []
-  },
-  {
-   "tvgId": "CBSenespanol.us@SD",
-   "name": "CBS en espanol",
    "countryGroup": "US",
    "guideSites": []
   },
@@ -43043,6 +43186,12 @@
   {
    "tvgId": "FINTECHTV.us@HD",
    "name": "FINTECH.TV",
+   "countryGroup": "US",
+   "guideSites": []
+  },
+  {
+   "tvgId": "Fite.us@SD",
+   "name": "Fite",
    "countryGroup": "US",
    "guideSites": []
   },
@@ -45883,12 +46032,6 @@
   {
    "tvgId": "TMTV.us@SD",
    "name": "TM TV",
-   "countryGroup": "US",
-   "guideSites": []
-  },
-  {
-   "tvgId": "TNTNovelas.us@ColombiaHD",
-   "name": "TNT Novelas",
    "countryGroup": "US",
    "guideSites": []
   },
