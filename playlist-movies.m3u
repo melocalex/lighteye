@@ -80,6 +80,9 @@ https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
 #EXTINF:-1 tvg-id="SonyMovies.br@SD" tvg-name="Sony Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Filmes",Sony Movies
 #EXTGRP:🇧🇷 Brasil • Filmes
 http://170.83.16.50/SONY_MOVIES/index.m3u8
+#EXTINF:-1 tvg-id="TelecineAction.br@SD" tvg-name="Telecine Action" tvg-logo="https://i.imgur.com/BHYWG0h.png" tvg-language="por" tvg-country="BR" group-title="🇧🇷 Brasil • Filmes",Telecine Action
+#EXTGRP:🇧🇷 Brasil • Filmes
+http://46.151.196.223:14326
 #EXTINF:-1 tvg-id="AXNMovies.pt@SD" tvg-name="AXN Movies" tvg-logo="https://i.imgur.com/tJQckal.png" tvg-language="por" tvg-country="PT" group-title="🇵🇹 Portugal • Filmes",AXN Movies
 #EXTGRP:🇵🇹 Portugal • Filmes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
@@ -261,9 +264,6 @@ https://streaming.onnethn.com/HBO2/playlist.m3u8
 #EXTINF:-1 tvg-id="HBOLatinAmerica.us@SD" tvg-name="HBO Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" tvg-language="spa" tvg-country="US" group-title="🇺🇸 United States • Filmes",HBO Latin America
 #EXTGRP:🇺🇸 United States • Filmes
 http://15.204.246.24:8080/HBOHD/index.m3u8
-#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="HBO Xtreme Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png" tvg-language="spa" tvg-country="US" group-title="🇺🇸 United States • Filmes",HBO Xtreme Latin America
-#EXTGRP:🇺🇸 United States • Filmes
-http://181.78.61.202:8000/play/a02a
 #EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us@SD" tvg-name="HBO+ Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" tvg-language="spa" tvg-country="US" group-title="🇺🇸 United States • Filmes",HBO+ Latin America
 #EXTGRP:🇺🇸 United States • Filmes
 http://15.204.246.24:8080/HBOPlusHD/index.m3u8
@@ -400,6 +400,9 @@ https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="EbonyTVbyLionsgate.us@SD" tvg-name="Ebony TV by Lionsgate" tvg-logo="https://provider-static.plex.tv/epg/cms/production/234d5377-ab07-41bf-acd6-34c17c1c051a/EbonyTV_Plex_Logo_Light_1500x1000.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",Ebony TV by Lionsgate
 #EXTGRP:🇺🇸 United States • Filmes
 https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8
+#EXTINF:-1 tvg-id="FilmRiseWestern.us@SD" tvg-name="FilmRise Western" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",FilmRise Western
+#EXTGRP:🇺🇸 United States • Filmes
+https://dz05z8iljgvbe.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="FlicksofFury.us@SD" tvg-name="Flicks of Fury" tvg-logo="https://i.imgur.com/rtL5L81.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",Flicks of Fury
 #EXTGRP:🇺🇸 United States • Filmes
 https://jmp2.uk/plu-58e55b14ad8e9c364d55f717.m3u8
@@ -460,6 +463,9 @@ http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="ParamountPlusPicks.us@SD" tvg-name="Paramount+ Picks" tvg-logo="https://images.pluto.tv/channels/5ff8c708653d080007361b14/featuredImage.jpg" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",Paramount+ Picks
 #EXTGRP:🇺🇸 United States • Filmes
 https://jmp2.uk/plu-5ff8c708653d080007361b14.m3u8
+#EXTINF:-1 tvg-id="ParamountPluswithShowtime.us@East" tvg-name="Paramount+ with Showtime" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Paramount%2B_with_Showtime_logo.svg/960px-Paramount%2B_with_Showtime_logo.svg.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",Paramount+ with Showtime
+#EXTGRP:🇺🇸 United States • Filmes
+http://4.30.180.36:8420/showtime/index.m3u8?token=test
 #EXTINF:-1 tvg-id="PlutoClassicMovieWesterns.us@CA" tvg-name="Pluto Classic Movie Westerns" tvg-logo="https://images.pluto.tv/channels/66dad50215d2c60008d7afbd/colorLogoPNG.png" tvg-language="eng" tvg-country="US" group-title="🇺🇸 United States • Filmes",Pluto Classic Movie Westerns
 #EXTGRP:🇺🇸 United States • Filmes
 https://jmp2.uk/plu-66dad50215d2c60008d7afbd.m3u8
@@ -720,9 +726,6 @@ https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTINF:-1 tvg-id="AXNAsia.sg@Singapore" tvg-name="AXN Asia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-language="eng" tvg-country="SG" group-title="🏳️ Other Countries • Filmes",AXN Asia
 #EXTGRP:🏳️ Other Countries • Filmes
 http://antm.dynu.net:14285/rtp/232.84.1.14:8058
-#EXTINF:-1 tvg-id="BoxHits.vn@SD" tvg-name="Box Hits" tvg-logo="https://i.imgur.com/kL9ubfw.png" tvg-language="vie;eng" tvg-country="VN" group-title="🏳️ Other Countries • Filmes",Box Hits
-#EXTGRP:🏳️ Other Countries • Filmes
-http://antm.dynu.net:14285/rtp/232.84.1.10:8034
 #EXTINF:-1 tvg-id="CinemaxAsia.sg@HD" tvg-name="Cinemax Asia" tvg-logo="https://i.imgur.com/c8crJfA.png" tvg-language="eng" tvg-country="SG" group-title="🏳️ Other Countries • Filmes",Cinemax Asia
 #EXTGRP:🏳️ Other Countries • Filmes
 https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd
@@ -858,7 +861,7 @@ https://b-tr1.planetcast.in/asianet/master.m3u8
 #EXTINF:-1 tvg-id="AsianetMovies.in@SD" tvg-name="Asianet Movies" tvg-logo="https://i.imgur.com/cps67hs.png" tvg-language="mal" tvg-country="IN" group-title="🏳️ Other Countries • Filmes",Asianet Movies
 #EXTGRP:🏳️ Other Countries • Filmes
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
-#EXTINF:-1 tvg-id="B4UBhojpuri.in@Plus" tvg-name="B4U Bhojpuri" tvg-logo="https://i.imgur.com/NwOQUDp.png" tvg-language="bho" tvg-country="IN" group-title="🏳️ Other Countries • Filmes",B4U Bhojpuri
+#EXTINF:-1 tvg-id="B4UBhojpuri.in@Plus" tvg-name="B4U Bhojpuri" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN39000307N_20260623T013644SQUARE.png" tvg-language="bho" tvg-country="IN" group-title="🏳️ Other Countries • Filmes",B4U Bhojpuri
 #EXTGRP:🏳️ Other Countries • Filmes
 https://mumt05.tangotv.in/87NeALx2B4UBHOJPURI/index.m3u8
 #EXTINF:-1 tvg-id="B4UKadak.in@SD" tvg-name="B4U Kadak" tvg-logo="https://dtil.tmsimg.com/assets/s142695_ld_h15_aa.png?lock=720x540" tvg-language="hin" tvg-country="IN" group-title="🏳️ Other Countries • Filmes",B4U Kadak
@@ -999,7 +1002,7 @@ https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
 #EXTGRP:🏳️ Other Countries • Filmes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/467/master.m3u8
-#EXTINF:-1 tvg-id="ETVCinema.in@HD" tvg-name="ETV Cinema" tvg-logo="https://dtil.tmsimg.com/assets/s143026_ld_h15_aa.png?lock=720x540" tvg-language="tel" tvg-country="IN" group-title="🏳️ Other Countries • Filmes",ETV Cinema
+#EXTINF:-1 tvg-id="ETVCinema.in@HD" tvg-name="ETV Cinema" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/ETV-cinema-HD-Logo_2000_X_1125_Transpharent.png" tvg-language="tel" tvg-country="IN" group-title="🏳️ Other Countries • Filmes",ETV Cinema
 #EXTGRP:🏳️ Other Countries • Filmes
 https://yupplivegcpusa.yuppcdn.net/100823/smil:etvcinema.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="FilmCafe.hu@Hungary" tvg-name="Film Cafe" tvg-logo="https://i.imgur.com/jaKRnzU.png" tvg-language="hun" tvg-country="HU" group-title="🏳️ Other Countries • Filmes",Film Cafe

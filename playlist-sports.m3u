@@ -80,7 +80,7 @@ http://45.130.161.15:8000/play/a039/index.m3u8
 #EXTINF:-1 tvg-id="FTV.bo@SD" tvg-name="FTV" tvg-logo="https://i.imgur.com/YOr1Oac.png" tvg-language="spa" tvg-country="BO" group-title="🌎 América Latina • Esportes",FTV
 #EXTGRP:🌎 América Latina • Esportes
 https://master.tucableip.com/ftvhd/index.m3u8
-#EXTINF:-1 tvg-id="FUTV.cr@SD" tvg-name="FUTV" tvg-logo="https://i.imgur.com/f8BkLql.png" tvg-language="spa" tvg-country="CR" group-title="🌎 América Latina • Esportes",FUTV
+#EXTINF:-1 tvg-id="FUTV.cr@SD" tvg-name="FUTV" tvg-logo="https://premium.futvcr.com/assets/img/logo-premium.png" tvg-language="spa" tvg-country="CR" group-title="🌎 América Latina • Esportes",FUTV
 #EXTGRP:🌎 América Latina • Esportes
 http://186.33.57.100:8000/play/a179/index.m3u8
 #EXTINF:-1 tvg-id="ITVDeportes.mx@SD" tvg-name="ITV Deportes" tvg-logo="https://iili.io/J1kV1Bn.png" tvg-language="spa" tvg-country="MX" group-title="🌎 América Latina • Esportes",ITV Deportes
@@ -396,6 +396,9 @@ http://38.250.174.39:8199/play/a03i/index.m3u8
 #EXTINF:-1 tvg-id="ESPN6LatinAmerica.us@SD" tvg-name="ESPN 6 Latin America" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png" tvg-language="spa" group-title="🌐 International • Esportes",ESPN 6 Latin America
 #EXTGRP:🌐 International • Esportes
 http://38.250.174.39:8199/play/a01a/index.m3u8
+#EXTINF:-1 tvg-id="ESPN7LatinAmerica.us@SD" tvg-name="ESPN 7 Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/960px-ESPN_7_logo.svg.png" tvg-language="spa" group-title="🌐 International • Esportes",ESPN 7 Latin America
+#EXTGRP:🌐 International • Esportes
+http://190.60.32.178:8178/play/a0hs/index.m3u8
 #EXTINF:-1 tvg-id="RacerSelect.us@SD" tvg-name="Racer Select" tvg-logo="https://i.imgur.com/CurtYvn.png" tvg-language="eng" group-title="🌐 International • Esportes",Racer Select
 #EXTGRP:🌐 International • Esportes
 https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8
@@ -417,7 +420,7 @@ https://live77cdn2.antenaplay.ro/live2_sport07/live2_sport07_3500k.m3u8
 #EXTINF:-1 tvg-id="CricketGold.au@SD" tvg-name="Cricket Gold" tvg-logo="https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png" tvg-language="eng" tvg-country="AU" group-title="🏳️ Other Countries • Esportes",Cricket Gold
 #EXTGRP:🏳️ Other Countries • Esportes
 https://streams2.sofast.tv/scheduler/scheduleMaster/418.m3u8
-#EXTINF:-1 tvg-id="DDSports.in@HD" tvg-name="DD Sports" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" tvg-language="hin;eng;tam;kan;ben;bho;sgn;tel" tvg-country="IN" group-title="🏳️ Other Countries • Esportes",DD Sports
+#EXTINF:-1 tvg-id="DDSports.in@HD" tvg-name="DD Sports" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_SPORTS_HD/images/LOGO_HD/LOGO_HD_image.png" tvg-language="hin;eng;tam;kan;ben;bho;sgn;tel" tvg-country="IN" group-title="🏳️ Other Countries • Esportes",DD Sports
 #EXTGRP:🏳️ Other Countries • Esportes
 https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
 #EXTINF:-1 tvg-id="FastFunBox.nl@SD" tvg-name="Fast&FunBox" tvg-logo="https://i.imgur.com/a9ZtP17.png" tvg-language="eng" tvg-country="NL" group-title="🏳️ Other Countries • Esportes",Fast&FunBox
@@ -426,9 +429,6 @@ https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="FBTV.tr@SD" tvg-name="FB TV" tvg-logo="https://i.imgur.com/qBVqtYd.png" tvg-language="tur;eng" tvg-country="TR" group-title="🏳️ Other Countries • Esportes",FB TV
 #EXTGRP:🏳️ Other Countries • Esportes
 http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="FCKLovinderne.se@DK" tvg-name="FCK Lovinderne" tvg-logo="https://images.pluto.tv/channels/68ac5403de4a734954b5ab75/colorLogoPNG_1756124331035.png" tvg-language="eng;dan" tvg-country="SE" group-title="🏳️ Other Countries • Esportes",FCK Lovinderne
-#EXTGRP:🏳️ Other Countries • Esportes
-https://jmp2.uk/plu-68ac5403de4a734954b5ab75.m3u8
 #EXTINF:-1 tvg-id="FightNetwork.ca@SD" tvg-name="Fight Network" tvg-logo="https://i.imgur.com/vlKPZHR.png" tvg-language="eng" tvg-country="CA" group-title="🏳️ Other Countries • Esportes",Fight Network
 #EXTGRP:🏳️ Other Countries • Esportes
 https://a-cdn.klowdtv.com/live2/fight_720p/playlist.m3u8
@@ -477,6 +477,9 @@ https://jmp2.uk/plu-68ac55bb3efb41cd979a65ec.m3u8
 #EXTINF:-1 tvg-id="PlutoTVSport.se@DK" tvg-name="Pluto TV Sport" tvg-logo="https://images.pluto.tv/channels/6357f3de3643ba0007bc0b50/colorLogoPNG_1746816938506.png" tvg-language="eng;dan" tvg-country="SE" group-title="🏳️ Other Countries • Esportes",Pluto TV Sport
 #EXTGRP:🏳️ Other Countries • Esportes
 https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8
+#EXTINF:-1 tvg-id="PremierSports.ph@SD" tvg-name="Premier Sports" tvg-logo="https://i.imgur.com/BURPHzI.png" tvg-language="eng" tvg-country="PH" group-title="🏳️ Other Countries • Esportes",Premier Sports
+#EXTGRP:🏳️ Other Countries • Esportes
+http://136.239.173.10:6610/001/2/ch00000090990000001135/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BoP1uzasPUQtxzHrrWIYilSytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001282&contentid=ch00000000000000001282&videoid=ch00000090990000001135&recommendtype=0&userid=1603895214902&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=ZGWMVRUB2AQXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 #EXTINF:-1 tvg-id="RedBullTV.at@AU" tvg-name="Red Bull TV" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" tvg-language="eng" tvg-country="AT" group-title="🏳️ Other Countries • Esportes",Red Bull TV
 #EXTGRP:🏳️ Other Countries • Esportes
 https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8
@@ -620,18 +623,6 @@ https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8
 #EXTINF:-1 tvg-id="Kabaddi24x7.in@SD" tvg-name="Kabaddi 24x7" tvg-logo="https://papaji.freetvindia.com/media/kabaddi_24x7.png" tvg-language="hin" tvg-country="IN" group-title="🏳️ Other Countries • Esportes",Kabaddi 24x7
 #EXTGRP:🏳️ Other Countries • Esportes
 https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="KSASports1.sa@SD" tvg-name="KSA Sports 1" tvg-logo="https://i.imgur.com/ONKNOAp.png" tvg-language="ara" tvg-country="SA" group-title="🏳️ Other Countries • Esportes",KSA Sports 1
-#EXTGRP:🏳️ Other Countries • Esportes
-https://m3u8-byte.alwaysdata.net/live/9.m3u8
-#EXTINF:-1 tvg-id="KSASports2.sa@SD" tvg-name="KSA Sports 2" tvg-logo="https://i.imgur.com/v8ULLqg.png" tvg-language="ara" tvg-country="SA" group-title="🏳️ Other Countries • Esportes",KSA Sports 2
-#EXTGRP:🏳️ Other Countries • Esportes
-https://m3u8-byte.alwaysdata.net/live/10.m3u8
-#EXTINF:-1 tvg-id="KSASports3.sa@SD" tvg-name="KSA Sports 3" tvg-logo="https://i.imgur.com/BXfCvez.png" tvg-language="ara" tvg-country="SA" group-title="🏳️ Other Countries • Esportes",KSA Sports 3
-#EXTGRP:🏳️ Other Countries • Esportes
-https://m3u8-byte.alwaysdata.net/live/16.m3u8
-#EXTINF:-1 tvg-id="KSASports4.sa@SD" tvg-name="KSA Sports 4" tvg-logo="https://i.imgur.com/TNZEKP6.png" tvg-language="ara" tvg-country="SA" group-title="🏳️ Other Countries • Esportes",KSA Sports 4
-#EXTGRP:🏳️ Other Countries • Esportes
-https://m3u8-byte.alwaysdata.net/live/17.m3u8
 #EXTINF:-1 tvg-id="KTVSportPlus.kw@SD" tvg-name="KTV Sport Plus" tvg-logo="https://i.imgur.com/l4oX0gf.png" tvg-language="ara" tvg-country="KW" group-title="🏳️ Other Countries • Esportes",KTV Sport Plus
 #EXTGRP:🏳️ Other Countries • Esportes
 https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist_b3500000_t64NzIwcA==.m3u8
@@ -689,7 +680,7 @@ https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
 #EXTINF:-1 tvg-id="NBAAntenaPlay.ro@SD" tvg-name="NBA AntenaPlay" tvg-logo="https://assets.antenaplay.ro/2024/10/25/HmBMStln2f1qwN0tAXpG.png" tvg-language="ron" tvg-country="RO" group-title="🏳️ Other Countries • Esportes",NBA AntenaPlay
 #EXTGRP:🏳️ Other Countries • Esportes
 https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8
-#EXTINF:-1 tvg-id="ONSports.vn@HD" tvg-name="ON Sports" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Sports.png" tvg-language="vie" tvg-country="VN" group-title="🏳️ Other Countries • Esportes",ON Sports
+#EXTINF:-1 tvg-id="ONSports.vn@HD" tvg-name="ON Sports" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Sports%20HD.png" tvg-language="vie" tvg-country="VN" group-title="🏳️ Other Countries • Esportes",ON Sports
 #EXTGRP:🏳️ Other Countries • Esportes
 http://antm.dynu.net:14285/rtp/232.84.1.208:9222
 #EXTINF:-1 tvg-id="ONSportsPlus.vn@SD" tvg-name="ON Sports+" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/On%20Sports%2B.png" tvg-language="vie" tvg-country="VN" group-title="🏳️ Other Countries • Esportes",ON Sports+
